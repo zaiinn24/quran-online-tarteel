@@ -5,7 +5,7 @@ h1: How to Teach Quran to Kids at Home: 12 Practical Tips for Parents
 desc: How to teach Quran to kids at home: the right age to start, a daily routine, 12 practical tips, games, what to teach first and when to bring in a teacher.
 kw: how to teach quran to kids, teach quran to kids at home, quran for kids, best age to start learning quran, quran classes for kids
 cat: kids
-date: 2026-12-15
+date: 2026-12-10
 ar: القرآن للأطفال
 alt: How to teach Quran to kids at home featured image with a star motif
 excerpt: A realistic plan for busy parents: when to start, what to teach first, a 20 minute routine and 12 tips that keep children loving the Quran.

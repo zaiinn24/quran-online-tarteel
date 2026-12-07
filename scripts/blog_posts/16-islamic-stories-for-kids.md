@@ -5,7 +5,7 @@ h1: Islamic Stories for Kids: 8 Short Stories of the Prophets with Lessons
 desc: Islamic stories for kids: 8 short, authentic stories of the Prophets from the Quran and hadith, each with a lesson and a question to ask.
 kw: islamic stories for kids, children's islamic stories, islamic stories of prophets, short islamic stories, prophet stories for kids
 cat: kids
-date: 2027-01-08
+date: 2026-12-18
 ar: قصص الأنبياء
 alt: Islamic stories for kids featured image with a star motif
 excerpt: Eight short bedtime stories from the Quran and authentic hadith, each with a simple lesson, its surah reference and questions to talk about.

@@ -5,7 +5,7 @@ h1: Noon Sakinah and Tanween Rules: Izhar, Idgham, Iqlab and Ikhfa with Examples
 desc: The 4 rules of noon sakinah and tanween explained simply: Izhar, Idgham, Iqlab and Ikhfa, with their letters, Quran examples and a chart.
 kw: noon sakinah rules, noon sakin and tanween, izhar idgham iqlab ikhfa, rules of noon sakinah, tajweed rules noon sakinah, ikhfa letters
 cat: tajweed
-date: 2027-01-14
+date: 2026-12-20
 ar: النون الساكنة
 alt: Noon sakinah and tanween rules featured image with a recitation wave motif
 excerpt: The four rules that apply on almost every page of the Quran, with their letters, clear examples, a one-page chart and tips to remember them.

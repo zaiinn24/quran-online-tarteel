@@ -5,7 +5,7 @@ h1: Surah Al-Mulk: Benefits, Meaning and How to Memorize It
 desc: Surah Al-Mulk benefits from authentic hadith, protection in the grave, its meaning and themes, when to recite it, and a simple plan to memorize its 30 verses.
 kw: surah al mulk benefits, surah mulk, benefits of surah mulk, surah mulk meaning, memorize surah mulk, surah mulk before sleeping
 cat: knowledge
-date: 2027-02-07
+date: 2026-12-28
 ar: سورة الملك
 alt: Surah Al-Mulk benefits and meaning featured image with an open book motif
 excerpt: What authentic hadith say about Surah Al-Mulk, its main themes, the Sunnah of reciting it at night and a two week plan to memorise all 30 verses.

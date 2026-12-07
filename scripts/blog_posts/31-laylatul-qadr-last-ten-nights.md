@@ -5,7 +5,7 @@ h1: Laylatul Qadr 2027: A Guide to the Last 10 Nights of Ramadan, with Dua
 desc: Laylatul Qadr 2027: expected dates of the last 10 nights of Ramadan, the dua for Laylatul Qadr, its signs and a simple nightly worship plan.
 kw: laylatul qadr, laylatul qadr dua, last 10 nights of ramadan, laylatul qadr 2027, night of power, shab e qadr
 cat: ramadan
-date: 2027-02-22
+date: 2027-01-02
 ar: ليلة القدر
 alt: Laylatul Qadr last ten nights of Ramadan featured image with a crescent moon motif
 excerpt: When the last ten nights are expected in 2027, the dua the Prophet taught for this night, its signs and a simple worship plan for each night.

@@ -5,7 +5,7 @@ h1: Tafseer for Beginners: What Tafseer Means and Where to Start
 desc: Tafseer for beginners: what tafseer means, how it differs from translation, trusted books like Ibn Kathir and Maariful Quran, and where to start.
 kw: tafseer, tafseer meaning, tafsir for beginners, quran tafseer in english, tafseer ibn kathir, how to study tafseer
 cat: knowledge
-date: 2027-02-04
+date: 2026-12-27
 ar: التفسير
 alt: Tafseer for beginners featured image with an open book motif
 excerpt: What tafseer means, how it differs from a translation, which trusted books to start with in English and Urdu, and a simple plan for your first months.

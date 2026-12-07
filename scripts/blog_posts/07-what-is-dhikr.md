@@ -5,7 +5,7 @@ h1: What Is Dhikr? Meaning, Types, Benefits and a Daily Dhikr List
 desc: What is dhikr in Islam? Its meaning, types and benefits from Quran and hadith, the best dhikr to say daily and a simple dhikr routine.
 kw: what is dhikr, dhikr meaning, dhikr in islam, daily dhikr, dhikr list, best dhikr, dhikr after salah
 cat: duas
-date: 2026-12-12
+date: 2026-12-09
 ar: الذكر
 alt: What is dhikr in Islam featured image with raised hands motif
 excerpt: What dhikr means, why the Quran calls it the greatest act, the best words to say and a simple daily dhikr routine for busy families.

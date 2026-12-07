@@ -5,7 +5,7 @@ h1: Ramadan Quran Plan: How to Finish the Quran in Ramadan 2027
 desc: A Ramadan Quran plan to finish the Quran in 30 days: 4 pages after each prayer, charts for 1 or 2 khatams, and plans for beginners and kids.
 kw: ramadan quran plan, finish quran in ramadan, quran reading schedule ramadan, khatam quran ramadan, how to finish quran in 30 days
 cat: ramadan
-date: 2027-01-26
+date: 2026-12-24
 ar: رمضان
 alt: Ramadan Quran plan featured image with a crescent moon motif
 excerpt: Simple reading schedules to complete the Quran in Ramadan, with plans for fluent readers, beginners, children and busy mothers, and tips to start before Ramadan.

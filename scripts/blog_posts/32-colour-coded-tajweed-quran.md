@@ -5,7 +5,7 @@ h1: Colour-Coded Tajweed Quran Explained: What the Colours Mean
 desc: Colour-coded Tajweed Quran explained: what the red, green, blue and grey colours usually mean, who benefits and how to use one well.
 kw: colour coded tajweed quran, quran with tajweed color coded, tajweed quran colors, tajweed mushaf, color coded quran meaning
 cat: tajweed
-date: 2027-02-25
+date: 2027-01-03
 ar: مصحف التجويد
 alt: Colour-coded Tajweed Quran explained featured image with a recitation wave motif
 excerpt: What the colours in a Tajweed mushaf usually mean, how beginners and parents can use one, and why it works best alongside a teacher.

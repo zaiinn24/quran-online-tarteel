@@ -5,7 +5,7 @@ h1: Short Surahs for Kids: The First 14 Surahs to Memorize, in Order
 desc: Short surahs for kids to memorize in order: Al-Fatiha and the last surahs of Juz Amma, with verse counts, meanings, a memorization plan and tips for parents.
 kw: short surahs for kids, small surahs for kids, short surahs to memorize, easy surahs for kids, juz amma for kids, surahs for salah
 cat: kids
-date: 2027-02-10
+date: 2026-12-29
 ar: قصار السور
 alt: Short surahs for kids to memorize featured image with a star motif
 excerpt: The fourteen short surahs most children learn first, in a sensible order, with verse counts, one-line meanings and a weekly plan that works.

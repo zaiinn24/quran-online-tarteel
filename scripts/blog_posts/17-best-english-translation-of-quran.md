@@ -5,7 +5,7 @@ h1: Best English Translation of the Quran: 6 Popular Translations Compared
 desc: Best English translation of the Quran? Sahih International, The Clear Quran, Abdel Haleem, Yusuf Ali, Pickthall and Hilali-Khan compared, plus Urdu.
 kw: best translation of the quran, best quran translation, best english translation of quran, recommended english translation of quran, quran english translation
 cat: guides
-date: 2027-01-11
+date: 2026-12-19
 ar: ترجمة القرآن
 alt: Best English translation of the Quran comparison featured image with a compass motif
 excerpt: Six widely used English translations compared on style, accuracy and readability, which suits beginners, students and children, and Urdu options too.

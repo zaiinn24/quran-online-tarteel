@@ -5,7 +5,7 @@ h1: 10 Benefits of Reciting the Quran, from the Quran and Authentic Hadith
 desc: Benefits of reciting the Quran: ten virtues from the Quran and authentic hadith, rewards for every letter, intercession, peace of heart and daily tips.
 kw: benefits of reciting quran, benefits of reading quran, virtues of quran, reward for reading quran, importance of quran
 cat: knowledge
-date: 2026-12-30
+date: 2026-12-15
 ar: فضل القرآن
 alt: Benefits of reciting the Quran featured image with an open book motif
 excerpt: Ten virtues of reciting the Quran from the Quran and authentic hadith, with references, and simple ways to make daily recitation a habit.

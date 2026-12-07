@@ -5,7 +5,7 @@ h1: Sunnah Prayers Explained: How Many Sunnah Rakats in Each Namaz
 desc: Sunnah prayers explained: the 12 rakats of sunnah muakkadah, sunnah rakats for Fajr, Dhuhr, Asr, Maghrib and Isha, Witr, Duha and Tahajjud, with a full chart.
 kw: sunnah prayers, sunnah namaz, sunnah rakats, sunnah muakkadah, witr prayer, how many rakats in isha
 cat: salah
-date: 2026-12-18
+date: 2026-12-11
 ar: السنن الرواتب
 alt: Sunnah prayers explained featured image with a mosque arch motif
 excerpt: A clear chart of fard, sunnah and Witr rakats for all five prayers, what sunnah muakkadah means, and voluntary prayers like Duha and Tahajjud.

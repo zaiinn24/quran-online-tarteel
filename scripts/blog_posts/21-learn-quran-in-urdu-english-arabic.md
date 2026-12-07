@@ -5,7 +5,7 @@ h1: Learn Quran in Urdu, English or Arabic: Which Teaching Language Is Best?
 desc: Learn Quran in Urdu, English or Arabic? How the teaching language affects progress, and which suits kids abroad, adults and new Muslims.
 kw: learn quran in urdu, learn quran in english, learn quran in arabic, quran classes in urdu, online quran classes in english, quran teacher urdu english
 cat: learn-quran
-date: 2027-01-23
+date: 2026-12-23
 ar: بأي لغة
 alt: Learn Quran in Urdu, English or Arabic featured image with an open book motif
 excerpt: The Quran is always recited in Arabic, but explanations can be in English, Urdu or Arabic. Here is how to choose the right one for your family.

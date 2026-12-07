@@ -5,7 +5,7 @@ h1: How Long Does It Take to Learn the Quran? Realistic Timelines by Stage
 desc: How long does it take to learn the Quran? Realistic timelines for Qaida, reading, Tajweed and Hifz, for kids and adults, and what speeds it up.
 kw: how long does it take to learn quran, how long to learn to read quran, how long to learn tajweed, how long to finish noorani qaida, how long to memorize quran
 cat: learn-quran
-date: 2027-01-17
+date: 2026-12-21
 ar: كم من الوقت
 alt: How long does it take to learn the Quran featured image with an open book motif
 excerpt: Honest timelines for each stage, from the first letter to fluent Tajweed and full Hifz, for children and adults, with what speeds progress up.

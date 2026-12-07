@@ -5,7 +5,7 @@ h1: Arabic Alphabet: All 28 Letters with Names, Sounds and Forms
 desc: Learn the Arabic alphabet for reading the Quran: all 28 letters with names, English sounds and joining forms, the tricky letters, harakat and a learning plan.
 kw: arabic alphabet, arabic letters, arabic alphabet for beginners, arabic alphabet for kids, quran alphabet, alif ba ta
 cat: learn-quran
-date: 2026-12-09
+date: 2026-12-08
 ar: أ ب ت
 alt: Arabic alphabet 28 letters guide featured image with an open book motif
 excerpt: All 28 letters in one chart, the sounds English speakers find hard, how letters join and a simple plan to learn them in weeks.

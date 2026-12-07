@@ -5,7 +5,7 @@ h1: How to Perform Wudu Step by Step, with the Dua After Wudu
 desc: How to perform wudu step by step: the fard and sunnah acts, the dua after wudu, what breaks wudu, common mistakes and tips for teaching wudu to children.
 kw: how to perform wudu, how to make wudu, wudu steps, wudu dua, what breaks wudu, ablution in islam
 cat: salah
-date: 2027-01-02
+date: 2026-12-16
 ar: الوضوء
 alt: How to perform wudu step by step featured image with a mosque arch motif
 excerpt: Every step of wudu in order, the four obligatory acts from the Quran, the dua to say afterwards, what breaks wudu and tips for children.
