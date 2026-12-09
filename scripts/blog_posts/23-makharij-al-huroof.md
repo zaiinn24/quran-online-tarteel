@@ -5,7 +5,7 @@ h1: Makharij al-Huroof: The Points of Articulation of the Arabic Letters
 desc: Makharij al-huroof explained: the 5 areas and 17 points of articulation of the Arabic letters, which letters come from each, and practice tips.
 kw: makharij, makharij al huroof, makharij of arabic letters, points of articulation tajweed, makharij chart, throat letters
 cat: tajweed
-date: 2026-12-25
+date: 2027-01-10
 ar: مخارج الحروف
 alt: Makharij al-huroof points of articulation featured image with a recitation wave motif
 excerpt: Where every Arabic letter comes from, in five areas and seventeen points, with a clear chart, the letters people mix up and how to practise.

@@ -5,7 +5,7 @@ h1: How to Memorize the Quran: A Realistic Hifz Plan and Timetable
 desc: How to memorize the Quran step by step: sabaq, sabqi and manzil, daily timetables for kids and adults, proven memorization techniques and how to never forget.
 kw: how to memorize quran, quran memorization, quran memorization schedule, hifz timetable, how to memorize quran fast, hifz plan
 cat: hifz
-date: 2026-12-12
+date: 2026-12-15
 ar: الحفظ
 alt: How to memorize the Quran Hifz plan featured image with an open book motif
 excerpt: The sabaq, sabqi and manzil system, sample timetables for children and adults, techniques that actually work and how to keep what you memorise.

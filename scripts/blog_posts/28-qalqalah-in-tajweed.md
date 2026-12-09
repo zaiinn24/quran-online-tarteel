@@ -5,7 +5,7 @@ h1: Qalqalah in Tajweed: The 5 Letters, Their Levels and Examples
 desc: Qalqalah in Tajweed explained: the 5 qalqalah letters (qutbu jad), minor and major qalqalah, how to pronounce it, examples and mistakes.
 kw: qalqalah, qalqalah letters, qalqalah tajweed, qutbu jad, qalqalah sughra kubra, qalqalah examples
 cat: tajweed
-date: 2026-12-30
+date: 2027-01-20
 ar: القلقلة
 alt: Qalqalah in Tajweed featured image with a recitation wave motif
 excerpt: The five echoing letters of Tajweed, when the bounce is light or strong, clear examples from Juz Amma and the mistakes to avoid.

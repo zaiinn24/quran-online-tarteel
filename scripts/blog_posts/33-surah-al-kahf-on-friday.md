@@ -5,7 +5,7 @@ h1: Surah Al-Kahf on Friday: Benefits, the 4 Stories and Their Lessons
 desc: Why read Surah Al-Kahf on Friday: its benefits from authentic hadith, the best time to read it, its four stories and lessons, and tips to read or memorize it.
 kw: surah al kahf, surah kahf friday, benefits of surah kahf, surah kahf stories, read surah kahf on friday, first 10 verses of surah kahf
 cat: knowledge
-date: 2027-01-04
+date: 2027-01-30
 ar: سورة الكهف
 alt: Surah Al-Kahf on Friday benefits and stories featured image with an open book motif
 excerpt: The authentic virtues of reading Al-Kahf every Friday, when to read it, its four stories and the trials they protect us from, plus a reading plan.

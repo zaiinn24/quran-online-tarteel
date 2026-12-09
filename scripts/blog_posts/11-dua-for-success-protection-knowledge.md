@@ -5,7 +5,7 @@ h1: Dua for Success, Protection and Knowledge with Arabic and Meaning
 desc: Authentic dua for success, protection, knowledge and ease from the Quran and Sunnah, with Arabic, transliteration, meaning and references.
 kw: dua for success, dua for protection, dua for knowledge, dua for ease, dua for exams, dua for success in exams
 cat: duas
-date: 2026-12-13
+date: 2026-12-17
 ar: دعاء النجاح
 alt: Dua for success, protection and knowledge featured image with raised hands motif
 excerpt: Authentic duas from the Quran and Sunnah for success, protection, beneficial knowledge and ease in hard tasks, each with Arabic, transliteration and meaning.

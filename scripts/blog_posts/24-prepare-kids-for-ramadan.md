@@ -5,7 +5,7 @@ h1: How to Prepare Kids for Ramadan: 15 Practical Ideas for Parents
 desc: How to prepare kids for Ramadan 2027: practice fasting by age, a good deeds chart, Quran goals, duas to learn and simple activities.
 kw: ramadan for kids, prepare kids for ramadan, ramadan activities for kids, kids fasting ramadan, ramadan chart for kids, teaching kids about ramadan
 cat: ramadan
-date: 2026-12-26
+date: 2027-01-12
 ar: رمضان للأطفال
 alt: How to prepare kids for Ramadan featured image with a crescent moon motif
 excerpt: Practice fasts by age, a good deeds chart, child-sized Quran goals, duas to learn and fifteen simple ideas to make Ramadan the best month of the year for kids.

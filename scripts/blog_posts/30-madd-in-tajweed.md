@@ -5,7 +5,7 @@ h1: Madd in Tajweed: The Types of Madd with Examples and Counts
 desc: Madd in Tajweed explained: the madd letters, natural madd, muttasil, munfasil, lazim, aarid, leen and badal, with counts and examples.
 kw: madd tajweed, types of madd, madd rules, madd muttasil, madd munfasil, madd lazim, madd tabii
 cat: tajweed
-date: 2027-01-01
+date: 2027-01-24
 ar: المد
 alt: Madd in Tajweed types and counts featured image with a recitation wave motif
 excerpt: Every common type of madd on one page: how long to stretch it, how to spot it in the mushaf and examples from the surahs you recite in salah.

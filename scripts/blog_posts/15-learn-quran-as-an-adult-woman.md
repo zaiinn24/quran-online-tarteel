@@ -5,7 +5,7 @@ h1: Learning Quran as an Adult Woman: Where to Start and How to Keep Going
 desc: Learning Quran as an adult woman: where to start at any level, fitting classes around work and children, and choosing a female teacher.
 kw: learn quran for adults, learn to read quran for adults, quran classes for adults, quran classes for women, learn quran as an adult, quran for sisters
 cat: women
-date: 2026-12-17
+date: 2026-12-25
 ar: تعلم القرآن للنساء
 alt: Learning Quran as an adult woman featured image with a lamp motif
 excerpt: A gentle, practical guide for sisters starting or restarting the Quran: finding your level, fitting classes around life and staying motivated.

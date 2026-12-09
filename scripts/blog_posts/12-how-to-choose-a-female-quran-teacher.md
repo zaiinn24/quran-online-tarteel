@@ -5,7 +5,7 @@ h1: How to Choose a Female Quran Teacher Online: A Parent and Sister's Checklist
 desc: How to choose a female Quran teacher online: qualifications to look for, questions to ask, safeguarding for children, trial class checklist and red flags.
 kw: female quran teacher, online female quran teacher, female quran tutor, how to choose a quran teacher, quran teacher for sisters
 cat: women
-date: 2026-12-14
+date: 2026-12-19
 ar: معلمة القرآن
 alt: How to choose a female Quran teacher online featured image with a lamp motif
 excerpt: What qualifications matter, the questions to ask, how to judge a trial class and the safeguarding rules every family should expect.
