@@ -1,7 +1,7 @@
 """Insert page-specific teaching sections into service pages. Idempotent: the block lives between
 <!--DEEP--> and <!--/DEEP--> and is replaced on every run. Placed just before the "Explore More" section
 (or before the blog block when a page has none).
-Usage: python3 scripts/service_unique.py [slug ...]"""
+Usage: python3 scripts/service_unique.py [slug ...]   (then run scripts/page_layouts.py)"""
 import html, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from service_content_a import C as CA
@@ -45,6 +45,8 @@ def run(slug):
     p = os.path.join(ROOT, slug, "index.html")
     s = open(p, encoding="utf-8").read()
     s = re.sub(r"<!--DEEP-->.*?<!--/DEEP-->", "", s, flags=re.S)
+    # after page_layouts.py the deep sections are spread through the page: remove them wherever they are
+    s = re.sub(r'(<div class="divider[^"]*" aria-hidden="true"><span><i></i></span></div>)?<section class="sec [^"]*deep-sec">.*?</section>', "", s, flags=re.S)
     bgs = ["bg-cream", "bg-cream-2"]
     new = "<!--DEEP-->" + "".join(block(b, bgs[i % 2]) for i, b in enumerate(C[slug])) + "<!--/DEEP-->"
     for a in ANCHORS:
