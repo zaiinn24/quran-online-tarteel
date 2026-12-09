@@ -743,7 +743,9 @@ a.fcard{display:block}
 .ds-how p{background:#f4ecdb;border-radius:12px;padding:10px 14px;font-size:14.5px;margin:0 0 14px}.ds-how .ds-ur{color:var(--muted)}
 
 .reviews-sec[hidden]{display:none}
-.rv-more{text-align:center;margin-top:28px}
+.rv-more{text-align:center;margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.rv-card[hidden]{display:none}
+@media(max-width:640px){.rv-card[hidden]{display:flex}.rv-toggle{display:none}}
 .rv-form-wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:start}
 .rv-intro h2{margin:8px 0 12px}.rv-intro p{color:var(--muted);font-size:16.5px;line-height:1.7}
 .rv-points{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
