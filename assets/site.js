@@ -44,6 +44,34 @@
     if (cur) cur.classList.add("active");
   }
 
+  /* ---- wayfinding: Book buttons go to this page's own form when it has one ---- */
+  var forms = [].slice.call(document.querySelectorAll("main .form-card form"));
+  function goForm(e) {
+    if (!forms.length) return; /* no form here: the link opens the free trial page */
+    e.preventDefault();
+    var best = null, bestD = Infinity, mid = window.innerHeight / 2;
+    forms.forEach(function (f) { var c = f.closest(".form-card") || f; var r = c.getBoundingClientRect(); var d = Math.abs(r.top + r.height / 2 - mid); if (d < bestD) { bestD = d; best = c; } });
+    var off = (head ? head.offsetHeight : 0) + 12;
+    window.scrollTo({ top: best.getBoundingClientRect().top + window.scrollY - off, behavior: "smooth" });
+    track("book_click", { link_location: this.getAttribute("data-book") || "header", page_path: location.pathname });
+  }
+  document.querySelectorAll("a[data-book], .qot-cta .qot-btn, .qot-mobile-cta .qot-btn").forEach(function (a) {
+    if (a.closest(".qot-mobile-cta")) a.addEventListener("click", function () { if (head) { head.classList.remove("qot-open"); } });
+    a.addEventListener("click", goForm);
+  });
+  /* hide the phone action bar while someone is typing in a form */
+  document.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches("input,select,textarea")) document.body.classList.add("qot-typing"); });
+  document.addEventListener("focusout", function () { document.body.classList.remove("qot-typing"); });
+  /* jump bar: show which part of the page you are in */
+  var jb = document.querySelector(".jump-bar");
+  if (jb && "IntersectionObserver" in window) {
+    var jl = [].slice.call(jb.querySelectorAll('a[href^="#"]'));
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) jl.forEach(function (a) { a.classList.toggle("jb-on", a.getAttribute("href") === "#" + en.target.id); }); });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    jl.forEach(function (a) { var t = document.getElementById(a.getAttribute("href").slice(1)); if (t) io.observe(t); });
+  }
+
   /* ---- WhatsApp links: open chat with a ready message ---- */
   document.querySelectorAll("a[data-wa]").forEach(function (a) {
     var msg = a.getAttribute("data-wa") || WA_DEFAULT;

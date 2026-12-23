@@ -410,6 +410,38 @@ def emblem(cat):
             f'<svg x="92" y="92" width="176" height="176" viewBox="0 0 360 340">{icon}</svg></svg>')
 
 
+# "Learn this with a teacher" box near the top of each post (wayfinding, Dec 2026)
+TB_NAMES = {"online-quran-classes-for-kids": "Quran Classes for Kids", "online-quran-classes-for-women": "Quran Classes for Women",
+            "noorani-qaida-online": "Noorani Qaida", "learn-quran-online-for-beginners": "Quran Reading (Nazra)",
+            "online-tajweed-classes": "Tajweed Classes", "online-hifz-program": "Hifz Program",
+            "quran-translation-tafseer-classes": "Translation and Tafseer", "online-islamic-studies": "Islamic Studies",
+            "juz-amma-memorization-online": "Juz Amma Memorisation", "online-salah-classes": "Salah (Namaz) Classes",
+            "online-duas-course": "Daily Duas Course", "40-hadith-for-kids": "40 Hadith for Kids",
+            "quran-classes-for-new-muslims": "Classes for New Muslims"}
+
+
+def teach_box(p):
+    slug = None
+    for _t, u in [l.split("=", 1) for l in p.get("side", "").split(";") if "=" in l]:
+        k = u.strip().strip("/")
+        if k in TB_NAMES:
+            slug = k
+            break
+    slug = slug or "online-quran-classes-for-kids"
+    return ('<aside class="teach-box" aria-label="Learn this with a teacher">'
+            f'<img src="../../assets/img/course/{slug}-mascot-120.webp" alt="" width="66" height="66" loading="lazy" decoding="async">'
+            '<div class="tb-txt"><span class="tb-k">Learn this with a teacher</span>'
+            f'<a class="tb-t" href="../../{slug}/">{TB_NAMES[slug]}</a>'
+            '<span class="tb-s">Female teacher &middot; Live 1-on-1 &middot; 2 free classes</span></div>'
+            '<a class="tb-btn" href="#enrol" data-book="teach-box">Book 2 free classes</a></aside>')
+
+
+def with_teach_box(html, p):
+    i = html.find("<h2")
+    box = teach_box(p)
+    return html[:i] + box + html[i:] if i > 0 else box + html
+
+
 def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
     canon = f"{SITE}/blogs/{p['slug']}/"
     img = f"{SITE}/blogs/img/{p['slug']}-og.webp"  # titled version for social sharing
@@ -446,7 +478,7 @@ def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
     out += '<section class="bp-wrap"><div class="container"><div class="bp-layout">'
     out += ('<article class="bp-content">'
             f'<details class="bp-toc-m"><summary>In this article</summary><ol>{toc_items}</ol></details>'
-            + p["html"] +
+            + with_teach_box(p["html"], p) +
             f'<div class="bp-author"><div class="av">{brand_svg}</div><div><strong>Written by the Quran Online Tarteel team</strong>'
             '<p>Quran Online Tarteel is an online Quran academy where female teachers teach children and women live, one to one, '
             'in English, Urdu and Arabic. Read more <a href="../../about-us/">about our academy</a> or see our '

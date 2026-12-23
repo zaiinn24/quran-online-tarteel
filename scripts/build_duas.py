@@ -134,6 +134,26 @@ def head(s, title, desc, url, crumbs, faqs, article=True, date="2026-10-29"):
     return s
 
 
+# "Learn this with a teacher" box under the intro (wayfinding, Dec 2026)
+TB_SALAH = {"namaz-ki-duain", "attahiyat", "durood-e-ibrahim", "dua-e-masura", "dua-e-qunoot", "azkar-after-namaz",
+            "wudu-and-masjid-duas", "azan-ke-baad-ki-dua", "sajda-e-tilawat-ki-dua", "tasbih-fatima"}
+
+
+def teach_box(slug, prefix):
+    if slug in TB_SALAH:
+        c, n = "online-salah-classes", "Salah (Namaz) Classes"
+    elif slug == "ayatul-kursi-and-4-quls":
+        c, n = "juz-amma-memorization-online", "Juz Amma Memorisation"
+    else:
+        c, n = "online-duas-course", "Daily Duas Course"
+    return ('<aside class="teach-box" aria-label="Learn this with a teacher">'
+            f'<img src="{prefix}assets/img/course/{c}-mascot-120.webp" alt="" width="66" height="66" loading="lazy" decoding="async">'
+            '<div class="tb-txt"><span class="tb-k">Learn this with a teacher</span>'
+            f'<a class="tb-t" href="{prefix}{c}/">{n}</a>'
+            '<span class="tb-s">Female teacher &middot; Live 1-on-1 &middot; 2 free classes</span></div>'
+            f'<a class="tb-btn" href="{prefix}free-trial/" data-book="teach-box">Book 2 free classes</a></aside>')
+
+
 def build_page(slug, P, prefix="../../"):
     url = f"{SITE}duas-azkar/{slug}/"
     s = head(TPL, P["title"], P["desc"], url, [("Home", SITE), ("Duas & Azkar", SITE + "duas-azkar/"), (re.sub(r"<[^>]+>", "", P["h1"]), url)], P["faqs"], date=P.get("date", "2026-10-29"))
@@ -148,6 +168,8 @@ def build_page(slug, P, prefix="../../"):
     related = "".join(f'<a class="chip" href="../{o}/">{H.escape(re.sub(r"<[^>]+>", "", PAGES[o]["h1"]))}</a>' for o in ORDER if o != slug)
     body = (f'<section class="sec bg-white"><div class="container"><div class="article prose duas-article">'
             f'<p class="lead-p">{P["intro"]}</p>'
+            + teach_box(slug, prefix) +
+            f''
             f'<div class="dua-layout"><aside class="dua-nav" aria-label="Duas on this page"><div class="dn-head"><span class="dn-n">{n}</span><span>duas on this page</span></div>'
             f'<ol>{toc}</ol><button type="button" class="dn-all" aria-pressed="false">View all on one page</button></aside>'
             f'<div class="dua-stage">{cards}<div class="dua-pager" hidden><button type="button" class="dp-prev">&larr; Previous</button>'

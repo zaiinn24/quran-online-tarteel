@@ -1146,3 +1146,80 @@ img.qot-mm[src*="noorani-qaida-online-mascot"]{border-radius:9px;transform:scale
 @media (max-width:900px){.qot-foot-parade{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 4px 4px;top:-48px;left:14px;right:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}.qot-foot-parade::-webkit-scrollbar{display:none}.qot-foot-parade .qot-mm{width:56px;height:56px}}
 @media (max-width:760px){.qot-foot-bottom{grid-template-columns:1fr;text-align:center}.qot-foot-bottom>span:last-child{text-align:center}}
 @media (max-width:640px){.qot-foot-card{margin-top:84px;padding:62px 20px 0;border-radius:24px}.qot-foot .qot-container{padding:0 12px}.qot-foot-grid{grid-template-columns:1fr 1fr;gap:28px 18px}.qot-foot-grid>div:nth-child(2){grid-row:span 2}.qot-foot-contact-col{grid-column:1/-1}}
+
+/* ===================================================================
+   WAYFINDING (Dec 2026): help every visitor reach what they came for
+   phone action bar, find-your-class picker, page jump bar, live review badge, teacher box
+   =================================================================== */
+.qot-mbar{display:none}
+@media (max-width:760px){
+  .qot-mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:997;display:flex;gap:8px;padding:7px;border-radius:18px;background:rgba(20,17,12,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(226,196,126,.32);box-shadow:0 18px 40px -14px rgba(0,0,0,.65);transition:transform .3s ease,opacity .3s ease}
+  .qot-mbar a{display:flex;align-items:center;justify-content:center;gap:6px;height:46px;border-radius:12px;font-family:'Manrope','Segoe UI',Arial,sans-serif;font-weight:800;font-size:14.5px;line-height:1;text-decoration:none!important;white-space:nowrap}
+  .qot-mbar-book{flex:1;background:linear-gradient(135deg,#e2c47e,#c79b45);color:#14110c!important}
+  .qot-mbar-fees{padding:0 16px;color:#f4ecdb!important;border:1px solid rgba(226,196,126,.38)}
+  .qot-mbar-wa{width:46px;flex-shrink:0;background:#25d366}
+  .qot-mbar-wa svg{width:24px;height:24px;fill:#fff}
+  .qot-wa-float{display:none!important}
+  .qot-foot{padding-bottom:86px}
+  body.qot-typing .qot-mbar{transform:translateY(140%);opacity:0;pointer-events:none}
+}
+
+/* find your class */
+.find-class{position:relative;z-index:2;padding:36px 0 34px;background:#fbf7ee;border-bottom:1px solid #eadfc6}
+.find-class .fc-q{font-family:'Fraunces',Georgia,serif;font-size:clamp(22px,2.3vw,29px);font-weight:600;text-align:center;color:#14110c;margin:0 0 18px;line-height:1.2}
+.fc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.fc-grid a{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:14px 10px 16px;border-radius:18px;background:#fff;border:1px solid #e8dcc2;box-shadow:0 14px 30px -26px rgba(20,17,12,.55);color:#14110c!important;text-decoration:none!important;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.fc-grid a:hover,.fc-grid a:focus-visible{transform:translateY(-4px);border-color:#c79b45;box-shadow:0 22px 36px -24px rgba(20,17,12,.6)}
+.fc-grid img{width:64px;height:64px;object-fit:contain;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.fc-grid a:hover img{transform:translateY(-3px) rotate(-4deg)}
+.fc-grid b{font-size:15.5px;font-weight:800;line-height:1.2}
+.fc-grid small{font-size:12.5px;line-height:1.3;color:#7a6c55}
+.fc-grid .fc-go{position:absolute;top:10px;right:12px;font-size:15px;color:#c79b45;transition:transform .2s}
+.fc-grid a:hover .fc-go{transform:translateX(3px)}
+.fc-more{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:18px 0 0;font-size:14.5px;font-weight:700}
+.fc-more a{color:#86601a!important;text-decoration:none!important;border-bottom:1px solid rgba(134,96,26,.35)}
+.fc-more a:hover{border-bottom-color:#86601a}
+@media (max-width:1024px){.fc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){
+  .find-class{padding:26px 0 24px}
+  .fc-grid{grid-template-columns:1fr 1fr;gap:9px}
+  .fc-grid a{flex-direction:row;text-align:left;align-items:center;gap:9px;padding:10px 26px 10px 10px;border-radius:14px}
+  .fc-grid img{width:44px;height:44px;flex-shrink:0}
+  .fc-grid b{font-size:14px}
+  .fc-grid small{font-size:11.5px;display:block;margin-top:2px}
+  .fc-grid .fc-go{top:50%;right:9px;margin-top:-10px}
+}
+
+/* jump bar on course pages */
+.jump-bar{position:sticky;top:calc(var(--qot-head-h,92px) - 2px);z-index:30;background:rgba(251,247,238,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #e8dcc2;box-shadow:0 10px 24px -20px rgba(20,17,12,.45)}
+.jump-bar .container{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px;white-space:nowrap}
+.jump-bar .container::-webkit-scrollbar{display:none}
+.jb-label{font-family:'Manrope',sans-serif;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#86601a;margin-right:8px;flex-shrink:0}
+.jump-bar a{flex-shrink:0;padding:8px 14px;border-radius:999px;font-family:'Manrope',sans-serif;font-weight:700;font-size:14px;line-height:1.1;color:#14110c!important;text-decoration:none!important;border:1px solid transparent;transition:background-color .2s,border-color .2s}
+.jump-bar a:hover,.jump-bar a.jb-on{background:#fff;border-color:#e3d4b2}
+.jump-bar .jb-find{color:#86601a!important}
+.jump-bar .jb-cta{margin-left:auto;background:#14110c;color:#ffe7a6!important}
+.jump-bar .jb-cta:hover{background:#2a2217;border-color:transparent}
+@media (max-width:760px){.jump-bar{position:relative;top:auto}.jb-label{display:none}.jump-bar .jb-cta{display:none}.jump-bar .container{padding-top:7px;padding-bottom:7px}}
+
+/* live review score (filled only from real reviews) */
+.rv-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 20px;padding:7px 14px 7px 12px;border-radius:999px;background:rgba(255,255,255,.88);border:1px solid rgba(199,155,69,.5);font-family:'Manrope',sans-serif;font-size:13.5px;font-weight:700;line-height:1.2;color:#14110c!important;text-decoration:none!important;box-shadow:0 10px 22px -18px rgba(20,17,12,.6)}
+.rv-badge[hidden]{display:none!important}
+.rv-badge .rb-stars{color:#e0a92e;letter-spacing:1px;font-size:14px}
+.rv-badge:hover{border-color:#c79b45;background:#fff}
+.hero-text .rv-badge{display:inline-flex}
+
+/* learn this with a teacher */
+.teach-box{display:flex;align-items:center;gap:16px;margin:24px 0 30px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,#14110c,#2b2318);border:1px solid rgba(226,196,126,.35);box-shadow:0 20px 40px -30px rgba(20,17,12,.8)}
+.teach-box img{width:66px;height:66px;flex-shrink:0;object-fit:contain}
+.teach-box .tb-txt{min-width:0}
+.teach-box .tb-k{display:block;font-family:'Manrope',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#e2c47e;font-weight:800}
+.teach-box .tb-t{display:inline-block;font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:600;line-height:1.25;color:#fff!important;text-decoration:none!important;margin:3px 0 2px;border:0!important;background:none!important}
+.teach-box .tb-t:hover{color:#e2c47e!important}
+.teach-box .tb-s{display:block;font-family:'Manrope',sans-serif;font-size:13.5px;color:#cfc4ad}
+.teach-box .tb-btn{margin-left:auto;flex-shrink:0;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,#e2c47e,#c79b45);color:#14110c!important;font-family:'Manrope',sans-serif;font-weight:800;font-size:14px;text-decoration:none!important;border:0!important}
+@media (max-width:640px){.teach-box{flex-wrap:wrap;gap:12px}.teach-box img{width:54px;height:54px}.teach-box .tb-txt{flex:1}.teach-box .tb-btn{width:100%;justify-content:center;margin-left:0}}
+.cur-switch[hidden]{display:none!important}
+.fc-grid a>span:not(.fc-go){display:flex;flex-direction:column;align-items:inherit}
+@media (min-width:641px){.fc-grid a>span:not(.fc-go){align-items:center}}
+@media (max-width:760px){.jump-bar .container{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:40px}}

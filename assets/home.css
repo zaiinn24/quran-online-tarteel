@@ -164,3 +164,16 @@ body.hm-court .hm-lanterns i:nth-child(2){left:124px;width:72px;height:180px;tra
 body.hm-court .cta-sec .eyebrow{color:var(--hm-gold-2)!important}
 body.hm-court .cta-sec .form-card::before{border-radius:212px 212px 34px 34px!important}
 @media (max-width:640px){body.hm-court .cta-sec .form-card::before{border-radius:150px 150px 30px 30px!important}}
+/* price line + review score on the cream hero */
+body.hm-court .hero .hero-price{background:rgba(255,255,255,.75);border:1px solid rgba(199,155,69,.6);margin:0 12px 14px 0}
+body.hm-court .hero .hero-price .fee{color:var(--hm-terra)}
+body.hm-court .hero .hero-price .hp-from{color:var(--hm-teal)}
+body.hm-court .hero .hero-price .hp-per,body.hm-court .hero .hero-price .hp-trial{color:var(--hm-ink);font-weight:600}
+body.hm-court .hero .rv-badge{margin:0 0 22px}
+/* lanterns sit above the text: the text column starts lower */
+body.hm-court .hero-text{align-self:end;padding:0 0 84px}
+body.hm-court .find-class{background:var(--hm-plaster) var(--hm-carve);background-size:72px 72px;border-bottom:0}
+body.hm-court .find-class .fc-q{font-family:var(--hm-head);font-weight:400}
+body.hm-court .fc-grid a{border-radius:80px 80px 16px 16px;padding-top:20px;border-color:rgba(199,155,69,.45);background:#fffdf7}
+@media (max-width:960px){body.hm-court .hero-text{align-self:auto;padding:20px 0 26px}}
+@media (max-width:640px){body.hm-court .fc-grid a{border-radius:14px;padding-top:10px}}

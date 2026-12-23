@@ -7,11 +7,18 @@
 
   var form = document.querySelector("[data-review-form]");
   var secs = document.querySelectorAll("[data-reviews]");
-  if (!secs.length && !form) return;
+  var badges = document.querySelectorAll("[data-rv-badge]");
+  if (!secs.length && !form && !badges.length) return;
   /* load every live review (the API allows up to 50); each section shows data-limit cards first, the rest behind a button */
   fetch(API + "?limit=50").then(function (r) { return r.json(); }).then(function (d) {
     if (form) setupForm(d && d.sitekey);
     if (!d || !d.count) return; /* nothing is shown until real reviews exist */
+    badges.forEach(function (b) {
+      var s = b.querySelector(".rb-stars"), x = b.querySelector(".rb-txt");
+      if (s) s.textContent = stars(Math.round(+d.avg));
+      if (x) x.textContent = d.avg + " out of 5 from " + d.count + (d.count === 1 ? " family review" : " family reviews");
+      b.hidden = false;
+    });
     secs.forEach(function (sec) {
       var grid = sec.querySelector(".rv-grid"), sum = sec.querySelector(".rv-sum"), lim = +(sec.getAttribute("data-limit") || 6);
       var extra = [];
