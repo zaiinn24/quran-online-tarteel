@@ -257,3 +257,13 @@
 .ab-promise{--sep-bg:#16120c}
 .ab-promise::before{border-color:rgba(226,196,126,.55)}
 .ab-promise::after{top:-15px}
+
+/* ===== section backgrounds: real desk photo + hand-drawn doodles ===== */
+.ab-hero,.ab-mission{background-image:linear-gradient(rgba(235,225,204,.80),rgba(235,225,204,.86)),url("img/bg/about-desk-1600.webp")!important;background-size:cover!important;background-position:center!important}
+.ab-desk{background-image:linear-gradient(rgba(235,225,204,.84),rgba(235,225,204,.9)),url("img/bg/about-desk-1600.webp"),var(--ab-grain)!important;background-size:cover,cover,auto!important;background-position:center 30%,center 30%,0 0!important;background-attachment:scroll}
+/* doodles: hand-inked stars, arrows, a tiny lantern and swirls, scattered faintly */
+.reviews-sec,.ab-why,.ab-courses{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='420' viewBox='0 0 520 420'%3E%3Cg fill='none' stroke='%2386601a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='.26'%3E%3Cpath d='M60 60l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2z'/%3E%3Cpath d='M420 70c20-12 40 6 30 24s-38 10-30-8'/%3E%3Cpath d='M300 330c30 10 60 4 80-18M370 300l12 12-16 4'/%3E%3Cpath d='M120 300c0-14 8-22 16-28 8 6 16 14 16 28M118 300h36l-2 34h-32zM124 334h28M136 266v-8'/%3E%3Cpath d='M250 140a12 12 0 1 0 9 21a9 9 0 1 1-9-21z'/%3E%3Cpath d='M470 260l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z'/%3E%3Cpath d='M30 200c14-6 28 6 42 0s28-6 42 0'/%3E%3Ccircle cx='200' cy='390' r='3'/%3E%3Ccircle cx='350' cy='190' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),var(--ab-grain)!important;background-size:520px 420px,auto!important}
+.ab-promise{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cg fill='none' stroke='%23c79b45' stroke-width='1' opacity='.13'%3E%3Cpath d='M0 0C60 10 90 40 100 100C40 90 10 60 0 0Z'/%3E%3Cpath d='M300 300C240 290 210 260 200 200C260 210 290 240 300 300Z'/%3E%3Cpath d='M150 120l8 22 22 8-22 8-8 22-8-22-22-8 22-8z'/%3E%3C/g%3E%3C/svg%3E"),var(--ab-grain),repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 1px,transparent 1px 3px)!important;background-size:300px 300px,auto,auto,auto!important}
+.ab-courses{background-color:var(--ab-desk)!important}
+.ab-courses .ab-shelf{position:relative}
+.ab-courses::before{z-index:3}

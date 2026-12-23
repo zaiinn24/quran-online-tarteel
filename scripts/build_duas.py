@@ -204,10 +204,12 @@ def build_hub():
         f'<span class="lt-ar" lang="ar" dir="rtl">{t["ar"]}</span><span class="lt-body"><span class="lt-meta">{t["meta"]}</span>'
         f'<span class="lt-title">{H.escape(t["title"])}</span><span class="lt-desc">{H.escape(t["desc"])}</span></span><span class="lt-go" aria-hidden="true">&rarr;</span></a>'
         for t in tiles)
-    hero = ('<section class="page-hero pattern-dark dua-hero lib-hero"><div class="container"><div class="hero-text" style="max-width:820px">'
-            '<span class="eyebrow">Free Islamic Library</span><h1>Duas &amp; Azkar <span class="gold">in English and Urdu</span></h1>'
+    hero = ('<section class="ms-hero"><div class="container ms-hero-grid"><div class="ms-panel">'
+            '<span class="ms-kicker">Free Islamic Library</span><h1>Duas &amp; Azkar <span class="gold">in English and Urdu</span></h1>'
             '<p class="hero-lead">Authentic duas and azkar from the Quran and Sunnah, each with the Arabic, an easy transliteration, its meaning in English and Roman Urdu, and the reference. Plus free Quran learning guides and our Noorani Qaida PDF.</p>'
-            f'<div class="lib-stats"><span><b>{sum(len(PAGES[o]["items"]) for o in ORDER)}</b> duas</span><span><b>{len(ORDER)}</b> topics</span><span><b>100%</b> Quran &amp; authentic Sunnah</span><span><b>Free</b> for every family</span></div></div></div></section>')
+            f'<div class="lib-stats"><span><b>{sum(len(PAGES[o]["items"]) for o in ORDER)}</b> duas</span><span><b>{len(ORDER)}</b> topics</span><span><b>100%</b> Quran &amp; authentic Sunnah</span><span><b>Free</b> for every family</span></div></div>'
+            '<figure class="ms-arch" aria-hidden="true"><img src="../assets/img/bg/duas-hands-720.webp" srcset="../assets/img/bg/duas-hands-720.webp 720w, ../assets/img/bg/duas-hands-1100.webp 1100w" sizes="(max-width:960px) 80vw, 460px" width="1100" height="1375" alt="" fetchpriority="high" decoding="async"><span class="ms-ar">ٱلْأَذْكَار</span></figure>'
+            '</div></section>')
     body = (f'<section class="sec bg-cream lib-sec"><div class="container"><div class="lib-bar"><div class="lib-search"><input type="search" id="libq" placeholder="Search duas, e.g. sleeping, anxiety, iftar" aria-label="Search the library"></div>'
             f'<div class="lib-tabs" role="group" aria-label="Filter by topic">{tabs}</div></div>'
             f'<div class="lib-grid">{cards}</div><p class="lib-empty" hidden>No matches. Try another word, or <a href="../contact-us/" class="in-link">ask us</a> for a dua.</p>'
@@ -219,6 +221,7 @@ def build_hub():
     s = re.sub(r'<h2>How Many Rakats: Questions Answered</h2>', '<h2>Duas &amp; Azkar: Questions Answered</h2>', s)
     i = s.index('id="faq"'); fa = s.index('<div class="faq-wrap">', i) + len('<div class="faq-wrap">'); fb = s.index('</div></div></section>', fa)
     s = s[:fa] + details(faqs) + s[fb:]
+    s = re.sub(r'(<link rel="stylesheet" href="\.\./assets/site\.css[^"]*">)', r'\1\n<link rel="stylesheet" href="../assets/duas-page.css">', s, count=1)
     s = s.replace('value="Guide: How Many Rakats"', 'value="Duas & Azkar hub"').replace('<body data-nav="resources">', '<body data-nav="duas">')
     os.makedirs(os.path.join(ROOT, "duas-azkar"), exist_ok=True)
     open(os.path.join(ROOT, "duas-azkar", "index.html"), "w").write(s)

@@ -522,19 +522,24 @@ def write_index(posts, ga, icon, sitecss):
               {"@type": "ListItem", "position": 2, "name": "Blog", "item": canon}]}]
     out = head(title, desc, canon, "", ld, "../", ga, icon, sitecss.replace("../../", "../../"), og_img=f"{SITE}/blogs/img/blog-cover-og.webp", og_type="website")
     out = out.replace('href="../../assets/site.css', 'href="../assets/site.css')
+    out = re.sub(r'(<link rel="stylesheet" href="\.\./assets/site\.css[^"]*">)', r'\1\n<link rel="stylesheet" href="../assets/blog-page.css">', out, count=1)
     out += header + "<main>\n"
-    out += ('<section class="page-hero pattern-dark center"><div class="container page-hero-grid"><div class="hero-text">'
-            '<span class="eyebrow">Articles and Guides</span><h1>The Quran Online Tarteel <span class="gold">Blog</span></h1>'
-            '<p class="hero-lead">Practical guides for parents, children and sisters learning the Quran: reading, Tajweed, Hifz, '
-            'duas, salah and Ramadan, written by an academy that teaches in English, Urdu and Arabic.</p></div></div></section>\n')
+    out += ('<section class="np-mast"><div class="container">'
+            '<div class="np-ears"><span class="np-ear"><span class="eyebrow">Articles and Guides</span></span><span class="np-seal" aria-hidden="true"></span><span class="np-ear np-ear-r" aria-hidden="true"></span></div>'
+            '<h1 class="np-title"><span class="np-the">The Quran Online Tarteel</span> <span class="gold">Blog</span></h1>'
+            '<div class="np-rule" aria-hidden="true"></div>'
+            '<p class="hero-lead np-lead">Practical guides for parents, children and sisters learning the Quran: reading, Tajweed, Hifz, '
+            'duas, salah and Ramadan, written by an academy that teaches in English, Urdu and Arabic.</p>'
+            '<figure class="np-photo" aria-hidden="true"><img src="../assets/img/bg/blog-desk-1400.webp" srcset="../assets/img/bg/blog-desk-900.webp 900w, ../assets/img/bg/blog-desk-1400.webp 1400w" sizes="(max-width:960px) 100vw, 1180px" width="1400" height="600" alt="" decoding="async"></figure>'
+            '</div></section>\n')
     chips = '<button type="button" class="on" data-f="all">All articles<span></span></button>' + "".join(
         f'<button type="button" data-f="{s}" id="{s}">{esc(l)}<span></span></button>' for s, l in CATS)
     cards = "".join(card(p, "", pub_attr="url" not in p) for p in items)
-    out += ('<section class="sec bg-cream"><div class="container"><div class="section-head"><span class="eyebrow">Browse by Topic</span>'
+    out += ('<section class="sec bg-cream np-paper"><div class="container"><div class="section-head"><span class="eyebrow">Browse by Topic</span>'
             '<h2>Latest Articles on Learning the Quran</h2></div>'
             f'<div class="bl-filters" role="toolbar" aria-label="Filter articles by category">{chips}</div>'
             f'<div class="bl-grid" id="blGrid">{cards}</div></div></section>\n')
-    out += ('<section class="sec bg-white"><div class="container" style="text-align:center;max-width:820px">'
+    out += ('<section class="sec bg-white np-ad"><div class="container np-ad-box" style="text-align:center;max-width:820px">'
             '<span class="eyebrow">Learn with a Teacher</span><h2>Ready to Learn the Quran Properly?</h2>'
             '<p style="color:var(--muted);margin:14px auto 26px">Articles help, but recitation is learned by listening and being corrected. '
             'Our female teachers teach <a href="../online-quran-classes-for-kids/">online Quran classes for kids</a>, '
