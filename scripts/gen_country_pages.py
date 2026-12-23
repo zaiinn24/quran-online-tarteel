@@ -7,7 +7,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from faqlib import replace_section_items, set_ld
 
-L = lambda h, t: f'<a href="../{h}" class="in-link">{t}</a>'
+import re as _re
+_SCHED = dict(_re.findall(r'"([a-z0-9-]+)":\s*"(\d{4}-\d\d-\d\d)"', open(__import__('os').path.join(__import__('os').path.dirname(__file__), '..', 'functions', '_middleware.js')).read()))
+def L(h, t):
+    # a link to a blog post that is not live yet shows as plain text until its date (handled by the middleware)
+    m = _re.match(r'blogs/([a-z0-9-]+)/', h)
+    pub = f' data-pub="{_SCHED[m.group(1)]}" data-pub-mode="unwrap"' if m and m.group(1) in _SCHED else ''
+    return f'<a href="../{h}" class="in-link"{pub}>{t}</a>'
 PAY = ("Families abroad usually pay by bank transfer or Western Union, or a relative in Pakistan pays for them by JazzCash, Easypaisa or bank transfer. "
        "The fee is paid monthly, in advance, after your " + L("free-trial/", "2 free classes") + ", and we share the payment details on WhatsApp. "
        "We do not take card or PayPal payments at the moment.")
