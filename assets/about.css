@@ -267,3 +267,23 @@
 .ab-courses{background-color:var(--ab-desk)!important}
 .ab-courses .ab-shelf{position:relative}
 .ab-courses::before{z-index:3}
+
+/* ===== teachers: a register / ledger page ===== */
+.ab-teach{background-color:#f6efdf;background-image:var(--ab-grain);padding:20px 0 100px;border-top:3px double rgba(20,17,12,.25)}
+.ab-ledger{max-width:1000px;margin:60px auto 0;background:var(--ab-paper);background-image:var(--ab-grain),repeating-linear-gradient(180deg,transparent 0 37px,rgba(20,50,74,.09) 37px 38px);padding:64px 70px 48px 96px;position:relative;box-shadow:0 2px 0 rgba(20,17,12,.06),0 30px 60px -36px rgba(20,17,12,.55);transform:rotate(-.4deg)}
+.ab-ledger::before{content:"";position:absolute;left:62px;top:0;bottom:0;width:2px;background:rgba(176,64,64,.35)}
+.ab-teach-head{max-width:720px;margin-bottom:30px}
+.ab-teach-head h2{font:600 clamp(32px,3.8vw,52px)/1.04 var(--serif);letter-spacing:-.025em;color:var(--ink);margin:16px 0 12px}
+.ab-teach-head p{font-size:17px;line-height:1.7;color:var(--text);margin:0}
+.ab-reg{list-style:none;margin:0;padding:0;counter-reset:reg}
+.ab-reg li{display:grid;grid-template-columns:84px 1fr auto;align-items:center;gap:24px;padding:16px 0;border-bottom:1px dashed rgba(134,96,26,.45);counter-increment:reg;position:relative}
+.ab-reg li::before{content:counter(reg);position:absolute;left:-58px;font:700 28px/1 var(--ab-hand);color:var(--gold-deep)}
+.ab-cameo{display:block;width:84px;height:100px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px var(--ab-paper),0 0 0 4.5px var(--gold-deep),0 8px 14px -6px rgba(0,0,0,.35)}
+.ab-cameo img{width:100%;height:100%;object-fit:cover;display:block}
+.ab-reg h3{font:600 26px/1.15 var(--serif);color:var(--ink);margin:0 0 4px}
+.ab-reg p{margin:0;font-size:15px;color:var(--muted)}
+.ab-yrs{font:600 30px/1 var(--ab-hand);color:var(--gold-deep);transform:rotate(-3deg);white-space:nowrap}
+.ab-yrs b{font-size:46px;margin-right:4px}
+.ab-teach-foot{margin:26px 0 0;font-size:15px;color:var(--muted)}
+.ab-teach-foot .in-link{font:700 24px/1 var(--ab-hand);color:var(--gold-deep);text-decoration:none;border-bottom:2px solid var(--gold);margin-left:8px}
+@media (max-width:760px){.ab-teach{padding:10px 0 70px}.ab-ledger{padding:44px 22px 34px 56px;margin-top:40px;transform:none}.ab-ledger::before{left:38px}.ab-reg li{grid-template-columns:62px 1fr;gap:14px}.ab-reg li::before{left:-40px;font-size:22px}.ab-cameo{width:62px;height:74px}.ab-reg h3{font-size:21px}.ab-yrs{grid-column:2;font-size:24px}.ab-yrs b{font-size:34px}.ab-teach-foot .in-link{display:inline-block;margin:10px 0 0}}

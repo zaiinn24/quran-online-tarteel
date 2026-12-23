@@ -44,7 +44,7 @@ ADD = {
  },
  "female-quran-teachers": {
   "Are all your Quran teachers female?": f" They teach children under 18, both boys and girls, and adult women. Read our guide on {L('blogs/how-to-choose-a-female-quran-teacher/', 'how to choose a female Quran teacher online')} to know what to look for.",
-  "How are your female Quran teachers checked?": " Every teacher has 10 or more years of teaching experience, and her recitation and teaching are checked by the academy before she teaches. We also listen to feedback from families after the trial and throughout the year.",
+  "How are your female Quran teachers checked?": " Every teacher has at least 5 years of teaching experience, and her recitation and teaching are checked by the academy before she teaches. We also listen to feedback from families after the trial and throughout the year.",
   "Will I have the same teacher every class?": " Staying with one teacher means she knows exactly which letters, rules or pages you find hard. If you ever want a different teacher, we arrange one within 2 to 3 days.",
   "Can I choose a teacher who speaks Urdu or Arabic too?": " Tell us your preferred language when you book. Our teachers explain in English, Urdu or Arabic, and the Quran is always read in Arabic. Children raised abroad usually prefer English, while many mothers choose Urdu.",
   "Can I meet the teacher before paying?": f" The {TRIAL} are with the teacher who will continue with you, so you can judge her patience, corrections and timing first. After the trial, fees are paid monthly in advance.",
@@ -213,7 +213,7 @@ TABLES = {
  "female-quran-teachers": ("What Our Female Teachers Offer", "How our female Quran teachers compare with what families usually look for.",
    ["What families ask for", "With Quran Online Tarteel"],
    [["Teacher gender", "Always a female teacher"], ["Students", "Children under 18 and adult women only"], ["Class format", "Live, one to one, about 30 minutes"],
-    ["Experience", "10 or more years of teaching each"], ["Teaching language", "English, Urdu or Arabic"], ["Parents", "Welcome to sit in on any lesson"],
+    ["Experience", "At least 5 years of teaching each"], ["Teaching language", "English, Urdu or Arabic"], ["Parents", "Welcome to sit in on any lesson"],
     ["Trial", "2 free classes before any payment"]]),
  "online-islamic-studies": ("What Children Learn at Each Age", "Lessons are adjusted to the student's age and level.",
    ["Age", "Typical topics", "Related course"],

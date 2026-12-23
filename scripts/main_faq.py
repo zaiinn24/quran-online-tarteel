@@ -29,7 +29,7 @@ SECTIONS = [
   ("How long does it take to learn the Quran?", "Most beginners finish the Noorani Qaida in 3 to 6 months and read the Quran slowly within 6 to 12 months of regular classes. Fluent reading with Tajweed usually takes one to two years, and full Hifz 2 to 5 years. Read " + L("blogs/how-long-does-it-take-to-learn-quran/", "how long it takes to learn the Quran") + " for realistic timelines at every stage."),
  ]),
  ("Teachers and Safeguarding", "safety", [
-  ("Are all your teachers female?", "Yes. Every teacher at Quran Online Tarteel is a woman with 10 or more years of teaching experience, and her recitation and teaching are checked by the academy before she teaches. Female teachers teach both boys and girls under 18 and adult women. Meet our " + L("female-quran-teachers/", "female Quran teachers") + " or read " + L("blogs/how-to-choose-a-female-quran-teacher/", "how to choose a female Quran teacher") + "."),
+  ("Are all your teachers female?", "Yes. Every teacher at Quran Online Tarteel is a woman with at least 5 years of teaching experience, and her recitation and teaching are checked by the academy before she teaches. Female teachers teach both boys and girls under 18 and adult women. Meet our " + L("female-quran-teachers/", "female Quran teachers") + " or read " + L("blogs/how-to-choose-a-female-quran-teacher/", "how to choose a female Quran teacher") + "."),
   ("Who can join Quran Online Tarteel?", "Girls and boys under 18, from around age 4 or 5, and women of any age can join. We do not enrol adult men, which keeps every class comfortable for families and sisters. See our " + L("online-quran-classes-for-kids/", "Quran classes for kids") + " and " + L("online-quran-classes-for-women/", "Quran classes for women") + " for how lessons work for each group."),
   ("Can parents watch their child's classes?", "Yes, always. Parents are welcome to sit in on any lesson, and the class link and timing are sent to the parent's phone number, never to the child directly. We ask that children's classes take place in a shared family space, not a closed room. Watching a few lessons also shows you how to help with revision at home."),
   ("Do cameras need to be on?", "Young children keep their camera on so the teacher can see them, help them focus and check the page they are reading. For women, the camera is your choice: many sisters show only the mushaf or share the screen. The focus of every class is the recitation, and your privacy always comes first."),
@@ -62,7 +62,7 @@ SECTIONS = [
  ]),
 ]
 
-FACTS = [("Teachers", "Female teachers only, 10+ years of experience"), ("Students", "Girls and boys under 18, and women"),
+FACTS = [("Teachers", "Female teachers only, 5+ years of experience"), ("Students", "Girls and boys under 18, and women"),
          ("Format", "Live, one to one, 25 to 30 minutes (Tafseer 45 to 60)"), ("Languages", "English, Urdu or Arabic"),
          ("Plans", "2 days a week, 4 days a week or weekends"), ("Free trial", "2 free classes, no card needed"),
          ("Payment", "Monthly, in advance, after the free trial"), ("Refunds", "100% within the first 2 classes of a paid month, 50% by mid-month"),

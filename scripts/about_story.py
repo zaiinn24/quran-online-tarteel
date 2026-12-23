@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Step 9: About page story in the founder's (a mother's) voice + 'Our promise to every parent' + homepage founder note.
-Facts used are only the ones the owner confirmed: teaching since 2010, 500+ children taught worldwide, female teachers with 10+ years'
+Facts used are only the ones the owner confirmed: teaching since 2010, 500+ children taught worldwide, female teachers with 5+ years'
 experience, recitation checked before teaching, parents may sit in, link goes to the parent's phone, children keep camera on,
 teacher camera off (turned on once if parents want to confirm she is a woman), no recordings, same teacher. Idempotent."""
 import os, re, json
@@ -37,13 +37,13 @@ STORY = (
     '<div class="letter-card"><span class="q-mark" aria-hidden="true">&ldquo;</span>'
     '<p class="letter-salam">Assalamu alaikum,</p>'
     '<p>I began teaching the Quran in 2010, one child at a time. As a mother, I know the questions that sit in a parent&rsquo;s heart before the first lesson: <em>Will the teacher be patient with my child? Will my daughter feel safe? Will my son really learn, or just sit in front of a screen?</em></p>'
-    '<p>Those questions shaped everything we do. Every teacher here is a woman with more than ten years of teaching, and before she teaches a single child we listen to her recitation and watch how she teaches. Parents can sit in on any lesson, and the class link always comes to your phone, not your child&rsquo;s.</p>'
+    '<p>Those questions shaped everything we do. Every teacher here is a woman with at least five years of teaching, and before she teaches a single child we listen to her recitation and watch how she teaches. Parents can sit in on any lesson, and the class link always comes to your phone, not your child&rsquo;s.</p>'
     '<p>Since then, more than 500 children around the world have learned with us. Some started with the Arabic alphabet and now read the Quran by themselves. And it is never too late: mothers learn with us too, gently and at their own pace. Nothing makes me happier.</p>'
     '<p class="letter-ur" lang="ur-Latn">Mera khwab bas itna hai ke har bacha Quran ko sahi bhi parhe aur pyaar se bhi.</p>'
     '<p class="letter-en-small">(My only dream is that every child reads the Quran correctly, and with love.)</p>'
     '<p class="letter-sign"><span>With duas for your family,</span><b>Founder, Quran Online Tarteel</b></p></div>'
     '<div class="story-stats"><div><b>2010</b><span>Teaching since</span></div><div><b>500+</b><span>Children taught worldwide</span></div>'
-    '<div><b>10+ yrs</b><span>Experience, every teacher</span></div><div><b>1 to 1</b><span>Every single class</span></div></div>'
+    '<div><b>5+ yrs</b><span>Experience, every teacher</span></div><div><b>1 to 1</b><span>Every single class</span></div></div>'
     '</div></div></div></section><!--/STORY-->')
 
 PROMISES = [

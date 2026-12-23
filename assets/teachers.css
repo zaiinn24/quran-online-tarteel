@@ -1,0 +1,16 @@
+/* Meet Our Female Quran Teachers: arched portrait cards. Loaded on /female-quran-teachers/ only. */
+.tch-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:10px}
+.tch-card{background:#fffaf0;border-radius:200px 200px 18px 18px;padding:14px 14px 22px;text-align:center;box-shadow:0 1px 0 rgba(20,17,12,.06),0 18px 34px -22px rgba(20,17,12,.45);border:1px solid rgba(199,155,69,.35);transition:transform .25s ease}
+.tch-card:hover{transform:translateY(-6px)}
+.tch-arch{border-radius:200px 200px 10px 10px;overflow:hidden;box-shadow:inset 0 0 0 3px #c79b45;aspect-ratio:5/6;background:#f1e4c6;position:relative}
+.tch-arch::after{content:"";position:absolute;inset:6px;border-radius:200px 200px 6px 6px;border:1px solid rgba(255,250,240,.6);pointer-events:none}
+.tch-arch img{display:block;width:100%;height:100%;object-fit:cover}
+.tch-card h3{font-family:var(--serif,Georgia,serif);font-size:21px;line-height:1.2;margin:16px 0 6px;color:var(--ink,#14110c)}
+.tch-yrs{margin:0 0 12px;font-size:14.5px;color:var(--muted,#6b5e4b)}
+.tch-yrs b{display:block;font-family:var(--serif,Georgia,serif);font-size:34px;line-height:1;color:#a07a2c;margin-bottom:2px}
+.tch-lang{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:0}
+.tch-lang span{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6d5320;background:rgba(199,155,69,.14);border:1px solid rgba(199,155,69,.4);border-radius:99px;padding:4px 9px}
+.tch-note{text-align:center;max-width:720px;margin:34px auto 0;color:var(--muted,#6b5e4b);font-size:15.5px;line-height:1.7}
+.tch-note .in-link{font-weight:700;white-space:nowrap}
+@media (max-width:1100px) and (min-width:641px){.tch-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.tch-card{grid-column:span 2}.tch-card:nth-child(4){grid-column:2/span 2}}
+@media (max-width:640px){.tch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tch-card{padding:10px 10px 18px;grid-column:auto}.tch-card:nth-child(5){grid-column:1/-1;max-width:calc(50% - 7px);justify-self:center;width:100%}.tch-card h3{font-size:18px}.tch-yrs b{font-size:28px}.tch-lang span{font-size:10.5px;padding:3px 7px}}
