@@ -52,5 +52,5 @@ body.sk-cards .cta-sec::before{display:none}
 body.sk-cards .cta-sec h2{font-family:"Nunito",var(--sans)!important;font-weight:800}
 body.sk-cards .cta-sec .form-card{border-radius:20px!important}
 body.sk-cards .cta-sec .form-card::before{display:none}
-@media (max-width:960px){body.sk-cards .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:130px}body.sk-cards .sk-deco i{display:none}}
+@media (max-width:960px){body.sk-cards .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:130px}body.sk-cards .sk-deco{display:none}}
 @media (max-width:640px){body.sk-cards .sk-mascot{top:-90px;width:104px}body.sk-cards .fcard{transform:none!important}}

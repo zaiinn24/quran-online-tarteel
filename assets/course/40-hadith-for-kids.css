@@ -53,5 +53,5 @@ body.sk-comic .cta-sec h2{font-family:"Bangers",sans-serif!important;font-weight
 body.sk-comic .cta-sec h2 .gold{color:#f2c14e!important;font-style:normal}
 body.sk-comic .cta-sec .form-card{border-radius:6px!important;box-shadow:10px 10px 0 #f2c14e!important;border:5px solid #f2c14e!important}
 body.sk-comic .cta-sec .form-card::before{display:none}
-@media (max-width:960px){body.sk-comic .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-comic .sk-deco i{display:none}}
+@media (max-width:960px){body.sk-comic .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-comic .sk-deco{display:none}}
 @media (max-width:640px){body.sk-comic .sk-mascot{top:-92px;width:110px}body.sk-comic .sk-hero .hero-text{padding:20px 16px;transform:none}body.sk-comic .fcard,body.sk-comic .ti-card,body.sk-comic .step{transform:none!important}}
