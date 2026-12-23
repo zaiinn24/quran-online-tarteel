@@ -1,0 +1,67 @@
+/* Course page skins: shared component layer. Each page file sets the variables below and adds its own hero art,
+   section backgrounds and extra touches. Loaded on course pages only. */
+body[class^="sk-"]{--sk-ink:#14110c;--sk-gold:#c79b45;--sk-gold2:#e2c47e;--sk-deep:#86601a;--sk-paper:#fbf7ee;--sk-paper2:#f4ecdb;
+--sk-h:var(--serif);--sk-hw:600;--sk-hcase:none;--sk-htrack:-.02em;--sk-hsize:clamp(30px,3.4vw,46px);--sk-body:var(--sans);--sk-label:var(--sans);
+--sk-card:#fff;--sk-card-b:1px solid rgba(20,17,12,.12);--sk-r:20px;--sk-shadow:0 18px 36px -26px rgba(20,17,12,.45);
+--sk-feat:#14110c;--sk-feat-c:#f4ecdb;--sk-btn:#c79b45;--sk-btn-c:#14110c;--sk-btn-r:999px;--sk-btn-sh:none;
+--sk-node:#14110c;--sk-node-c:#e2c47e;--sk-node-r:12px;--sk-sec1:#fbf7ee;--sk-sec2:#f4ecdb;--sk-eyebrow-c:#86601a}
+body[class^="sk-"] main{font-family:var(--sk-body)}
+/* section colours */
+body[class^="sk-"] .sec.bg-cream,body[class^="sk-"] .sec.bg-white{background-color:var(--sk-sec1)!important}
+body[class^="sk-"] .sec.bg-cream-2{background-color:var(--sk-sec2)!important}
+body[class^="sk-"] .sec{position:relative;isolation:isolate;overflow:hidden}
+body[class^="sk-"] .sec>.container{position:relative;z-index:1}
+body[class^="sk-"] .divider{display:none}
+/* headings and labels */
+body[class^="sk-"] main h2{font-family:var(--sk-h);font-weight:var(--sk-hw);text-transform:var(--sk-hcase);letter-spacing:var(--sk-htrack)}
+body[class^="sk-"] .section-head h2,body[class^="sk-"] .prose h2,body[class^="sk-"] .qb-txt h2,body[class^="sk-"] .cta-text h2{font-size:var(--sk-hsize);line-height:1.1}
+body[class^="sk-"] main h3,body[class^="sk-"] .lay-ttl,body[class^="sk-"] .pl-head{font-family:var(--sk-h);font-weight:var(--sk-hw);letter-spacing:calc(var(--sk-htrack) / 2)}
+body[class^="sk-"] main .eyebrow{font-family:var(--sk-label);color:var(--sk-eyebrow-c)}
+body[class^="sk-"] .lk{font-family:var(--sk-label)}
+/* cards: every card type on the course pages */
+body[class^="sk-"] .fcard,body[class^="sk-"] .lp-card,body[class^="sk-"] .tl-card,body[class^="sk-"] .ti-card,body[class^="sk-"] .ch-card,body[class^="sk-"] .cy-card,body[class^="sk-"] .pl-card,body[class^="sk-"] .wd-card,body[class^="sk-"] .lay-vs,body[class^="sk-"] .rv-card,body[class^="sk-"] .lb-card,body[class^="sk-"] .fee-card,body[class^="sk-"] .faq,body[class^="sk-"] .step{background:var(--sk-card)!important;border:var(--sk-card-b)!important;border-radius:var(--sk-r)!important;box-shadow:var(--sk-shadow)!important}
+body[class^="sk-"] .lay-num>.fcard{padding-left:78px!important}
+body[class^="sk-"] .lay-bento>.fcard:first-child,body[class^="sk-"] .fcard.feat{background:var(--sk-feat)!important;color:var(--sk-feat-c)}
+body[class^="sk-"] .lay-bento>.fcard:first-child h3{color:var(--sk-feat-c)!important}
+body[class^="sk-"] .lay-bento>.fcard:first-child p{color:var(--sk-feat-c)!important;opacity:.85}
+body[class^="sk-"] .step{padding:26px 22px 24px!important}
+body[class^="sk-"] .ch-then{background:var(--sk-feat)!important;color:var(--sk-feat-c)!important}
+body[class^="sk-"] .pl-head{background:var(--sk-feat)!important;color:var(--sk-feat-c)!important}
+/* numbers / nodes */
+body[class^="sk-"] .lp-node,body[class^="sk-"] .tl-badge,body[class^="sk-"] .cy-ring,body[class^="sk-"] .ti-num,body[class^="sk-"] .ti-badge{background:var(--sk-node)!important;color:var(--sk-node-c)!important;border-color:var(--sk-gold)!important}
+body[class^="sk-"] .lp-node{border-radius:var(--sk-node-r)!important}
+body[class^="sk-"] .step-n::before{background:var(--sk-node)!important;border-radius:var(--sk-node-r)!important}
+body[class^="sk-"] .step-n span,body[class^="sk-"] .lp-node b{color:var(--sk-node-c)!important;font-family:var(--sk-h)!important}
+/* buttons and chips */
+body[class^="sk-"] main .btn-gold,body[class^="sk-"] main .btn-dark{background:var(--sk-btn)!important;color:var(--sk-btn-c)!important;border-radius:var(--sk-btn-r)!important;box-shadow:var(--sk-btn-sh)!important;border:0!important}
+body[class^="sk-"] main .btn{border-radius:var(--sk-btn-r)!important}
+body[class^="sk-"] .chip{border-radius:var(--sk-btn-r)!important;font-family:var(--sk-label)}
+/* blocks */
+body[class^="sk-"] .mini-cta,body[class^="sk-"] .qaida-band .qb-in{background:var(--sk-feat)!important;border-radius:var(--sk-r)!important;color:var(--sk-feat-c)}
+body[class^="sk-"] .mini-cta h3,body[class^="sk-"] .qaida-band h2{color:var(--sk-feat-c)!important}
+body[class^="sk-"] .note-box{border-radius:var(--sk-r)!important}
+/* hero */
+body[class^="sk-"] .sk-hero{position:relative;overflow:hidden;isolation:isolate}
+body[class^="sk-"] .sk-hero .container{position:relative;z-index:2}
+body[class^="sk-"] .sk-deco{position:absolute;inset:0;z-index:0;pointer-events:none}
+body[class^="sk-"] .sk-deco i{position:absolute;display:block}
+body[class^="sk-"] .hero-right{position:relative}
+body[class^="sk-"] .sk-mascot{position:absolute;z-index:3;pointer-events:none;width:200px;height:auto;filter:drop-shadow(0 16px 18px rgba(0,0,0,.28))}
+body[class^="sk-"] .hero-right .form-card{position:relative;z-index:2}
+body[class^="sk-"] .sk-hero h1{font-family:var(--sk-h);font-weight:var(--sk-hw);text-transform:var(--sk-hcase);letter-spacing:var(--sk-htrack)}
+body[class^="sk-"] .sk-hero h1 .gold{font-style:normal}
+/* split photos */
+body[class^="sk-"] .sk-photo{max-width:520px}
+body[class^="sk-"] .sk-photo img{display:block;width:100%;height:auto}
+body[class^="sk-"] .sk-photo::after{display:none}
+body[class^="sk-"] .sk-photo-m img{max-width:380px;margin:0 auto;filter:drop-shadow(0 22px 22px rgba(0,0,0,.25))}
+/* forms */
+body[class^="sk-"] .form-card .btn{border-radius:var(--sk-btn-r)!important}
+@media (max-width:960px){
+  body[class^="sk-"] .sk-mascot{width:130px}
+  body[class^="sk-"] .lay-num>.fcard{padding-left:64px!important}
+}
+@media (max-width:640px){
+  body[class^="sk-"] .sk-mascot{width:96px}
+  body[class^="sk-"] .section-head h2,body[class^="sk-"] .prose h2,body[class^="sk-"] .qb-txt h2,body[class^="sk-"] .cta-text h2{font-size:clamp(26px,7.6vw,34px)}
+}

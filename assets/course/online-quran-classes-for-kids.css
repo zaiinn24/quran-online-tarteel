@@ -1,0 +1,66 @@
+/* Kids: sunny storybook. Rounded Fredoka type, sticker cards, sun, clouds and stars, scalloped section edges. */
+@font-face{font-family:"Fredoka";font-weight:600;font-display:swap;src:url("../fonts/fredoka-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Fredoka";font-weight:700;font-display:swap;src:url("../fonts/fredoka-latin-700-normal.woff2") format("woff2")}
+body.sk-kids{--sk-h:"Fredoka",var(--sans);--sk-hw:700;--sk-htrack:0;--sk-hsize:clamp(30px,3.6vw,48px);
+--sk-card:#fff;--sk-card-b:3px solid #ecd49a;--sk-r:28px;--sk-shadow:7px 7px 0 #e8c97a;
+--sk-feat:#c79b45;--sk-feat-c:#14110c;--sk-btn:#14110c;--sk-btn-c:#ffe9a8;--sk-btn-sh:4px 4px 0 #c79b45;
+--sk-node:#c79b45;--sk-node-c:#14110c;--sk-node-r:50%;--sk-sec1:#fffaf0;--sk-sec2:#fdf0d2;--sk-eyebrow-c:#a8741c;
+--kd-stars:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='300'%3E%3Cg fill='%23e7c46f' opacity='.45'%3E%3Cpath d='M40 40l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z'/%3E%3Cpath d='M290 70l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z'/%3E%3Cpath d='M180 230a16 16 0 1 0 12 28a12 12 0 1 1-12-28z'/%3E%3Ccircle cx='120' cy='160' r='4'/%3E%3Ccircle cx='330' cy='240' r='5'/%3E%3Ccircle cx='240' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E")}
+body.sk-kids main .eyebrow{font-weight:800;letter-spacing:.08em}
+body.sk-kids main .eyebrow::before,body.sk-kids main .eyebrow::after{width:10px;height:10px;border-radius:50%;background:#e8c97a;opacity:1}
+body.sk-kids .section-head h2{position:relative;display:inline-block}
+body.sk-kids .section-head h2::after{content:"";display:block;height:12px;margin:6px auto 0;width:min(220px,60%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 6Q12 0 22 6T42 6T62 6T82 6T102 6T118 6' fill='none' stroke='%23c79b45' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+body.sk-kids .fcard:nth-child(odd),body.sk-kids .step:nth-child(odd){transform:rotate(-1deg)}
+body.sk-kids .fcard:nth-child(even),body.sk-kids .step:nth-child(even){transform:rotate(1deg)}
+body.sk-kids .fcard:hover,body.sk-kids .step:hover{transform:rotate(0) translateY(-4px)}
+body.sk-kids .fcard .ar-mark{color:rgba(199,155,69,.55)!important}
+/* sections: stars, scalloped tops, sunny photo frame */
+body.sk-kids .sec{background-image:var(--kd-stars);background-size:360px 300px}
+body.sk-kids .sec::before{content:"";position:absolute;z-index:0;left:0;right:0;top:-1px;height:22px;background:radial-gradient(circle at 18px -4px,transparent 17px,currentColor 18px) 0 0/36px 22px repeat-x;color:transparent}
+body.sk-kids .sec.bg-cream-2::before{color:#fffaf0}
+body.sk-kids .sec.bg-cream::before,body.sk-kids .sec.bg-white::before{color:#fdf0d2}
+body.sk-kids .sk-photo{border-radius:44px;overflow:hidden;border:6px solid #fff;box-shadow:10px 10px 0 #e8c97a,0 30px 50px -30px rgba(60,40,10,.5);transform:rotate(1.5deg)}
+body.sk-kids .sk-photo-m{border:0;box-shadow:none;transform:none;border-radius:0;overflow:visible}
+body.sk-kids .sk-photo-m::before{content:"";position:absolute;inset:8% 8% 2%;border-radius:50%;background:#fde7a7;z-index:-1}
+/* hero: sunny morning sky */
+body.sk-kids .sk-hero{background:linear-gradient(180deg,#fff3cf 0%,#fffaf0 70%)!important;color:#14110c}
+body.sk-kids .sk-hero .eyebrow{color:#a8741c}
+body.sk-kids .sk-hero h1{color:#14110c;font-size:clamp(36px,4.4vw,60px);line-height:1.08}
+body.sk-kids .sk-hero h1 .gold{color:#c27f0e!important;display:inline-block;background:#ffe39a;border-radius:18px;padding:0 12px;transform:rotate(-1.5deg)}
+body.sk-kids .sk-hero .hero-lead{color:#3a3226}
+body.sk-kids .sk-hero .hero-points li{color:#14110c;background:#fff;border:2.5px solid #ecd49a;border-radius:999px;padding:8px 14px}
+body.sk-kids .sk-hero .hero-price{background:#fff;border:2.5px dashed #c79b45;color:#14110c}
+body.sk-kids .sk-hero .hero-price .fee{color:#a8741c}
+body.sk-kids .sk-hero .hero-price .hp-from{color:#86601a}
+body.sk-kids .sk-deco i:nth-child(1){left:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#ffd66b 46%,transparent 47%),repeating-conic-gradient(#ffd66b 0 8deg,transparent 8deg 22deg);opacity:.85;animation:kdSpin 60s linear infinite}
+body.sk-kids .sk-deco i:nth-child(2){right:8%;top:40px;width:150px;height:46px;background:#fff;border-radius:46px;box-shadow:40px -18px 0 4px #fff,80px 4px 0 -4px #fff;opacity:.95}
+body.sk-kids .sk-deco i:nth-child(3){left:36%;top:30px;width:110px;height:34px;background:#fff;border-radius:34px;box-shadow:30px -14px 0 2px #fff;opacity:.85}
+body.sk-kids .sk-deco i:nth-child(4){left:0;right:0;bottom:0;height:60px;background:radial-gradient(ellipse at 20% 100%,#f6dc96 60%,transparent 61%),radial-gradient(ellipse at 70% 100%,#f1cf78 55%,transparent 56%);opacity:.7}
+body.sk-kids .sk-deco i:nth-child(5){left:42%;bottom:90px;width:26px;height:26px;background:#e8c97a;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+body.sk-kids .sk-deco i:nth-child(6){right:3%;bottom:120px;width:18px;height:18px;background:#e8c97a;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes kdSpin{to{transform:rotate(360deg)}}
+body.sk-kids .sk-mascot{left:-120px;bottom:-30px;width:210px;animation:kdBob 3.4s ease-in-out infinite}
+@keyframes kdBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+body.sk-kids .sk-hero .form-card{border-radius:34px!important;border:3px dashed #c79b45!important;background:#fff!important;box-shadow:10px 10px 0 #e8c97a!important}
+body.sk-kids .sk-hero .form-card::before{display:none}
+body.sk-kids .sk-hero .form-card>svg{display:none}
+body.sk-kids .form-card h2{font-family:"Fredoka",var(--sans)!important;font-weight:700}
+/* night-time enrol section */
+body.sk-kids .cta-sec{background:#1b1630!important;background-image:var(--kd-stars),radial-gradient(ellipse at 80% 20%,rgba(255,214,107,.25),transparent 50%)!important;background-size:360px 300px,auto!important}
+body.sk-kids .cta-sec::before{display:none}
+body.sk-kids .cta-sec .form-card{border-radius:30px!important;box-shadow:10px 10px 0 #c79b45!important}
+body.sk-kids .cta-sec .form-card::before{display:none}
+body.sk-kids .cta-sec h2 .gold{color:#ffd66b!important;font-style:normal}
+body.sk-kids .faq{border-radius:24px!important}
+body.sk-kids .faq .pm{background:#ffe39a!important}
+body.sk-kids .lb-card{transform:rotate(-.6deg)}
+body.sk-kids .lb-card:nth-child(even){transform:rotate(.6deg)}
+@media (max-width:960px){
+  body.sk-kids .sk-mascot{left:auto;right:-6px;top:-70px;bottom:auto;width:120px}
+}
+@media (max-width:640px){
+  body.sk-kids .sk-deco i:nth-child(1){width:170px;height:170px}
+  body.sk-kids .sk-mascot{top:-60px;width:96px}
+  body.sk-kids .fcard,body.sk-kids .step{transform:none!important}
+}
+@media (prefers-reduced-motion:reduce){body.sk-kids .sk-mascot,body.sk-kids .sk-deco i{animation:none}}

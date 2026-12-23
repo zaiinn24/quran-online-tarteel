@@ -1,0 +1,72 @@
+/* Noorani Qaida: chalkboard classroom. Chalk lettering (Cabin Sketch), dark boards with wooden frames,
+   exercise-book paper, Arabic letter blocks. */
+@font-face{font-family:"Cabin Sketch";font-weight:400;font-display:swap;src:url("../fonts/cabin-sketch-latin-400-normal.woff2") format("woff2")}
+body.sk-qaida{--sk-h:"Cabin Sketch",var(--sans);--sk-hw:400;--sk-htrack:.01em;--sk-hsize:clamp(32px,3.8vw,52px);
+--sk-card:#fffef8;--sk-card-b:1px solid #d9cfb6;--sk-r:4px;--sk-shadow:0 2px 0 #e6dcc4,0 16px 26px -20px rgba(30,25,15,.6);
+--sk-feat:#22201b;--sk-feat-c:#f3efe2;--sk-btn:#c79b45;--sk-btn-c:#14110c;--sk-btn-r:6px;--sk-btn-sh:0 3px 0 #86601a;
+--sk-node:#22201b;--sk-node-c:#fff7d6;--sk-node-r:6px;--sk-sec1:#fbf8ee;--sk-sec2:#22201b;--sk-eyebrow-c:#b4462c;
+--qa-board:#22201b;--qa-chalk:rgba(255,255,255,.88);
+--qa-smudge:radial-gradient(ellipse 30% 20% at 20% 30%,rgba(255,255,255,.05),transparent 70%),radial-gradient(ellipse 25% 18% at 75% 70%,rgba(255,255,255,.045),transparent 70%),radial-gradient(ellipse 40% 25% at 60% 15%,rgba(255,255,255,.035),transparent 70%);
+--qa-ruled:repeating-linear-gradient(transparent 0 33px,rgba(120,150,190,.22) 33px 34px)}
+body.sk-qaida main .eyebrow{font-family:"Cabin Sketch",var(--sans);font-size:20px;letter-spacing:.04em;text-transform:none}
+body.sk-qaida main .eyebrow::before,body.sk-qaida main .eyebrow::after{display:none}
+/* paper sections: exercise book */
+body.sk-qaida .sec.bg-cream,body.sk-qaida .sec.bg-white{background-image:linear-gradient(90deg,transparent 0 70px,rgba(180,70,44,.35) 70px 72px,transparent 72px),var(--qa-ruled)!important;background-size:100% 100%,100% 34px!important}
+/* board sections: chalkboard with wooden frame */
+body.sk-qaida .sec.bg-cream-2{background-image:var(--qa-smudge)!important;color:var(--qa-chalk);border-top:14px solid #8a6438;border-bottom:14px solid #6e4e2b;box-shadow:inset 0 10px 18px -8px rgba(0,0,0,.6),inset 0 -10px 18px -8px rgba(0,0,0,.6)}
+body.sk-qaida .sec.bg-cream-2 .section-head h2,body.sk-qaida .sec.bg-cream-2 h2,body.sk-qaida .sec.bg-cream-2 .prose h2{color:#fffdf2}
+body.sk-qaida .sec.bg-cream-2 .section-head p,body.sk-qaida .sec.bg-cream-2 .prose p{color:rgba(255,253,242,.82)}
+body.sk-qaida .sec.bg-cream-2 .eyebrow{color:#ffd88a}
+body.sk-qaida .sec.bg-cream-2::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(#7a5730,#5e4122);box-shadow:0 -2px 0 rgba(0,0,0,.25)}
+body.sk-qaida .sec.bg-cream-2 .ti-card,body.sk-qaida .sec.bg-cream-2 .lp-card,body.sk-qaida .sec.bg-cream-2 .fcard,body.sk-qaida .sec.bg-cream-2 .fee-card,body.sk-qaida .sec.bg-cream-2 .rv-card{background:transparent!important;border:2px dashed rgba(255,255,255,.55)!important;box-shadow:none!important;color:#fffdf2}
+body.sk-qaida .sec.bg-cream-2 .ti-card *,body.sk-qaida .sec.bg-cream-2 .lp-card *,body.sk-qaida .sec.bg-cream-2 .fcard *{color:#fffdf2}
+body.sk-qaida .sec.bg-cream-2 .lk{color:#ffd88a!important}
+body.sk-qaida .sec.bg-cream-2 .ti-ar{color:#ffe7a3!important;font-size:46px}
+body.sk-qaida .sec.bg-cream-2 .fee-card{background:#fffef8!important;border:0!important;color:#14110c}
+body.sk-qaida .sec.bg-cream-2 .fee-card *{color:inherit}
+/* cards on paper: index cards with a paper clip */
+body.sk-qaida .sec:not(.bg-cream-2) .fcard,body.sk-qaida .sec:not(.bg-cream-2) .lp-card,body.sk-qaida .sec:not(.bg-cream-2) .step{background-image:repeating-linear-gradient(transparent 0 27px,rgba(120,150,190,.25) 27px 28px)!important;background-position:0 46px!important}
+body.sk-qaida .sec:not(.bg-cream-2) .fgrid:not(.lay-alert):not(.lay-num):not(.lay-quote)>.fcard::after{content:"";position:absolute;right:22px;top:-12px;width:14px;height:38px;border:3px solid #9a9a9a;border-radius:8px;border-bottom-color:transparent;transform:rotate(8deg);background:none!important;left:auto!important}
+body.sk-qaida .lay-alert .fcard{border-left:6px solid #b4462c!important}
+/* letter blocks */
+body.sk-qaida .sk-blocks{display:none}
+/* photo */
+body.sk-qaida .sk-photo{padding:14px;background:#8a6438;border-radius:6px;box-shadow:0 30px 50px -30px rgba(0,0,0,.6);transform:rotate(-1.2deg)}
+body.sk-qaida .sk-photo img{border-radius:2px}
+body.sk-qaida .sk-photo-m{padding:14px;background:#6e4e2b;transform:rotate(1.2deg)}
+/* hero: big chalkboard */
+body.sk-qaida .sk-hero{background:var(--qa-board)!important;background-image:var(--qa-smudge)!important;border-bottom:18px solid #8a6438;box-shadow:inset 0 -6px 0 #6e4e2b}
+body.sk-qaida .sk-hero h1{color:#fffdf2;font-size:clamp(38px,4.6vw,66px);line-height:1.05}
+body.sk-qaida .sk-hero h1 .gold{color:#ffd88a!important}
+body.sk-qaida .sk-hero .eyebrow{color:#ffd88a;font-family:"Cabin Sketch",var(--sans);font-size:20px;text-transform:none;letter-spacing:.04em}
+body.sk-qaida .sk-hero .eyebrow::before,body.sk-qaida .sk-hero .eyebrow::after{display:none}
+body.sk-qaida .sk-hero .hero-lead{color:rgba(255,253,242,.85)}
+body.sk-qaida .sk-hero .hero-points li{color:#fffdf2}
+body.sk-qaida .sk-hero .hero-price{border:2px dashed rgba(255,255,255,.5);background:transparent}
+body.sk-qaida .sk-deco i:nth-child(-n+5){width:64px;height:64px;display:grid;place-items:center;font:700 34px/1 var(--arabic);color:#14110c;background:#f2d38c;border-radius:6px;box-shadow:inset -6px -6px 0 rgba(0,0,0,.14),0 8px 0 #b98d3e,0 14px 16px rgba(0,0,0,.4)}
+body.sk-qaida .sk-deco i:nth-child(1){left:3%;bottom:40px;transform:rotate(-8deg)}
+body.sk-qaida .sk-deco i:nth-child(1)::before{content:"\0627"}
+body.sk-qaida .sk-deco i:nth-child(2){left:calc(3% + 74px);bottom:30px;transform:rotate(5deg);background:#e9c9a4}
+body.sk-qaida .sk-deco i:nth-child(2)::before{content:"\0628"}
+body.sk-qaida .sk-deco i:nth-child(3){left:calc(3% + 36px);bottom:108px;transform:rotate(-3deg);background:#f6e2a8}
+body.sk-qaida .sk-deco i:nth-child(3)::before{content:"\062A"}
+body.sk-qaida .sk-deco i:nth-child(4){right:2%;top:24px;transform:rotate(10deg);width:52px;height:52px;font-size:28px}
+body.sk-qaida .sk-deco i:nth-child(4)::before{content:"\062B"}
+body.sk-qaida .sk-deco i:nth-child(5){left:46%;top:18px;transform:rotate(-12deg);width:48px;height:48px;font-size:26px;background:#e9c9a4}
+body.sk-qaida .sk-deco i:nth-child(5)::before{content:"\062C"}
+body.sk-qaida .sk-deco i:nth-child(6){left:40%;bottom:24px;width:180px;height:14px;background:#efe9dc;border-radius:3px;box-shadow:0 4px 0 #b8b1a1;transform:rotate(-4deg)}
+body.sk-qaida .sk-mascot{left:-200px;bottom:0;width:230px;border:10px solid #8a6438;border-radius:4px;filter:none;box-shadow:0 18px 30px rgba(0,0,0,.5);transform:rotate(-3deg)}
+body.sk-qaida .sk-hero .form-card{border-radius:6px!important;background:#fffef8!important;background-image:repeating-linear-gradient(transparent 0 33px,rgba(120,150,190,.18) 33px 34px)!important;box-shadow:0 30px 50px -24px rgba(0,0,0,.7)!important;border:0!important}
+body.sk-qaida .sk-hero .form-card::before{display:none}
+body.sk-qaida .sk-hero .form-card>svg{display:none}
+body.sk-qaida .form-card h2{font-family:"Cabin Sketch",var(--sans)!important;font-weight:400;font-size:30px!important}
+body.sk-qaida .qaida-band .qb-in{border:14px solid #8a6438;border-radius:4px!important;background-image:var(--qa-smudge)!important}
+body.sk-qaida .qaida-band .qb-ar{color:#ffe7a3!important}
+body.sk-qaida .cta-sec{background:var(--qa-board)!important;background-image:var(--qa-smudge)!important;border-top:16px solid #8a6438}
+body.sk-qaida .cta-sec::before{display:none}
+body.sk-qaida .cta-sec h2{font-family:"Cabin Sketch",var(--sans)!important;font-weight:400}
+body.sk-qaida .cta-sec h2 .gold{color:#ffd88a!important}
+body.sk-qaida .cta-sec .form-card{border-radius:6px!important}
+body.sk-qaida .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-qaida .sk-mascot{left:auto;right:-6px;top:-120px;bottom:auto;width:140px;border-width:6px}}
+@media (max-width:640px){body.sk-qaida .sk-mascot{top:-100px;width:112px}body.sk-qaida .sk-deco i:nth-child(n+4){display:none}body.sk-qaida .sec.bg-cream,body.sk-qaida .sec.bg-white{background-image:linear-gradient(90deg,transparent 0 12px,rgba(180,70,44,.3) 12px 13px,transparent 13px),var(--qa-ruled)!important}}
