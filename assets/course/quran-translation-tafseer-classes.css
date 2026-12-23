@@ -68,3 +68,4 @@ body.sk-dict .cta-sec .form-card::before{display:none}
 @media (max-width:1240px){body.sk-dict .sec::before{display:none}}
 @media (max-width:960px){body.sk-dict .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-dict .sk-deco i:nth-child(2){display:none}}
 @media (max-width:640px){body.sk-dict .sk-mascot{top:-92px;width:110px}body.sk-dict .sec::after{width:28px;font-size:16px;padding:10px 0}body.sk-dict .sk-deco i:nth-child(1){font-size:70px}}
+body.sk-dict .mini-cta .btn-gold{background:#c79b45!important;color:#14110c!important}

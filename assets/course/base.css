@@ -39,6 +39,7 @@ body[class^="sk-"] .chip{border-radius:var(--sk-btn-r)!important;font-family:var
 /* blocks */
 body[class^="sk-"] .mini-cta,body[class^="sk-"] .qaida-band .qb-in{background:var(--sk-feat)!important;border-radius:var(--sk-r)!important;color:var(--sk-feat-c)}
 body[class^="sk-"] .mini-cta h3,body[class^="sk-"] .qaida-band h2{color:var(--sk-feat-c)!important}
+body[class^="sk-"] .mini-cta p{color:var(--sk-feat-c)!important;opacity:.82}
 body[class^="sk-"] .note-box{border-radius:var(--sk-r)!important}
 /* hero */
 body[class^="sk-"] .sk-hero{position:relative;overflow:hidden;isolation:isolate}

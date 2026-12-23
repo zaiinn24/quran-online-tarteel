@@ -1,0 +1,58 @@
+/* New Muslims: a calm sunrise. Lots of space, thin Jost type, soft sky gradients, stepping-stone path,
+   borderless cards with hairlines, an open door of light. */
+@font-face{font-family:"Jost";font-weight:300;font-display:swap;src:url("../fonts/jost-latin-300-normal.woff2") format("woff2")}
+@font-face{font-family:"Jost";font-weight:500;font-display:swap;src:url("../fonts/jost-latin-500-normal.woff2") format("woff2")}
+body.sk-dawn{--sk-h:"Jost",var(--sans);--sk-hw:300;--sk-htrack:-.01em;--sk-hsize:clamp(32px,3.8vw,52px);--sk-body:"Jost",var(--sans);--sk-label:"Jost",var(--sans);
+--sk-card:transparent;--sk-card-b:0;--sk-r:0;--sk-shadow:none;--sk-feat:#fbf2e0;--sk-feat-c:#3a3226;
+--sk-btn:#14110c;--sk-btn-c:#fbf4e6;--sk-btn-r:999px;--sk-node:#fbf4e6;--sk-node-c:#a8741c;--sk-node-r:50%;
+--sk-sec1:#fdfaf3;--sk-sec2:#fbf3e4;--sk-eyebrow-c:#b88a3e}
+body.sk-dawn main p,body.sk-dawn .lf{font-size:18px;font-weight:300;line-height:1.8;color:#4a4034}
+body.sk-dawn main h3,body.sk-dawn .lay-ttl,body.sk-dawn .lay-main{font-weight:500}
+body.sk-dawn main .eyebrow{font-weight:500;letter-spacing:.34em;font-size:12px}
+body.sk-dawn main .eyebrow::before{width:44px;height:1px;opacity:.6}
+body.sk-dawn main .eyebrow::after{display:none}
+body.sk-dawn .section-head{margin-bottom:60px}
+body.sk-dawn .sec{padding-top:120px!important;padding-bottom:120px!important}
+/* hairline cards and stepping stones */
+body.sk-dawn .fcard,body.sk-dawn .lp-card,body.sk-dawn .tl-card,body.sk-dawn .step{border-top:1px solid rgba(184,138,62,.45)!important;padding:30px 4px 10px!important}
+body.sk-dawn .lay-quote>.fcard{padding-left:56px!important}
+body.sk-dawn .lay-bento>.fcard:first-child{padding:34px!important;border-radius:40px!important}
+body.sk-dawn .lp-node,body.sk-dawn .tl-badge{border-radius:50% 50% 46% 54% / 60% 58% 42% 40%!important;width:58px!important;height:42px!important;transform:none!important;border:0!important;box-shadow:0 10px 16px -10px rgba(120,80,20,.5)!important;background:#efe2c6!important}
+body.sk-dawn .lp-node b{transform:none!important;font-weight:500;color:#86601a!important}
+body.sk-dawn .lay-path::before{background:none!important;border-left:1px dashed rgba(184,138,62,.5)}
+body.sk-dawn .step-n::before{border-radius:50% 50% 46% 54% / 60% 58% 42% 40%!important;transform:none!important;background:#efe2c6!important;border:0!important}
+body.sk-dawn .step-n span{color:#86601a!important;font-family:"Jost",sans-serif!important;font-weight:500}
+body.sk-dawn .rv-card,body.sk-dawn .lb-card,body.sk-dawn .fee-card{background:#fff!important;border-radius:28px!important;box-shadow:0 30px 50px -40px rgba(120,80,20,.5)!important}
+body.sk-dawn .faq{border-bottom:1px solid rgba(184,138,62,.35)!important;border-radius:0!important}
+body.sk-dawn .faq summary h3{font-weight:500!important}
+body.sk-dawn .chip{background:transparent!important;border-color:rgba(184,138,62,.45)!important;font-weight:500}
+body.sk-dawn .sec.bg-cream-2{background-image:linear-gradient(180deg,#fdf6e8,#fbefd9)!important}
+body.sk-dawn .sec::before{content:"";position:absolute;z-index:0;left:50%;top:-1px;width:1px;height:70px;background:linear-gradient(rgba(184,138,62,.6),transparent)}
+/* photo: soft, full arch */
+body.sk-dawn .sk-photo{border-radius:999px 999px 40px 40px;overflow:hidden;box-shadow:0 50px 80px -50px rgba(140,90,30,.6)}
+body.sk-dawn .sk-photo-m{border-radius:0;box-shadow:none;overflow:visible}
+/* hero: sunrise */
+body.sk-dawn .sk-hero{background:linear-gradient(180deg,#fbe9cf 0%,#fdf4e4 55%,#fdfaf3 100%)!important;color:#2b251c}
+body.sk-dawn .sk-hero h1{color:#2b251c;font-size:clamp(36px,4.2vw,62px);line-height:1.08;font-weight:300}
+body.sk-dawn .sk-hero h1 .gold{color:#b07a22!important;font-style:normal;font-weight:500}
+body.sk-dawn .sk-hero .eyebrow{color:#b88a3e}
+body.sk-dawn .sk-hero .hero-lead{color:#4a4034;font-weight:300;font-size:19px}
+body.sk-dawn .sk-hero .hero-points li{color:#2b251c;font-weight:500}
+body.sk-dawn .sk-hero .hero-points .tick{background:#efe2c6!important;color:#86601a}
+body.sk-dawn .sk-hero .hero-price{background:rgba(255,255,255,.6);border-color:rgba(184,138,62,.4);color:#2b251c}
+body.sk-dawn .sk-hero .hero-price .fee{color:#b07a22}
+body.sk-dawn .sk-deco i:nth-child(1){left:-120px;bottom:-260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.8),rgba(255,214,140,.25) 45%,transparent 70%)}
+body.sk-dawn .sk-deco i:nth-child(2){left:6%;bottom:40px;width:70px;height:26px;border-radius:50%;background:#efe2c6;box-shadow:120px -24px 0 -2px #efe2c6,230px -56px 0 -5px #efe2c6,330px -96px 0 -8px #efe2c6}
+body.sk-dawn .sk-mascot{left:-200px;bottom:-12px;width:230px;filter:drop-shadow(0 20px 20px rgba(140,90,30,.3))}
+body.sk-dawn .sk-hero .form-card{border-radius:36px!important;background:#fff!important;border:0!important;box-shadow:0 50px 80px -50px rgba(140,90,30,.7)!important}
+body.sk-dawn .sk-hero .form-card::before{display:none}
+body.sk-dawn .sk-hero .form-card>svg{display:none}
+body.sk-dawn .form-card h2{font-family:"Jost",sans-serif!important;font-weight:500}
+body.sk-dawn .cta-sec{background:linear-gradient(180deg,#3a2f26,#5a4532)!important}
+body.sk-dawn .cta-sec::before{left:auto!important;right:-100px!important;top:-100px!important;background:radial-gradient(circle,rgba(255,214,140,.35),transparent 65%)!important}
+body.sk-dawn .cta-sec h2{font-family:"Jost",sans-serif!important;font-weight:300}
+body.sk-dawn .cta-sec h2 .gold{color:#ffd68c!important;font-style:normal;font-weight:500}
+body.sk-dawn .cta-sec .form-card{border-radius:36px!important}
+body.sk-dawn .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-dawn .sk-mascot{left:auto;right:-8px;top:-120px;bottom:auto;width:140px}body.sk-dawn .sec{padding-top:80px!important;padding-bottom:80px!important}}
+@media (max-width:640px){body.sk-dawn .sk-mascot{top:-96px;width:110px}body.sk-dawn .sk-deco i:nth-child(2){display:none}}

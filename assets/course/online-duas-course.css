@@ -1,0 +1,56 @@
+/* Daily Duas Course: flashcards. Ring-bound study cards that tilt on hover, stacked decks, punched holes,
+   dotted study grid, Nunito type. */
+@font-face{font-family:"Nunito";font-weight:600;font-display:swap;src:url("../fonts/nunito-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-weight:800;font-display:swap;src:url("../fonts/nunito-latin-800-normal.woff2") format("woff2")}
+body.sk-cards{--sk-h:"Nunito",var(--sans);--sk-hw:800;--sk-htrack:-.015em;--sk-hsize:clamp(30px,3.6vw,48px);--sk-body:"Nunito",var(--sans);
+--sk-card:#fffdf7;--sk-card-b:1px solid #e3d6b6;--sk-r:16px;--sk-shadow:6px 6px 0 -1px #fffdf7,6px 6px 0 0 #e3d6b6,12px 12px 0 -1px #fffdf7,12px 12px 0 0 #e3d6b6,0 26px 30px -20px rgba(60,40,10,.45);
+--sk-feat:#14110c;--sk-feat-c:#fffdf7;--sk-btn:#14110c;--sk-btn-c:#ffe7a6;--sk-btn-r:12px;--sk-node:#c79b45;--sk-node-c:#14110c;--sk-node-r:10px;
+--sk-sec1:#f8f3e6;--sk-sec2:#f1e8d2;--sk-eyebrow-c:#86601a;
+--fc-dots:radial-gradient(circle,rgba(134,96,26,.22) 1.2px,transparent 1.6px) 0 0/22px 22px}
+body.sk-cards main .eyebrow{font-weight:800;letter-spacing:.06em;background:#fffdf7;border:1px solid #e3d6b6;padding:6px 14px;border-radius:999px}
+body.sk-cards main .eyebrow::before{width:9px;height:9px;border-radius:50%;background:#f1e8d2;border:1px solid #c79b45;opacity:1}
+body.sk-cards main .eyebrow::after{display:none}
+body.sk-cards .sec{background-image:var(--fc-dots)}
+/* every card is a flashcard with two punched holes and a ring */
+body.sk-cards .fcard,body.sk-cards .ch-card,body.sk-cards .tl-card,body.sk-cards .step{position:relative;padding-top:42px!important;transition:transform .35s cubic-bezier(.3,.7,.2,1)!important}
+body.sk-cards .fcard::after,body.sk-cards .ch-card::before,body.sk-cards .step::after{content:""!important;position:absolute!important;left:50%!important;top:12px!important;right:auto!important;width:70px!important;height:12px!important;margin-left:-35px;transform:none!important;background:radial-gradient(circle at 8px 6px,#f1e8d2 5px,#c9b88f 5.5px,transparent 6.5px),radial-gradient(circle at 62px 6px,#f1e8d2 5px,#c9b88f 5.5px,transparent 6.5px)!important;border:0!important;box-shadow:none!important}
+body.sk-cards .fcard:hover,body.sk-cards .ch-card:hover,body.sk-cards .step:hover{transform:perspective(700px) rotateY(-8deg) rotateX(4deg) translateY(-4px)!important}
+body.sk-cards .fcard:nth-child(3n+2){transform:rotate(1.2deg)}
+body.sk-cards .fcard:nth-child(3n){transform:rotate(-1deg)}
+body.sk-cards .lay-num>.fcard{padding-top:42px!important}
+body.sk-cards .tl-badge{border-radius:10px!important;transform:rotate(-4deg)}
+body.sk-cards .ch-then{border-radius:0 0 16px 16px}
+body.sk-cards .faq{box-shadow:4px 4px 0 -1px #fffdf7,4px 4px 0 0 #e3d6b6!important}
+body.sk-cards .faq summary h3{font-weight:800!important}
+/* photo: a card clipped to a ring */
+body.sk-cards .sk-photo{border-radius:20px;overflow:hidden;border:10px solid #fffdf7;box-shadow:8px 8px 0 -1px #fffdf7,8px 8px 0 0 #e3d6b6,16px 16px 0 -1px #fffdf7,16px 16px 0 0 #e3d6b6,0 30px 40px -24px rgba(60,40,10,.55);transform:rotate(-2deg)}
+body.sk-cards .sk-photo-m{border:0;box-shadow:none;transform:none;border-radius:0;overflow:visible}
+/* hero: a fanned deck */
+body.sk-cards .sk-hero{background:#f8f3e6!important;background-image:var(--fc-dots)!important;color:#14110c}
+body.sk-cards .sk-hero h1{color:#14110c;font-size:clamp(34px,4vw,56px);line-height:1.05;font-weight:800}
+body.sk-cards .sk-hero h1 .gold{color:#a8741c!important;font-style:normal}
+body.sk-cards .sk-hero .eyebrow{color:#86601a;background:#fffdf7;border:1px solid #e3d6b6;padding:6px 14px;border-radius:999px}
+body.sk-cards .sk-hero .eyebrow::before,body.sk-cards .sk-hero .eyebrow::after{display:none}
+body.sk-cards .sk-hero .hero-lead{color:#3a3226}
+body.sk-cards .sk-hero .hero-points li{color:#14110c}
+body.sk-cards .sk-hero .hero-points .tick{background:#c79b45!important;color:#14110c}
+body.sk-cards .sk-hero .hero-price{background:#fffdf7;border:1px solid #e3d6b6;color:#14110c}
+body.sk-cards .sk-hero .hero-price .fee{color:#a8741c}
+body.sk-cards .sk-deco i:nth-child(-n+3){left:2%;top:60px;width:150px;height:200px;border-radius:14px;background:#fffdf7;border:1px solid #e3d6b6;box-shadow:0 18px 24px -14px rgba(60,40,10,.5)}
+body.sk-cards .sk-deco i:nth-child(1){transform:rotate(-14deg)}
+body.sk-cards .sk-deco i:nth-child(2){transform:rotate(-6deg);left:calc(2% + 14px)}
+body.sk-cards .sk-deco i:nth-child(3){transform:rotate(3deg);left:calc(2% + 28px);display:grid;place-items:center;font:700 42px/1 var(--arabic);color:#86601a}
+body.sk-cards .sk-deco i:nth-child(3)::before{content:"\062F\064F\0639\064E\0627\0621"}
+body.sk-cards .sk-deco i:nth-child(4){left:calc(2% + 96px);top:48px;width:34px;height:34px;border-radius:50%;border:5px solid #b8a37a;border-left-color:transparent;transform:rotate(-30deg)}
+body.sk-cards .sk-mascot{left:-180px;bottom:-10px;width:210px}
+body.sk-cards .sk-hero .form-card{border-radius:20px!important;background:#fffdf7!important;border:1px solid #e3d6b6!important;box-shadow:8px 8px 0 -1px #fffdf7,8px 8px 0 0 #e3d6b6,16px 16px 0 -1px #fffdf7,16px 16px 0 0 #e3d6b6,0 40px 50px -30px rgba(60,40,10,.5)!important}
+body.sk-cards .sk-hero .form-card::before{display:none}
+body.sk-cards .sk-hero .form-card>svg{display:none}
+body.sk-cards .form-card h2{font-family:"Nunito",var(--sans)!important;font-weight:800}
+body.sk-cards .cta-sec{background:#14110c!important;background-image:radial-gradient(circle,rgba(226,196,126,.18) 1.2px,transparent 1.6px)!important;background-size:22px 22px!important}
+body.sk-cards .cta-sec::before{display:none}
+body.sk-cards .cta-sec h2{font-family:"Nunito",var(--sans)!important;font-weight:800}
+body.sk-cards .cta-sec .form-card{border-radius:20px!important}
+body.sk-cards .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-cards .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:130px}body.sk-cards .sk-deco i{display:none}}
+@media (max-width:640px){body.sk-cards .sk-mascot{top:-90px;width:104px}body.sk-cards .fcard{transform:none!important}}

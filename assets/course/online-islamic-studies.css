@@ -1,0 +1,59 @@
+/* Islamic Studies: museum gallery. Spotlit walls, framed exhibits with mats, museum label plaques,
+   brass timeline rail, bronze lantern on a plinth, Playfair Display. */
+@font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url("../fonts/playfair-display-latin-700-normal.woff2") format("woff2")}
+body.sk-museum{--sk-h:"Playfair Display",Georgia,serif;--sk-hw:700;--sk-htrack:-.01em;--sk-hsize:clamp(30px,3.4vw,46px);
+--sk-card:#fffdf8;--sk-card-b:0;--sk-r:0;--sk-shadow:0 0 0 14px #fffdf8,0 0 0 16px #b89148,0 0 0 18px #6e5124,0 0 0 19px #d8b56a,0 30px 40px 4px rgba(30,22,10,.35);
+--sk-feat:#2a221a;--sk-feat-c:#f3ead6;--sk-btn:#2a221a;--sk-btn-c:#f3ead6;--sk-btn-r:0;--sk-node:#b89148;--sk-node-c:#1d1813;--sk-node-r:50%;
+--sk-sec1:#ebe5d9;--sk-sec2:#2a221a;--sk-eyebrow-c:#8a6a2e;
+--ms-spots:radial-gradient(ellipse 18% 70% at 20% -10%,rgba(255,240,200,.55),transparent 70%),radial-gradient(ellipse 18% 70% at 50% -10%,rgba(255,240,200,.5),transparent 70%),radial-gradient(ellipse 18% 70% at 80% -10%,rgba(255,240,200,.55),transparent 70%)}
+body.sk-museum main .eyebrow{font-family:var(--sans);font-size:11.5px;letter-spacing:.32em;font-weight:700}
+body.sk-museum main .eyebrow::before,body.sk-museum main .eyebrow::after{width:30px;height:1px}
+/* walls */
+body.sk-museum .sec.bg-cream,body.sk-museum .sec.bg-white{background-image:var(--ms-spots),linear-gradient(180deg,transparent 88%,rgba(60,45,20,.12) 88%,rgba(60,45,20,.12) 89%,transparent 89%)}
+body.sk-museum .sec.bg-cream-2{background-image:radial-gradient(ellipse 22% 80% at 25% -10%,rgba(255,220,150,.16),transparent 70%),radial-gradient(ellipse 22% 80% at 75% -10%,rgba(255,220,150,.16),transparent 70%);color:#e9e0cd}
+body.sk-museum .sec.bg-cream-2 h2,body.sk-museum .sec.bg-cream-2 h3,body.sk-museum .sec.bg-cream-2 .lay-ttl,body.sk-museum .sec.bg-cream-2 .lay-main{color:#fbf3df}
+body.sk-museum .sec.bg-cream-2 .section-head p{color:#cfc4ad}
+body.sk-museum .sec.bg-cream-2 .lp-card *,body.sk-museum .sec.bg-cream-2 .fcard *{color:#2b251c}
+/* exhibits: framed cards with spacing for the frame */
+body.sk-museum .fgrid,body.sk-museum .lay-choose{gap:48px!important;padding:20px}
+body.sk-museum .lay-path,body.sk-museum .lay-tl{padding:20px}
+body.sk-museum .fcard,body.sk-museum .ch-card,body.sk-museum .lp-card{margin:4px}
+body.sk-museum .fcard h3,body.sk-museum .ch-card .lay-main{font-family:"Playfair Display",serif}
+body.sk-museum .fcard p+.in-link,body.sk-museum .fcard .in-link{display:inline-block;margin-top:14px;font:700 11px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;background:#fff;border:1px solid #cfc3a8;padding:6px 10px;color:#2a221a}
+body.sk-museum .fcard .ar-mark{color:rgba(184,145,72,.35)!important}
+body.sk-museum .lay-bento>.fcard:first-child{box-shadow:0 0 0 14px #2a221a,0 0 0 16px #b89148,0 0 0 18px #6e5124,0 0 0 19px #d8b56a,0 30px 40px 4px rgba(30,22,10,.45)!important}
+/* label plaques under timeline / steps */
+body.sk-museum .tl-card,body.sk-museum .step{box-shadow:0 1px 0 #cfc3a8,0 12px 20px -14px rgba(30,22,10,.4)!important;border:1px solid #d9cfba!important;background:#fffdf8!important}
+body.sk-museum .lay-tl::before{background:linear-gradient(180deg,#d8b56a,#6e5124)!important;width:4px!important;border-radius:2px}
+body.sk-museum .tl-badge{border-radius:0!important;font-family:"Playfair Display",serif;box-shadow:0 0 0 3px #ebe5d9,0 0 0 4px #b89148}
+body.sk-museum .rv-card,body.sk-museum .lb-card,body.sk-museum .faq,body.sk-museum .lay-vs{box-shadow:0 1px 0 #cfc3a8,0 16px 24px -18px rgba(30,22,10,.45)!important;border:1px solid #d9cfba!important}
+body.sk-museum .faq summary h3{font-family:"Playfair Display",serif!important}
+body.sk-museum .chip{background:#fffdf8!important;border-color:#cfc3a8!important}
+/* photo: under a spotlight in a frame */
+body.sk-museum .sk-photo{box-shadow:0 0 0 18px #fffdf8,0 0 0 20px #b89148,0 0 0 23px #6e5124,0 0 0 24px #d8b56a,0 40px 50px 10px rgba(30,22,10,.35);margin:30px auto}
+body.sk-museum .sk-photo-m{box-shadow:none;margin:0 auto}
+body.sk-museum .sk-photo-m::after{content:"";display:block!important;position:absolute;left:18%;right:18%;bottom:-10px;height:26px;background:linear-gradient(#d9cfba,#b8ab8f);box-shadow:0 18px 24px -10px rgba(0,0,0,.4)}
+/* hero: dark gallery, spotlight on the plinth */
+body.sk-museum .sk-hero{background:#1d1813!important;background-image:radial-gradient(ellipse 22% 85% at 78% -5%,rgba(255,226,160,.28),transparent 72%),radial-gradient(ellipse 40% 30% at 20% 0,rgba(255,226,160,.08),transparent 70%)!important}
+body.sk-museum .sk-hero h1{color:#fbf3df;font-size:clamp(34px,4vw,56px);line-height:1.08}
+body.sk-museum .sk-hero h1 .gold{color:#d8b56a!important;font-style:italic}
+body.sk-museum .sk-deco i:nth-child(1){left:3%;top:40px;width:130px;height:170px;box-shadow:0 0 0 8px #3a3026,0 0 0 10px #b89148,0 0 0 11px #6e5124;background:radial-gradient(circle at 50% 40%,#3d3227,#1d1813);opacity:.9}
+body.sk-museum .sk-deco i:nth-child(1)::after{content:"\0627\0644\0639\0650\0644\0645";position:absolute;inset:0;display:grid;place-items:center;font:700 36px/1 var(--arabic);color:#d8b56a}
+body.sk-museum .sk-deco i:nth-child(2){left:3%;top:236px;width:130px;padding:6px;background:#efe9dc;font:700 9px/1.3 var(--sans);letter-spacing:.2em;color:#2a221a;text-align:center;height:auto}
+body.sk-museum .sk-deco i:nth-child(2)::after{content:"EXHIBIT  I"}
+body.sk-museum .sk-mascot{left:-200px;bottom:30px;width:220px;filter:drop-shadow(0 20px 18px rgba(0,0,0,.6))}
+body.sk-museum .sk-hero .hero-right::before{content:"";position:absolute;left:-210px;bottom:-30px;width:240px;height:70px;background:linear-gradient(#e9e2d3,#b8ab8f);box-shadow:0 20px 30px -10px rgba(0,0,0,.7);z-index:2}
+body.sk-museum .sk-hero .form-card{border-radius:0!important;background:#fffdf8!important;border:0!important;box-shadow:0 0 0 12px #fffdf8,0 0 0 14px #b89148,0 0 0 16px #6e5124,0 0 0 17px #d8b56a,0 40px 60px rgba(0,0,0,.6)!important}
+body.sk-museum .sk-hero .form-card::before{display:none}
+body.sk-museum .sk-hero .form-card>svg{display:none}
+body.sk-museum .form-card h2{font-family:"Playfair Display",serif!important}
+body.sk-museum .cta-sec{background:#1d1813!important;background-image:radial-gradient(ellipse 22% 85% at 72% -5%,rgba(255,226,160,.22),transparent 72%)!important}
+body.sk-museum .cta-sec::before{display:none}
+body.sk-museum .cta-sec h2{font-family:"Playfair Display",serif!important}
+body.sk-museum .cta-sec .form-card{border-radius:0!important}
+body.sk-museum .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-museum .sk-mascot{left:auto;right:-8px;top:-120px;bottom:auto;width:140px}body.sk-museum .sk-hero .hero-right::before{display:none}body.sk-museum .sk-deco i{display:none}}
+@media (max-width:640px){body.sk-museum .sk-mascot{top:-96px;width:110px}body.sk-museum .fgrid,body.sk-museum .lay-choose{gap:44px!important}}
+body.sk-museum .step h3,body.sk-museum .step .lay-ttl{color:#14110c!important}
+body.sk-museum .step p{color:#4a4034!important}
+body.sk-museum .mini-cta .btn-gold{background:#c79b45!important;color:#14110c!important}

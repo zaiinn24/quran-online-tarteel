@@ -1,0 +1,61 @@
+/* Salah: the sky through the day. Each section is a time of day from Fajr to Isha, sun arc with five prayer
+   points in the hero, soft glass cards, Outfit type. */
+@font-face{font-family:"Outfit";font-weight:300;font-display:swap;src:url("../fonts/outfit-latin-300-normal.woff2") format("woff2")}
+@font-face{font-family:"Outfit";font-weight:600;font-display:swap;src:url("../fonts/outfit-latin-600-normal.woff2") format("woff2")}
+body.sk-sky{--sk-h:"Outfit",var(--sans);--sk-hw:600;--sk-htrack:-.02em;--sk-hsize:clamp(30px,3.6vw,48px);
+--sk-card:rgba(255,255,255,.62);--sk-card-b:1px solid rgba(255,255,255,.8);--sk-r:26px;--sk-shadow:0 20px 40px -26px rgba(90,60,20,.45);
+--sk-feat:#2a2238;--sk-feat-c:#fbf3df;--sk-btn:#14110c;--sk-btn-c:#ffe9b8;--sk-btn-r:999px;--sk-node:#fff;--sk-node-c:#a8741c;--sk-node-r:50%;
+--sk-sec1:#fbf4e6;--sk-sec2:#fbf4e6;--sk-eyebrow-c:#a8741c}
+body.sk-sky main h2{font-weight:600}
+body.sk-sky main p{font-family:"Outfit",var(--sans);font-weight:300;font-size:17.5px}
+body.sk-sky main .eyebrow{font-family:"Outfit",var(--sans);font-weight:600;letter-spacing:.24em;font-size:12px}
+body.sk-sky main .eyebrow::before{width:12px;height:12px;border-radius:50%;background:#f2b544;box-shadow:0 0 12px #f2b544;opacity:1}
+body.sk-sky main .eyebrow::after{display:none}
+body.sk-sky .fcard,body.sk-sky .lp-card,body.sk-sky .tl-card,body.sk-sky .step,body.sk-sky .faq,body.sk-sky .rv-card,body.sk-sky .lb-card{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+/* five skies, in page order */
+body.sk-sky main>.sec:nth-of-type(2){background:linear-gradient(180deg,#f6d8c4 0%,#fbe9d5 45%,#fbf4e6 100%)!important}
+body.sk-sky main>.sec:nth-of-type(3){background:linear-gradient(180deg,#fdf3d8 0%,#fbf4e6 100%)!important}
+body.sk-sky main>.sec:nth-of-type(4){background:linear-gradient(180deg,#fff6df 0%,#fdeec6 100%)!important}
+body.sk-sky main>.sec:nth-of-type(5){background:linear-gradient(180deg,#fbe1b0 0%,#f6cf8e 100%)!important}
+body.sk-sky main>.sec:nth-of-type(6){background:linear-gradient(180deg,#f3b97a 0%,#e99d6b 55%,#c9806a 100%)!important}
+body.sk-sky main>.sec:nth-of-type(7){background:linear-gradient(180deg,#6b5168 0%,#3a2d44 100%)!important;color:#fbf3df}
+body.sk-sky main>.sec:nth-of-type(8),body.sk-sky main>.sec:nth-of-type(9),body.sk-sky main>.sec:nth-of-type(10){background:linear-gradient(180deg,#2a2238 0%,#1a1524 100%)!important;color:#fbf3df}
+body.sk-sky main>.sec:nth-of-type(n+11){background:linear-gradient(180deg,#fbf4e6,#fdf3d8)!important}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11)) h2,body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11)) .section-head p{color:#fbf3df}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11)) .eyebrow{color:#ffd58a}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11)) .chip{background:rgba(255,255,255,.1)!important;color:#fbf3df!important;border-color:rgba(255,255,255,.25)!important}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11)) .lb-card{background:rgba(255,255,255,.92)!important}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11))::after{content:"";position:absolute;z-index:0;inset:0;background:radial-gradient(circle,#fff 1px,transparent 1.5px) 0 0/90px 90px,radial-gradient(circle,rgba(255,233,184,.8) 1px,transparent 1.5px) 45px 30px/120px 120px;opacity:.6}
+body.sk-sky .sec::before{content:"";position:absolute;z-index:0;right:6%;top:40px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#fff6d8 30%,#f2b544 60%,transparent 72%);opacity:.8}
+body.sk-sky main>.sec:nth-of-type(n+7):not(:nth-of-type(n+11))::before{background:none;box-shadow:18px -10px 0 0 #f3e3b4;width:60px;height:60px}
+/* photo: soft rounded window */
+body.sk-sky .sk-photo{border-radius:200px 200px 30px 30px;overflow:hidden;box-shadow:0 40px 60px -36px rgba(120,70,20,.6)}
+body.sk-sky .sk-photo-m{border-radius:0;box-shadow:none;overflow:visible}
+/* hero: dawn sky with the sun arc and five prayer points */
+body.sk-sky .sk-hero{background:linear-gradient(180deg,#3a2d44 0%,#8b5d6e 30%,#e8a87c 62%,#fbe3b8 100%)!important;color:#fbf3df}
+body.sk-sky .sk-hero h1{color:#fff9ec;font-size:clamp(36px,4.2vw,60px);line-height:1.05}
+body.sk-sky .sk-hero h1 .gold{color:#ffe0a3!important;font-style:normal}
+body.sk-sky .sk-hero .eyebrow{color:#ffe0a3}
+body.sk-sky .sk-hero .hero-lead{color:#fff4e2}
+body.sk-sky .sk-hero .hero-points li{color:#fff9ec}
+body.sk-sky .sk-hero .hero-price{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff9ec}
+body.sk-sky .sk-deco i:nth-child(1){left:50%;bottom:-420px;width:1200px;height:760px;margin-left:-600px;border-radius:50%;border:2px dashed rgba(255,244,220,.55)}
+body.sk-sky .sk-deco i:nth-child(n+2){width:18px;height:18px;border-radius:50%;background:#fff6d8;box-shadow:0 0 0 6px rgba(255,246,216,.25),0 0 20px #ffd58a}
+body.sk-sky .sk-deco i:nth-child(2){left:calc(50% - 560px);bottom:130px}
+body.sk-sky .sk-deco i:nth-child(3){left:calc(50% - 330px);bottom:290px}
+body.sk-sky .sk-deco i:nth-child(4){left:calc(50% - 9px);bottom:330px;width:46px;height:46px;background:radial-gradient(circle,#fff6d8 40%,#f2b544 70%);box-shadow:0 0 60px 20px rgba(255,200,100,.5)}
+body.sk-sky .sk-deco i:nth-child(5){left:calc(50% + 310px);bottom:290px}
+body.sk-sky .sk-deco i:nth-child(6){left:calc(50% + 540px);bottom:130px}
+body.sk-sky .sk-mascot{left:-190px;bottom:-6px;width:220px}
+body.sk-sky .sk-hero .form-card{border-radius:30px!important;background:rgba(255,252,244,.95)!important;border:0!important;box-shadow:0 40px 70px -30px rgba(60,30,40,.7)!important}
+body.sk-sky .sk-hero .form-card::before{display:none}
+body.sk-sky .sk-hero .form-card>svg{display:none}
+body.sk-sky .form-card h2{font-family:"Outfit",var(--sans)!important;font-weight:600}
+body.sk-sky .cta-sec{background:linear-gradient(180deg,#1a1524,#2a2238 60%,#4a3550)!important}
+body.sk-sky .cta-sec::before{display:none}
+body.sk-sky .cta-sec h2{font-family:"Outfit",var(--sans)!important;font-weight:600}
+body.sk-sky .cta-sec h2 .gold{color:#ffe0a3!important;font-style:normal}
+body.sk-sky .cta-sec .form-card{border-radius:30px!important}
+body.sk-sky .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-sky .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-sky .sk-deco i:nth-child(n+2){display:none}}
+@media (max-width:640px){body.sk-sky .sk-mascot{top:-90px;width:110px}}
