@@ -287,3 +287,4 @@
 .ab-teach-foot{margin:26px 0 0;font-size:15px;color:var(--muted)}
 .ab-teach-foot .in-link{font:700 24px/1 var(--ab-hand);color:var(--gold-deep);text-decoration:none;border-bottom:2px solid var(--gold);margin-left:8px}
 @media (max-width:760px){.ab-teach{padding:10px 0 70px}.ab-ledger{padding:44px 22px 34px 56px;margin-top:40px;transform:none}.ab-ledger::before{left:38px}.ab-reg li{grid-template-columns:62px 1fr;gap:14px}.ab-reg li::before{left:-40px;font-size:22px}.ab-cameo{width:62px;height:74px}.ab-reg h3{font-size:21px}.ab-yrs{grid-column:2;font-size:24px}.ab-yrs b{font-size:34px}.ab-teach-foot .in-link{display:inline-block;margin:10px 0 0}}
+.ab-desk{overflow-x:hidden;overflow-x:clip}
