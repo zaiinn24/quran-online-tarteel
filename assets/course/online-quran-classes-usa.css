@@ -1,0 +1,57 @@
+/* USA: vintage national-park travel poster. Flat screen-print colours, layered mountains, framed poster cards, Bebas Neue. */
+@font-face{font-family:"Bebas Neue";font-weight:400;font-display:swap;src:url("../fonts/bebas-neue-latin-400-normal.woff2") format("woff2")}
+body.sk-park{--sk-h:"Bebas Neue",var(--sans);--sk-hw:400;--sk-htrack:.03em;--sk-hsize:clamp(38px,4.4vw,62px);
+--sk-card:#fbf4e1;--sk-card-b:2px solid #2f4a3a;--sk-r:14px;--sk-shadow:inset 0 0 0 5px #fbf4e1,inset 0 0 0 6.5px rgba(47,74,58,.55),0 18px 30px -24px rgba(35,32,26,.6);
+--sk-feat:#2f4a3a;--sk-feat-c:#f6edd6;--sk-btn:#c4622d;--sk-btn-c:#fbf4e1;--sk-btn-r:8px;--sk-btn-sh:0 4px 0 #8a4019;
+--sk-node:#d9a441;--sk-node-c:#23201a;--sk-node-r:50%;--sk-sec1:#f3ead2;--sk-sec2:#e3e6d3;--sk-eyebrow-c:#f6edd6;
+--pk-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .18 0 0 0 0 .12 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+body.sk-park main h2,body.sk-park main h3{line-height:1.02}
+body.sk-park main h3,body.sk-park .lay-ttl{font-size:24px!important;letter-spacing:.04em}
+body.sk-park main .eyebrow{background:#2f4a3a;padding:7px 16px 6px;border-radius:999px;letter-spacing:.2em;font-weight:800;font-size:11.5px}
+body.sk-park main .eyebrow::before{width:10px;height:10px;border-radius:50%;background:#d9a441;opacity:1}
+body.sk-park main .eyebrow::after{display:none}
+body.sk-park .sec{background-image:var(--pk-grain)}
+/* a range of mountains along the foot of every other section */
+body.sk-park .sec.bg-cream-2::after{content:"";position:absolute;z-index:0;left:0;right:0;bottom:0;height:90px;background:#d6dcc4;clip-path:polygon(0 100%,0 62%,7% 40%,13% 58%,22% 22%,31% 55%,38% 38%,47% 66%,56% 30%,64% 52%,72% 18%,81% 50%,89% 34%,100% 56%,100% 100%);opacity:.9}
+body.sk-park .fcard:nth-child(3n+2){--pk-c:#c4622d}
+body.sk-park .step-n::before{border:2px solid #2f4a3a!important}
+body.sk-park .faq{border:2px solid #2f4a3a!important}
+body.sk-park .chip{border:2px solid #2f4a3a!important;border-radius:8px!important;background:#fbf4e1!important;font-weight:700}
+/* photo: a postcard with a stamp */
+body.sk-park .sk-photo{border:12px solid #fbf4e1;border-radius:6px;box-shadow:0 0 0 2px #2f4a3a,0 30px 50px -28px rgba(35,32,26,.7);transform:rotate(-2deg);position:relative}
+body.sk-park .sk-photo::before{content:"";position:absolute;z-index:3;right:-22px;top:-22px;width:74px;height:86px;background:#c4622d radial-gradient(circle at 50% 42%,#d9a441 0 15px,transparent 16px);-webkit-mask:radial-gradient(circle 4px at 4px 4px,transparent 98%,#000) -4px -4px/10px 10px;mask:radial-gradient(circle 4px at 4px 4px,transparent 98%,#000) -4px -4px/10px 10px;transform:rotate(8deg)}
+body.sk-park .sk-photo-m{border:0;box-shadow:none;transform:none}
+body.sk-park .sk-photo-m::before{display:none}
+/* hero: the poster */
+body.sk-park .sk-hero{background:linear-gradient(180deg,#f1d48a 0%,#f3e2b5 38%,#f6edd6 62%)!important;color:#23201a}
+body.sk-park .sk-hero::after{content:"";position:absolute;inset:14px;border:3px solid #2f4a3a;border-radius:18px;pointer-events:none;z-index:1}
+body.sk-park .sk-hero h1{color:#23201a;font-size:clamp(46px,5.4vw,82px);line-height:.95}
+body.sk-park .sk-hero h1 .gold{color:#c4622d!important}
+body.sk-park .sk-hero .eyebrow{color:#f6edd6}
+body.sk-park .sk-hero .hero-lead{color:#3b362a}
+body.sk-park .sk-hero .hero-points li{color:#23201a}
+body.sk-park .sk-hero .hero-points .tick{background:#2f4a3a!important;color:#f6edd6}
+body.sk-park .sk-hero .hero-price{background:#fbf4e1;border:2px solid #2f4a3a;color:#23201a}
+body.sk-park .sk-hero .hero-price .fee{color:#c4622d}
+body.sk-park .sk-hero .hero-price .hp-from{color:#2f4a3a}
+body.sk-park .sk-deco i{position:absolute;display:block}
+body.sk-park .sk-deco i:nth-child(1){right:22%;top:70px;width:150px;height:150px;border-radius:50%;background:#e8a23a;opacity:.9}
+body.sk-park .sk-deco i:nth-child(2){left:0;right:0;bottom:0;height:230px;background:#8fae9f;clip-path:polygon(0 100%,0 55%,10% 30%,18% 52%,30% 8%,42% 48%,52% 26%,63% 58%,75% 14%,86% 46%,100% 22%,100% 100%)}
+body.sk-park .sk-deco i:nth-child(3){left:0;right:0;bottom:0;height:160px;background:#4f6e5c;clip-path:polygon(0 100%,0 48%,14% 22%,26% 56%,37% 30%,50% 64%,61% 26%,73% 60%,84% 34%,100% 58%,100% 100%)}
+body.sk-park .sk-deco i:nth-child(4){left:0;right:0;bottom:0;height:90px;background:#2f4a3a;clip-path:polygon(0 100%,0 60%,3% 20%,5% 60%,8% 10%,11% 60%,14% 30%,17% 62%,40% 70%,60% 64%,82% 62%,85% 18%,88% 60%,91% 4%,94% 60%,97% 26%,100% 60%,100% 100%)}
+body.sk-park .sk-deco i:nth-child(5){left:8%;top:120px;width:60px;height:20px;border-radius:20px;background:#fbf4e1;box-shadow:30px -10px 0 4px #fbf4e1,64px 0 0 #fbf4e1;opacity:.85}
+body.sk-park .sk-deco i:nth-child(6){display:none}
+body.sk-park .sk-hero{padding-bottom:170px!important}
+body.sk-park .sk-hero .page-hero-grid{padding-bottom:0}
+body.sk-park .sk-mascot{left:-210px;bottom:-4px;width:230px;z-index:3}
+body.sk-park .sk-hero .form-card{border-radius:14px!important;background:#fbf4e1!important;border:2px solid #2f4a3a!important;box-shadow:inset 0 0 0 6px #fbf4e1,inset 0 0 0 7.5px rgba(47,74,58,.5),0 30px 50px -30px rgba(35,32,26,.7)!important}
+body.sk-park .sk-hero .form-card::before{display:none}
+body.sk-park .form-card h2{font-family:"Bebas Neue",var(--sans)!important;font-weight:400;font-size:38px!important;letter-spacing:.04em;color:#23201a!important}
+body.sk-park .cta-sec{background:#2f4a3a!important;background-image:var(--pk-grain)!important}
+body.sk-park .cta-sec::before{content:"";position:absolute;left:0;right:0;bottom:0;top:auto;width:auto;height:120px;background:#24382c;clip-path:polygon(0 100%,0 50%,12% 20%,24% 55%,36% 25%,50% 60%,62% 18%,76% 52%,88% 28%,100% 50%,100% 100%);opacity:1;border-radius:0}
+body.sk-park .cta-sec h2{font-family:"Bebas Neue",var(--sans)!important;font-weight:400;letter-spacing:.03em;color:#f6edd6}
+body.sk-park .cta-sec h2 .gold{color:#d9a441!important;font-style:normal}
+body.sk-park .cta-sec .form-card{border-radius:14px!important}
+body.sk-park .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-park .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-park .sk-deco i:nth-child(1){right:6%;top:40px;width:90px;height:90px}body.sk-park .sk-hero::after{inset:8px}}
+@media (max-width:640px){body.sk-park .sk-hero{padding-bottom:120px!important}body.sk-park .sk-deco i:nth-child(2){height:150px}body.sk-park .sk-deco i:nth-child(3){height:110px}body.sk-park .sk-deco i:nth-child(4){height:60px}body.sk-park .sk-mascot{top:-96px;width:112px}body.sk-park .sk-hero h1{font-size:46px}}

@@ -1,0 +1,53 @@
+/* Qatar: sleek maroon and white. Bold serrated edges, wide geometric type (Unbounded), crisp white space. */
+@font-face{font-family:"Unbounded";font-weight:600;font-display:swap;src:url("../fonts/unbounded-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:700;font-display:swap;src:url("../fonts/unbounded-latin-700-normal.woff2") format("woff2")}
+body.sk-maroon{--sk-h:"Unbounded",var(--sans);--sk-hw:600;--sk-htrack:-.02em;--sk-hsize:clamp(26px,2.9vw,40px);
+--sk-card:#fff;--sk-card-b:1px solid #ebe6e8;--sk-r:0;--sk-shadow:0 18px 32px -26px rgba(29,29,34,.55);
+--sk-feat:#8a1538;--sk-feat-c:#fff;--sk-btn:#8a1538;--sk-btn-c:#fff;--sk-btn-r:0;
+--sk-node:#8a1538;--sk-node-c:#fff;--sk-node-r:0;--sk-sec1:#ffffff;--sk-sec2:#f6f3f2;--sk-eyebrow-c:#8a1538;
+--qa-zig:linear-gradient(135deg,#8a1538 25%,transparent 25%) -12px 0/24px 24px,linear-gradient(225deg,#8a1538 25%,transparent 25%) -12px 0/24px 24px}
+body.sk-maroon main .eyebrow{font-weight:800;letter-spacing:.2em}
+body.sk-maroon main .eyebrow::before{width:16px;height:16px;background:#8a1538;clip-path:polygon(0 0,100% 50%,0 100%);opacity:1}
+body.sk-maroon main .eyebrow::after{display:none}
+body.sk-maroon main h3,body.sk-maroon .lay-ttl{font-size:17px!important;letter-spacing:-.01em}
+/* a serrated maroon edge along the top of the grey sections */
+body.sk-maroon .sec.bg-cream-2{padding-top:110px!important}
+body.sk-maroon .sec.bg-cream-2::before{content:"";position:absolute;z-index:0;left:0;right:0;top:0;height:12px;background:var(--qa-zig);background-repeat:repeat-x}
+body.sk-maroon .fcard,body.sk-maroon .cy-card,body.sk-maroon .ti-card,body.sk-maroon .step,body.sk-maroon .lp-card,body.sk-maroon .tl-card{border-left:5px solid #8a1538!important}
+body.sk-maroon .faq{border-radius:0!important;border-left:5px solid #8a1538!important}
+body.sk-maroon .faq summary h3{font-family:"Unbounded",var(--sans)!important;font-weight:600!important;font-size:15.5px!important}
+body.sk-maroon .chip{border-radius:0!important;border-color:#d9cfd2!important;background:#fff!important}
+body.sk-maroon .step-n::before,body.sk-maroon .lp-node,body.sk-maroon .tl-badge{border-radius:0!important;transform:none!important}
+body.sk-maroon .lp-node b{transform:none!important}
+/* photo: offset maroon block */
+body.sk-maroon .sk-photo{box-shadow:-18px 18px 0 #8a1538}
+body.sk-maroon .sk-photo-m{box-shadow:none}
+/* hero: white with a serrated maroon panel */
+body.sk-maroon .sk-hero{background:#fff!important;color:#1d1d22}
+body.sk-maroon .sk-hero::before{content:"";position:absolute;z-index:0;top:0;bottom:0;right:0;width:44%;background:#8a1538;clip-path:polygon(28px 0,100% 0,100% 100%,28px 100%,0 calc(100% - 14px),28px calc(100% - 28px),0 calc(100% - 42px),28px calc(100% - 56px),0 calc(100% - 70px),28px calc(100% - 84px),0 calc(100% - 98px),28px calc(100% - 112px),0 calc(100% - 126px),28px calc(100% - 140px),0 calc(100% - 154px),28px calc(100% - 168px),0 calc(100% - 182px),28px calc(100% - 196px),0 calc(100% - 210px),28px calc(100% - 224px),0 calc(100% - 238px),28px calc(100% - 252px),0 calc(100% - 266px),28px calc(100% - 280px),0 calc(100% - 294px),28px calc(100% - 308px),0 calc(100% - 322px),28px calc(100% - 336px),0 calc(100% - 350px),28px calc(100% - 364px),0 calc(100% - 378px),28px calc(100% - 392px),0 calc(100% - 406px),28px calc(100% - 420px),0 calc(100% - 434px),28px calc(100% - 448px),0 calc(100% - 462px),28px calc(100% - 476px),0 calc(100% - 490px),28px calc(100% - 504px),0 calc(100% - 518px),28px calc(100% - 532px),0 calc(100% - 546px),28px calc(100% - 560px),0 calc(100% - 574px),28px calc(100% - 588px),0 calc(100% - 602px),28px calc(100% - 616px),0 calc(100% - 630px),28px calc(100% - 644px),0 calc(100% - 658px),28px calc(100% - 672px),0 calc(100% - 686px),28px calc(100% - 700px),0 calc(100% - 714px),28px calc(100% - 728px),0 calc(100% - 742px),28px calc(100% - 756px),0 calc(100% - 770px),28px calc(100% - 784px),0 calc(100% - 798px),28px calc(100% - 812px),0 calc(100% - 826px),28px calc(100% - 840px),0 calc(100% - 854px),28px calc(100% - 868px),0 calc(100% - 882px),28px calc(100% - 896px),0 calc(100% - 910px),28px calc(100% - 924px),0 calc(100% - 938px),28px calc(100% - 952px),0 calc(100% - 966px),28px calc(100% - 980px))}
+body.sk-maroon .sk-hero h1{color:#1d1d22;font-size:clamp(32px,3.6vw,52px);line-height:1.08}
+body.sk-maroon .sk-hero h1 .gold{color:#8a1538!important}
+body.sk-maroon .sk-hero .hero-lead{color:#4a4a52}
+body.sk-maroon .sk-hero .hero-points li{color:#1d1d22}
+body.sk-maroon .sk-hero .hero-points .tick{background:#8a1538!important;color:#fff;border-radius:0}
+body.sk-maroon .sk-hero .hero-price{background:#fff;border:2px solid #1d1d22;border-radius:0;color:#1d1d22}
+body.sk-maroon .sk-hero .hero-price .fee{color:#8a1538}
+body.sk-maroon .sk-hero .hero-price .hp-from{color:#1d1d22}
+body.sk-maroon .sk-hero .rv-badge{border-radius:0}
+body.sk-maroon .sk-deco i{position:absolute;display:block}
+body.sk-maroon .sk-deco i:nth-child(1){right:3%;top:40px;width:120px;height:120px;border:2px solid rgba(255,255,255,.35);transform:rotate(45deg)}
+body.sk-maroon .sk-deco i:nth-child(2){right:9%;bottom:60px;width:70px;height:70px;border:2px solid rgba(255,255,255,.25);transform:rotate(45deg)}
+body.sk-maroon .sk-deco i:nth-child(n+3){display:none}
+body.sk-maroon .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-maroon .sk-hero .form-card{border-radius:0!important;background:#fff!important;border:0!important;box-shadow:0 40px 70px -30px rgba(40,0,15,.7)!important}
+body.sk-maroon .sk-hero .form-card::before{inset:-10px!important;border-radius:0!important;border:1px solid rgba(255,255,255,.5)!important}
+body.sk-maroon .form-card h2{font-family:"Unbounded",var(--sans)!important;font-weight:600;color:#1d1d22!important;font-size:24px!important}
+body.sk-maroon .form-card input,body.sk-maroon .form-card select{border-radius:0!important}
+body.sk-maroon .cta-sec{background:#8a1538!important;background-image:none!important}
+body.sk-maroon .cta-sec::before{content:"";position:absolute;left:0;right:0;top:0;width:auto;height:12px;background:linear-gradient(135deg,#fff 25%,transparent 25%) -12px 0/24px 24px,linear-gradient(225deg,#fff 25%,transparent 25%) -12px 0/24px 24px;background-repeat:repeat-x;opacity:1;border-radius:0}
+body.sk-maroon .cta-sec h2{font-family:"Unbounded",var(--sans)!important;font-weight:600}
+body.sk-maroon .cta-sec h2 .gold{color:#fff!important;font-style:normal;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+body.sk-maroon .cta-sec .form-card{border-radius:0!important}
+body.sk-maroon .cta-sec .form-card::before{border-radius:0!important}
+@media (max-width:960px){body.sk-maroon .sk-hero::before{width:100%;top:auto;height:46%;clip-path:none}body.sk-maroon .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
+@media (max-width:640px){body.sk-maroon .sk-mascot{top:-96px;width:112px}}

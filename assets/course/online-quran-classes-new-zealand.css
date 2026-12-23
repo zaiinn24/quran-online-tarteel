@@ -1,0 +1,61 @@
+/* New Zealand: a botanical field journal. Notebook grid paper, pressed fern silhouettes, washi tape, Lora serif. */
+@font-face{font-family:"Lora";font-weight:600;font-display:swap;src:url("../fonts/lora-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Lora";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/lora-latin-400-italic.woff2") format("woff2")}
+body.sk-fern{--sk-h:"Lora",Georgia,serif;--sk-hw:600;--sk-htrack:-.01em;--sk-hsize:clamp(30px,3.4vw,46px);
+--sk-card:#fffdf6;--sk-card-b:1px solid #d9d4c2;--sk-r:4px;--sk-shadow:0 14px 26px -22px rgba(43,58,46,.55);
+--sk-feat:#2b3a2e;--sk-feat-c:#f5f1e6;--sk-btn:#2b3a2e;--sk-btn-c:#f5f1e6;--sk-btn-r:6px;
+--sk-node:#fffdf6;--sk-node-c:#2b3a2e;--sk-node-r:50%;--sk-sec1:#f5f1e6;--sk-sec2:#eef0e2;--sk-eyebrow-c:#4b7a4f;
+--fn-grid:linear-gradient(rgba(75,122,79,.09) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(75,122,79,.09) 1px,transparent 1px) 0 0/24px 24px;
+--fn-leaf:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 300'%3E%3Cpath d='M60 296C60 200 58 110 62 6' stroke='%234b7a4f' stroke-width='2.5' fill='none'/%3E%3Cg fill='%234b7a4f' fill-opacity='.85'%3E%3Cpath d='M61 40c-14-6-30-4-42 4 14 4 28 4 42-4zM61 40c14-6 30-4 42 4-14 4-28 4-42-4z'/%3E%3Cpath d='M61 70c-18-7-36-4-50 6 17 4 34 4 50-6zM61 70c18-7 36-4 50 6-17 4-34 4-50-6z'/%3E%3Cpath d='M61 102c-21-8-41-4-56 7 19 5 38 4 56-7zM61 102c21-8 41-4 56 7-19 5-38 4-56-7z'/%3E%3Cpath d='M61 136c-22-8-42-4-58 8 20 5 40 4 58-8zM61 136c22-8 42-4 58 8-20 5-40 4-58-8z'/%3E%3Cpath d='M61 172c-20-7-38-3-52 8 18 4 36 3 52-8zM61 172c20-7 38-3 52 8-18 4-36 3-52-8z'/%3E%3Cpath d='M61 208c-16-6-30-3-42 6 15 3 29 3 42-6zM61 208c16-6 30-3 42 6-15 3-29 3-42-6z'/%3E%3Cpath d='M61 240c-11-4-22-2-30 4 11 3 21 2 30-4zM61 240c11-4 22-2 30 4-11 3-21 2-30-4z'/%3E%3C/g%3E%3C/svg%3E")}
+body.sk-fern main .eyebrow{font-family:"Lora",Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;font-size:17px}
+body.sk-fern main .eyebrow::before{width:26px;height:1px;background:#4b7a4f;opacity:1}
+body.sk-fern main .eyebrow::after{display:none}
+body.sk-fern .sec{background-image:var(--fn-grid)!important}
+body.sk-fern .sec.bg-cream-2::after{content:"";position:absolute;z-index:0;right:-20px;top:30px;width:120px;height:300px;background:var(--fn-leaf) 0 0/100% 100% no-repeat;opacity:.35;transform:rotate(18deg)}
+body.sk-fern .sec.bg-cream::after{content:"";position:absolute;z-index:0;left:-30px;bottom:20px;width:100px;height:250px;background:var(--fn-leaf) 0 0/100% 100% no-repeat;opacity:.28;transform:rotate(-24deg)}
+/* specimen cards held by washi tape */
+body.sk-fern .fcard,body.sk-fern .cy-card,body.sk-fern .ti-card,body.sk-fern .step,body.sk-fern .lp-card,body.sk-fern .tl-card{position:relative;overflow:visible!important}
+body.sk-fern .fcard::after,body.sk-fern .cy-card::after,body.sk-fern .ti-card::after,body.sk-fern .step::after{content:""!important;position:absolute!important;left:50%!important;top:-11px!important;right:auto!important;width:84px!important;height:22px!important;margin-left:-42px;transform:rotate(-3deg)!important;background:repeating-linear-gradient(45deg,rgba(138,165,114,.55) 0 6px,rgba(138,165,114,.38) 6px 12px)!important;border:0!important;border-radius:2px!important;opacity:1!important;display:block!important}
+body.sk-fern .fcard:nth-child(even)::after,body.sk-fern .cy-card:nth-child(even)::after{transform:rotate(4deg)!important;background:repeating-linear-gradient(45deg,rgba(181,101,47,.4) 0 6px,rgba(181,101,47,.25) 6px 12px)!important}
+body.sk-fern .fcard:nth-child(3n+2){transform:rotate(.6deg)}
+body.sk-fern .fcard:nth-child(3n){transform:rotate(-.5deg)}
+body.sk-fern main h3{font-style:normal}
+body.sk-fern .faq{border-radius:4px!important;border-color:#d9d4c2!important}
+body.sk-fern .faq summary h3{font-family:"Lora",Georgia,serif!important}
+body.sk-fern .chip{border-radius:4px!important;border-color:#c9c3ad!important;background:#fffdf6!important}
+body.sk-fern .step-n::before{border:2px solid #2b3a2e!important}
+/* photo taped into the journal */
+body.sk-fern .sk-photo{padding:12px;background:#fffdf6;border:1px solid #d9d4c2;box-shadow:0 22px 40px -28px rgba(43,58,46,.7);transform:rotate(-1.5deg);position:relative}
+body.sk-fern .sk-photo::before,body.sk-fern .sk-photo::after{content:"";position:absolute;z-index:3;width:110px;height:28px;background:repeating-linear-gradient(45deg,rgba(138,165,114,.6) 0 7px,rgba(138,165,114,.42) 7px 14px)}
+body.sk-fern .sk-photo::before{left:-26px;top:14px;transform:rotate(-40deg)}
+body.sk-fern .sk-photo::after{right:-26px;bottom:20px;transform:rotate(-40deg)}
+body.sk-fern .sk-photo-m{padding:0;background:none;border:0;box-shadow:none;transform:none}
+body.sk-fern .sk-photo-m::before,body.sk-fern .sk-photo-m::after{display:none}
+/* hero: an opened journal page with pressed ferns */
+body.sk-fern .sk-hero{background:#f5f1e6!important;background-image:var(--fn-grid),radial-gradient(70% 90% at 85% 20%,rgba(138,165,114,.22),transparent 70%)!important;color:#2b3a2e}
+body.sk-fern .sk-hero h1{color:#2b3a2e;font-size:clamp(38px,4.3vw,60px);line-height:1.08}
+body.sk-fern .sk-hero h1 .gold{color:#4b7a4f!important;font-style:italic}
+body.sk-fern .sk-hero .hero-lead{color:#455447}
+body.sk-fern .sk-hero .hero-points li{color:#2b3a2e}
+body.sk-fern .sk-hero .hero-points .tick{background:#4b7a4f!important;color:#fff}
+body.sk-fern .sk-hero .hero-price{background:#fffdf6;border:1px solid #c9c3ad;color:#2b3a2e}
+body.sk-fern .sk-hero .hero-price .fee{color:#b5652f}
+body.sk-fern .sk-hero .hero-price .hp-from{color:#4b7a4f}
+body.sk-fern .sk-deco i{position:absolute;display:block;background:var(--fn-leaf) 0 0/100% 100% no-repeat}
+body.sk-fern .sk-deco i:nth-child(1){left:-20px;top:40px;width:130px;height:330px;transform:rotate(-14deg);opacity:.5}
+body.sk-fern .sk-deco i:nth-child(2){left:70px;bottom:-40px;width:90px;height:230px;transform:rotate(22deg);opacity:.32}
+body.sk-fern .sk-deco i:nth-child(3){right:2%;bottom:-30px;width:110px;height:280px;transform:rotate(-8deg);opacity:.4}
+body.sk-fern .sk-deco i:nth-child(n+4){display:none}
+body.sk-fern .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-fern .sk-hero .form-card{border-radius:4px!important;background:#fffdf6!important;border:1px solid #d9d4c2!important;box-shadow:0 30px 50px -30px rgba(43,58,46,.6)!important}
+body.sk-fern .sk-hero .form-card::before{content:""!important;position:absolute;left:50%;top:-14px;width:120px;height:28px;margin-left:-60px;inset:auto;border:0!important;border-radius:2px!important;background:repeating-linear-gradient(45deg,rgba(138,165,114,.6) 0 7px,rgba(138,165,114,.42) 7px 14px)!important;transform:rotate(-2deg)}
+body.sk-fern .sk-hero .form-card>svg{display:none}
+body.sk-fern .form-card h2{font-family:"Lora",Georgia,serif!important;font-weight:600;color:#2b3a2e!important}
+body.sk-fern .cta-sec{background:#2b3a2e!important;background-image:var(--fn-leaf),var(--fn-leaf)!important;background-size:120px 300px,90px 230px!important;background-position:96% 110%,4% -20%!important;background-repeat:no-repeat!important}
+body.sk-fern .cta-sec::before{display:none}
+body.sk-fern .cta-sec h2{font-family:"Lora",Georgia,serif!important;font-weight:600}
+body.sk-fern .cta-sec h2 .gold{color:#b8d49b!important;font-style:italic}
+body.sk-fern .cta-sec .form-card{border-radius:4px!important}
+body.sk-fern .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-fern .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
+@media (max-width:640px){body.sk-fern .sk-mascot{top:-96px;width:112px}body.sk-fern .sk-deco i:nth-child(1){opacity:.25}body.sk-fern .fcard{transform:none!important}}

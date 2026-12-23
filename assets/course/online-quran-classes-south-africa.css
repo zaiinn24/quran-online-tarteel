@@ -1,0 +1,52 @@
+/* South Africa: a savanna sunset in cut paper. Layered paper sun and hills, acacia silhouettes, stacked paper cards, Archivo Black. */
+@font-face{font-family:"Archivo Black";font-weight:400;font-display:swap;src:url("../fonts/archivo-black-latin-400-normal.woff2") format("woff2")}
+body.sk-savanna{--sk-h:"Archivo Black",var(--sans);--sk-hw:400;--sk-htrack:-.01em;--sk-hsize:clamp(28px,3.2vw,44px);
+--sk-card:#fffaf1;--sk-card-b:0;--sk-r:16px;--sk-shadow:6px 6px 0 #f2b13d,12px 12px 0 #e8753a;
+--sk-feat:#3d1f33;--sk-feat-c:#fff2df;--sk-btn:#e8753a;--sk-btn-c:#fff;--sk-btn-r:12px;--sk-btn-sh:4px 4px 0 #3d1f33;
+--sk-node:#3d1f33;--sk-node-c:#f2b13d;--sk-node-r:14px;--sk-sec1:#f6e6cc;--sk-sec2:#f9eedc;--sk-eyebrow-c:#c0532a;
+--sv-acacia:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140'%3E%3Cpath d='M98 140l4-60 -34-28 38 22 2-20 4 20 36-24-34 32 -2 58z' fill='%232b1a1e'/%3E%3Cellipse cx='100' cy='38' rx='96' ry='18' fill='%232b1a1e'/%3E%3Cellipse cx='72' cy='28' rx='46' ry='12' fill='%232b1a1e'/%3E%3Cellipse cx='132' cy='30' rx='50' ry='12' fill='%232b1a1e'/%3E%3C/svg%3E")}
+body.sk-savanna main .eyebrow{font-weight:800;letter-spacing:.18em}
+body.sk-savanna main .eyebrow::before{width:14px;height:14px;border-radius:50%;background:#e8753a;box-shadow:0 0 0 4px #f2b13d;opacity:1}
+body.sk-savanna main .eyebrow::after{display:none}
+body.sk-savanna main h3,body.sk-savanna .lay-ttl{font-size:18px!important}
+body.sk-savanna .sec{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* paper hills with an acacia at the foot of every other section */
+body.sk-savanna .sec.bg-cream-2::after{content:"";position:absolute;z-index:0;left:0;right:0;bottom:0;height:120px;background:var(--sv-acacia) 82% 0/190px 120px no-repeat,radial-gradient(70% 100% at 30% 100%,#e9b886 98%,transparent 100%) 0 30px/100% 100% no-repeat;opacity:.55}
+body.sk-savanna .fcard,body.sk-savanna .cy-card,body.sk-savanna .ti-card,body.sk-savanna .step{margin:0 12px 12px 0}
+body.sk-savanna .faq{border-radius:14px!important;border:0!important;box-shadow:4px 4px 0 #f2b13d!important}
+body.sk-savanna .faq summary h3{font-family:"Archivo Black",var(--sans)!important;font-weight:400!important;font-size:16.5px!important}
+body.sk-savanna .chip{border-radius:10px!important;border:0!important;background:#fffaf1!important;box-shadow:3px 3px 0 #e8753a}
+body.sk-savanna .rv-card{box-shadow:6px 6px 0 #f2b13d!important;border:0!important}
+/* photo: a cut-paper frame */
+body.sk-savanna .sk-photo{border-radius:20px;overflow:hidden;box-shadow:10px 10px 0 #f2b13d,20px 20px 0 #e8753a,30px 30px 0 #3d1f33}
+body.sk-savanna .sk-photo-m{box-shadow:none;border-radius:0;overflow:visible}
+/* hero: the sunset in layers of paper */
+body.sk-savanna .sk-hero{background:linear-gradient(180deg,#3d1f33 0%,#7a2f3e 30%,#c9533a 58%,#e8753a 75%,#f2b13d 100%)!important;color:#fff2df;padding-bottom:180px!important}
+body.sk-savanna .sk-hero h1{color:#fff2df;font-size:clamp(36px,4.2vw,58px);line-height:1.04}
+body.sk-savanna .sk-hero h1 .gold{color:#ffd27a!important}
+body.sk-savanna .sk-hero .eyebrow{color:#ffd27a}
+body.sk-savanna .sk-hero .hero-lead{color:#ffe7cc}
+body.sk-savanna .sk-hero .hero-points li{color:#fff2df}
+body.sk-savanna .sk-hero .hero-points .tick{background:#f2b13d!important;color:#3d1f33}
+body.sk-savanna .sk-hero .hero-price{background:rgba(61,31,51,.55);border-color:rgba(255,210,122,.6);color:#fff2df}
+body.sk-savanna .sk-hero .hero-price .fee{color:#ffd27a}
+body.sk-savanna .sk-deco i{position:absolute;display:block}
+body.sk-savanna .sk-deco i:nth-child(1){left:50%;bottom:60px;width:360px;height:360px;margin-left:-180px;border-radius:50%;background:radial-gradient(circle,#ffd27a 0 55%,#f9b347 56% 70%,rgba(249,179,71,0) 71%);opacity:.95}
+body.sk-savanna .sk-deco i:nth-child(2){left:-5%;right:-5%;bottom:-40px;height:220px;border-radius:50% 50% 0 0/100% 100% 0 0;background:#d77a3a;box-shadow:0 -6px 0 rgba(0,0,0,.08)}
+body.sk-savanna .sk-deco i:nth-child(3){left:-20%;right:30%;bottom:-60px;height:200px;border-radius:50% 50% 0 0/100% 100% 0 0;background:#a8452f;box-shadow:0 -6px 0 rgba(0,0,0,.1)}
+body.sk-savanna .sk-deco i:nth-child(4){left:20%;right:-20%;bottom:-80px;height:170px;border-radius:50% 50% 0 0/100% 100% 0 0;background:#5e2a33;box-shadow:0 -6px 0 rgba(0,0,0,.12)}
+body.sk-savanna .sk-deco i:nth-child(5){left:6%;bottom:60px;width:240px;height:150px;background:var(--sv-acacia) 0 0/100% 100% no-repeat}
+body.sk-savanna .sk-deco i:nth-child(6){right:40%;bottom:40px;width:140px;height:90px;background:var(--sv-acacia) 0 0/100% 100% no-repeat;opacity:.9}
+body.sk-savanna .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-savanna .sk-hero .form-card{border-radius:18px!important;background:#fffaf1!important;border:0!important;box-shadow:8px 8px 0 #f2b13d,16px 16px 0 #3d1f33!important}
+body.sk-savanna .sk-hero .form-card::before{display:none}
+body.sk-savanna .sk-hero .form-card>svg{display:none}
+body.sk-savanna .form-card h2{font-family:"Archivo Black",var(--sans)!important;font-weight:400;color:#3d1f33!important}
+body.sk-savanna .cta-sec{background:linear-gradient(180deg,#3d1f33,#5e2a33)!important}
+body.sk-savanna .cta-sec::before{content:"";position:absolute;right:4%;bottom:0;left:auto;top:auto;width:300px;height:190px;background:var(--sv-acacia) 0 0/100% 100% no-repeat;opacity:.55;border-radius:0}
+body.sk-savanna .cta-sec h2{font-family:"Archivo Black",var(--sans)!important;font-weight:400}
+body.sk-savanna .cta-sec h2 .gold{color:#ffd27a!important;font-style:normal}
+body.sk-savanna .cta-sec .form-card{border-radius:18px!important}
+body.sk-savanna .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-savanna .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-savanna .sk-deco i:nth-child(1){width:240px;height:240px;margin-left:-120px}}
+@media (max-width:640px){body.sk-savanna .sk-mascot{top:-96px;width:112px}body.sk-savanna .sk-hero{padding-bottom:130px!important}body.sk-savanna .sk-deco i:nth-child(5){width:150px;height:94px}body.sk-savanna .sk-deco i:nth-child(6){display:none}body.sk-savanna .fcard,body.sk-savanna .cy-card,body.sk-savanna .ti-card,body.sk-savanna .step{margin:0 10px 10px 0}}

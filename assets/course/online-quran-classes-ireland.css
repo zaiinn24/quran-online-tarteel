@@ -1,0 +1,54 @@
+/* Ireland: letterpress wood type over rolling green hills. Heavy slab letters, inked blocks with off-register red, Alfa Slab One. */
+@font-face{font-family:"Alfa Slab One";font-weight:400;font-display:swap;src:url("../fonts/alfa-slab-one-latin-400-normal.woff2") format("woff2")}
+body.sk-press{--sk-h:"Alfa Slab One",Georgia,serif;--sk-hw:400;--sk-htrack:0;--sk-hsize:clamp(30px,3.5vw,48px);
+--sk-card:#fbf6e8;--sk-card-b:3px solid #1d1d1b;--sk-r:0;--sk-shadow:5px 5px 0 #b8362f;
+--sk-feat:#1f6b45;--sk-feat-c:#fbf6e8;--sk-btn:#1d1d1b;--sk-btn-c:#fbf6e8;--sk-btn-r:0;--sk-btn-sh:4px 4px 0 #b8362f;
+--sk-node:#1f6b45;--sk-node-c:#fbf6e8;--sk-node-r:0;--sk-sec1:#efe6d0;--sk-sec2:#e2ead6;--sk-eyebrow-c:#fbf6e8}
+body.sk-press main .eyebrow{background:#b8362f;padding:6px 12px 5px;letter-spacing:.2em;font-weight:800;font-size:11.5px}
+body.sk-press main .eyebrow::before,body.sk-press main .eyebrow::after{display:none}
+body.sk-press .section-head h2,body.sk-press .prose h2{text-shadow:3px 3px 0 rgba(184,54,47,.35)}
+body.sk-press main h3,body.sk-press .lay-ttl{font-size:21px!important}
+body.sk-press .sec{background-image:radial-gradient(rgba(29,29,27,.07) 1px,transparent 1.2px);background-size:5px 5px}
+/* rolling hills at the foot of the green sections */
+body.sk-press .sec.bg-cream-2::after{content:"";position:absolute;z-index:0;left:-5%;right:-5%;bottom:-60px;height:140px;background:radial-gradient(60% 100% at 20% 100%,#8fb784 98%,transparent 100%),radial-gradient(55% 90% at 70% 100%,#6fa06b 98%,transparent 100%);opacity:.6}
+body.sk-press .step-n::before{border-radius:0!important;transform:none!important;border:3px solid #1d1d1b!important}
+body.sk-press .lp-node,body.sk-press .tl-badge{border-radius:0!important;transform:none!important;border:3px solid #1d1d1b!important}
+body.sk-press .lp-node b{transform:none!important}
+body.sk-press .faq{border:3px solid #1d1d1b!important;border-radius:0!important;box-shadow:4px 4px 0 #1f6b45!important}
+body.sk-press .faq summary h3{font-family:"Alfa Slab One",Georgia,serif!important;font-weight:400!important;font-size:18px!important}
+body.sk-press .chip{border:2px solid #1d1d1b!important;border-radius:0!important;background:#fbf6e8!important;box-shadow:3px 3px 0 #b8362f}
+body.sk-press .rv-card{border-radius:0!important}
+/* photo: a print pulled with a thick black border */
+body.sk-press .sk-photo{border:4px solid #1d1d1b;box-shadow:8px 8px 0 #1f6b45}
+body.sk-press .sk-photo-m{border:0;box-shadow:none}
+/* hero: wood type over green hills */
+body.sk-press .sk-hero{background:#efe6d0!important;background-image:radial-gradient(rgba(29,29,27,.07) 1px,transparent 1.2px)!important;background-size:5px 5px!important;color:#1d1d1b;padding-bottom:170px!important}
+body.sk-press .sk-hero h1{color:#1d1d1b;font-size:clamp(40px,4.8vw,70px);line-height:1;text-shadow:4px 4px 0 rgba(184,54,47,.4)}
+body.sk-press .sk-hero h1 .gold{color:#1f6b45!important}
+body.sk-press .sk-hero .hero-lead{color:#3a3a36}
+body.sk-press .sk-hero .hero-points li{color:#1d1d1b}
+body.sk-press .sk-hero .hero-points .tick{background:#1f6b45!important;color:#fbf6e8;border-radius:0}
+body.sk-press .sk-hero .hero-price{background:#fbf6e8;border:3px solid #1d1d1b;border-radius:0;box-shadow:4px 4px 0 #b8362f;color:#1d1d1b}
+body.sk-press .sk-hero .hero-price .fee{color:#b8362f}
+body.sk-press .sk-hero .hero-price .hp-from{color:#1f6b45}
+body.sk-press .sk-hero .rv-badge{border-radius:0;border:2px solid #1d1d1b}
+body.sk-press .sk-deco i{position:absolute;display:block}
+body.sk-press .sk-deco i:nth-child(1){left:-10%;right:35%;bottom:-120px;height:290px;border-radius:50%;background:#8fb784}
+body.sk-press .sk-deco i:nth-child(2){left:30%;right:-15%;bottom:-150px;height:300px;border-radius:50%;background:#6fa06b}
+body.sk-press .sk-deco i:nth-child(3){left:-5%;right:-5%;bottom:-200px;height:280px;border-radius:50%;background:#1f6b45}
+body.sk-press .sk-deco i:nth-child(4){left:8%;right:55%;bottom:62px;height:10px;background:radial-gradient(circle,#a7a49a 3px,transparent 4px) 0 0/10px 10px repeat-x;transform:rotate(-4deg)}
+body.sk-press .sk-deco i:nth-child(n+5){display:none}
+body.sk-press .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-press .sk-hero .form-card{border-radius:0!important;background:#fbf6e8!important;border:3px solid #1d1d1b!important;box-shadow:8px 8px 0 #b8362f!important}
+body.sk-press .sk-hero .form-card::before{display:none}
+body.sk-press .sk-hero .form-card>svg{display:none}
+body.sk-press .form-card h2{font-family:"Alfa Slab One",Georgia,serif!important;font-weight:400;color:#1d1d1b!important}
+body.sk-press .form-card input,body.sk-press .form-card select{border-radius:0!important}
+body.sk-press .cta-sec{background:#1f6b45!important;background-image:radial-gradient(rgba(0,0,0,.12) 1px,transparent 1.2px)!important;background-size:5px 5px!important}
+body.sk-press .cta-sec::before{content:"";position:absolute;left:-10%;right:-10%;bottom:-160px;top:auto;width:auto;height:260px;border-radius:50%;background:#174f34;opacity:1}
+body.sk-press .cta-sec h2{font-family:"Alfa Slab One",Georgia,serif!important;font-weight:400}
+body.sk-press .cta-sec h2 .gold{color:#f2d27a!important;font-style:normal}
+body.sk-press .cta-sec .form-card{border-radius:0!important;border:3px solid #1d1d1b!important;box-shadow:8px 8px 0 #b8362f!important}
+body.sk-press .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-press .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
+@media (max-width:640px){body.sk-press .sk-mascot{top:-96px;width:112px}body.sk-press .sk-hero{padding-bottom:120px!important}body.sk-press .sk-hero h1{font-size:38px}}

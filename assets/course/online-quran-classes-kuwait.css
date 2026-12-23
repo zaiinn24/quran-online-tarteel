@@ -1,0 +1,49 @@
+/* Kuwait: 1970s Gulf retro. Rainbow arcs and stripes, warm teal, orange and mustard, rounded shapes, Righteous. */
+@font-face{font-family:"Righteous";font-weight:400;font-display:swap;src:url("../fonts/righteous-latin-400-normal.woff2") format("woff2")}
+body.sk-retro{--sk-h:"Righteous",var(--sans);--sk-hw:400;--sk-htrack:0;--sk-hsize:clamp(32px,3.6vw,50px);
+--sk-card:#fffaf0;--sk-card-b:0;--sk-r:28px;--sk-shadow:0 0 0 4px #fffaf0,0 0 0 8px #1b8a8f,0 0 0 12px #f2c14e,0 0 0 16px #f08a24;
+--sk-feat:#6b3a1f;--sk-feat-c:#fbeedd;--sk-btn:#f08a24;--sk-btn-c:#fff;--sk-btn-r:999px;--sk-btn-sh:0 5px 0 #b45f12;
+--sk-node:#1b8a8f;--sk-node-c:#fff;--sk-node-r:50%;--sk-sec1:#fbeedd;--sk-sec2:#e3f1ee;--sk-eyebrow-c:#c4621a;
+--rt-arcs:radial-gradient(circle at 100% 100%,transparent 38%,#6b3a1f 38% 46%,#f08a24 46% 54%,#f2c14e 54% 62%,#1b8a8f 62% 70%,transparent 70%)}
+body.sk-retro main .eyebrow{font-weight:800;letter-spacing:.16em}
+body.sk-retro main .eyebrow::before{width:28px;height:12px;border-radius:12px 12px 0 0;background:linear-gradient(180deg,#f08a24 0 33%,#f2c14e 33% 66%,#1b8a8f 66%);opacity:1}
+body.sk-retro main .eyebrow::after{display:none}
+/* four stripes sweeping across the top of the teal sections */
+body.sk-retro .sec.bg-cream-2{padding-top:110px!important}
+body.sk-retro .sec.bg-cream-2::before{content:"";position:absolute;z-index:0;left:0;right:0;top:0;height:28px;background:linear-gradient(180deg,#6b3a1f 0 25%,#f08a24 25% 50%,#f2c14e 50% 75%,#1b8a8f 75%)}
+body.sk-retro .sec.bg-cream::after{content:"";position:absolute;z-index:0;right:-60px;bottom:-60px;width:260px;height:260px;background:var(--rt-arcs);opacity:.35}
+body.sk-retro .fcard,body.sk-retro .cy-card,body.sk-retro .ti-card,body.sk-retro .step,body.sk-retro .lp-card,body.sk-retro .tl-card{margin:12px}
+body.sk-retro .faq{border-radius:24px!important;border:3px solid #1b8a8f!important}
+body.sk-retro .faq summary h3{font-family:"Righteous",var(--sans)!important;font-weight:400!important;font-size:18px!important}
+body.sk-retro .chip{border-radius:999px!important;border:3px solid #f08a24!important;background:#fffaf0!important}
+body.sk-retro .rv-card{border-radius:28px!important}
+/* photo: a rounded window with stripes behind */
+body.sk-retro .sk-photo{border-radius:44px;overflow:hidden;box-shadow:12px 12px 0 #f2c14e,24px 24px 0 #f08a24,36px 36px 0 #1b8a8f}
+body.sk-retro .sk-photo-m{box-shadow:none;border-radius:0;overflow:visible}
+/* hero: a retro sun and rainbow arcs */
+body.sk-retro .sk-hero{background:#fbeedd!important;color:#3c2414}
+body.sk-retro .sk-hero h1{color:#3c2414;font-size:clamp(40px,4.6vw,64px);line-height:1.02}
+body.sk-retro .sk-hero h1 .gold{color:#1b8a8f!important}
+body.sk-retro .sk-hero .hero-lead{color:#5c4433}
+body.sk-retro .sk-hero .hero-points li{color:#3c2414}
+body.sk-retro .sk-hero .hero-points .tick{background:#1b8a8f!important;color:#fff}
+body.sk-retro .sk-hero .hero-price{background:#fff;border:3px solid #f08a24;color:#3c2414}
+body.sk-retro .sk-hero .hero-price .fee{color:#c4621a}
+body.sk-retro .sk-hero .hero-price .hp-from{color:#1b8a8f}
+body.sk-retro .sk-deco i{position:absolute;display:block}
+body.sk-retro .sk-deco i:nth-child(1){left:-180px;bottom:-180px;width:520px;height:520px;background:radial-gradient(circle,transparent 34%,#6b3a1f 34% 42%,#f08a24 42% 50%,#f2c14e 50% 58%,#1b8a8f 58% 66%,transparent 66%)}
+body.sk-retro .sk-deco i:nth-child(2){right:-140px;top:-140px;width:420px;height:420px;background:radial-gradient(circle,#f2c14e 0 30%,transparent 30.5% 36%,#f08a24 36% 41%,transparent 41.5% 47%,#c4621a 47% 52%,transparent 52.5%)}
+body.sk-retro .sk-deco i:nth-child(n+3){display:none}
+body.sk-retro .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-retro .sk-hero .form-card{border-radius:32px!important;background:#fffaf0!important;border:0!important;box-shadow:0 0 0 5px #fffaf0,0 0 0 10px #1b8a8f,0 0 0 15px #f2c14e,0 0 0 20px #f08a24,0 40px 60px -30px rgba(60,36,20,.6)!important}
+body.sk-retro .sk-hero .form-card::before{display:none}
+body.sk-retro .sk-hero .form-card>svg{display:none}
+body.sk-retro .form-card h2{font-family:"Righteous",var(--sans)!important;font-weight:400;color:#3c2414!important}
+body.sk-retro .cta-sec{background:#6b3a1f!important;background-image:radial-gradient(circle at 0 100%,transparent 20%,#f08a24 20% 24%,transparent 24% 28%,#f2c14e 28% 32%,transparent 32% 36%,#1b8a8f 36% 40%,transparent 40%)!important;background-size:520px 520px!important;background-repeat:no-repeat!important;background-position:0 100%!important}
+body.sk-retro .cta-sec::before{display:none}
+body.sk-retro .cta-sec h2{font-family:"Righteous",var(--sans)!important;font-weight:400}
+body.sk-retro .cta-sec h2 .gold{color:#f2c14e!important;font-style:normal}
+body.sk-retro .cta-sec .form-card{border-radius:32px!important}
+body.sk-retro .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-retro .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-retro .sk-hero .form-card{box-shadow:0 0 0 4px #fffaf0,0 0 0 8px #1b8a8f,0 0 0 12px #f2c14e,0 0 0 16px #f08a24!important}}
+@media (max-width:640px){body.sk-retro .sk-mascot{top:-96px;width:112px}body.sk-retro .fcard,body.sk-retro .cy-card,body.sk-retro .ti-card,body.sk-retro .step,body.sk-retro .lp-card,body.sk-retro .tl-card{margin:14px 14px 18px}body.sk-retro .sk-deco i:nth-child(1){width:340px;height:340px}}

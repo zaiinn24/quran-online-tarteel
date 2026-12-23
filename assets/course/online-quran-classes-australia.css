@@ -1,0 +1,54 @@
+/* Australia: a sunny beach morning. Sky to sea to sand, wave edges, towel-stripe cards, Bricolage Grotesque. */
+@font-face{font-family:"Bricolage Grotesque";font-weight:700;font-display:swap;src:url("../fonts/bricolage-grotesque-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-weight:800;font-display:swap;src:url("../fonts/bricolage-grotesque-latin-800-normal.woff2") format("woff2")}
+body.sk-beach{--sk-h:"Bricolage Grotesque",var(--sans);--sk-hw:800;--sk-htrack:-.03em;--sk-hsize:clamp(32px,3.6vw,50px);
+--sk-card:#fff;--sk-card-b:0;--sk-r:24px;--sk-shadow:0 24px 40px -30px rgba(13,94,115,.55);
+--sk-feat:#0d5e73;--sk-feat-c:#fff;--sk-btn:#ff7b5c;--sk-btn-c:#fff;--sk-btn-r:999px;--sk-btn-sh:0 10px 22px -10px rgba(255,123,92,.9);
+--sk-node:#ffc93c;--sk-node-c:#0d5e73;--sk-node-r:50%;--sk-sec1:#fff8ea;--sk-sec2:#e4f5f3;--sk-eyebrow-c:#ff7b5c;
+--bc-wave:radial-gradient(circle at 20px -6px,transparent 22px,var(--bc-w,#fff8ea) 23px) 0 0/40px 20px repeat-x}
+body.sk-beach main .eyebrow{font-weight:800;letter-spacing:.14em}
+body.sk-beach main .eyebrow::before{width:14px;height:14px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 4px rgba(255,201,60,.3);opacity:1}
+body.sk-beach main .eyebrow::after{display:none}
+/* a gentle wave at the top of each section */
+body.sk-beach .sec{padding-top:110px!important}
+body.sk-beach .sec::before{content:"";position:absolute;z-index:0;left:0;right:0;top:-1px;height:20px;background:radial-gradient(circle at 20px 26px,var(--bc-prev,#e4f5f3) 22px,transparent 23px) 0 0/40px 20px repeat-x;transform:rotate(180deg)}
+body.sk-beach .sec.bg-cream-2{--bc-prev:#fff8ea}
+/* towel stripes on the cards */
+body.sk-beach .fcard,body.sk-beach .cy-card,body.sk-beach .ti-card,body.sk-beach .step,body.sk-beach .lp-card,body.sk-beach .tl-card{position:relative;overflow:hidden;padding-top:34px!important}
+body.sk-beach .fcard::after,body.sk-beach .cy-card::after,body.sk-beach .ti-card::after,body.sk-beach .step::after{content:""!important;position:absolute!important;left:0!important;right:0!important;top:0!important;height:12px!important;width:auto!important;transform:none!important;border:0!important;border-radius:0!important;opacity:1!important;display:block!important;background:linear-gradient(90deg,#ff7b5c 0 25%,#ffc93c 25% 50%,#1fa4a8 50% 75%,#fff 75%)!important}
+body.sk-beach .fcard:nth-child(even)::after,body.sk-beach .cy-card:nth-child(even)::after{background:linear-gradient(90deg,#1fa4a8 0 33%,#fff 33% 66%,#ff7b5c 66%)!important}
+body.sk-beach .faq{border-radius:20px!important;border:0!important;box-shadow:0 14px 26px -22px rgba(13,94,115,.5)}
+body.sk-beach .chip{border-radius:999px!important;border:0!important;background:#fff!important;box-shadow:0 8px 16px -12px rgba(13,94,115,.5)}
+/* photo: a polaroid on the sand */
+body.sk-beach .sk-photo{border:12px solid #fff;border-bottom-width:48px;border-radius:4px;box-shadow:0 30px 50px -28px rgba(13,94,115,.6);transform:rotate(2.5deg)}
+body.sk-beach .sk-photo-m{border:0;box-shadow:none;transform:none}
+/* hero: sky, sea and sand */
+body.sk-beach .sk-hero{background:linear-gradient(180deg,#bfe9f7 0%,#e8f8fb 45%,#7fd3d6 70%,#2fb2b5 76%,#f4e4c1 82%,#f7ebcf 100%)!important;color:#0d3f4d}
+body.sk-beach .sk-hero h1{color:#0d3f4d;font-size:clamp(38px,4.4vw,62px);line-height:1.02}
+body.sk-beach .sk-hero h1 .gold{color:#ff7b5c!important}
+body.sk-beach .sk-hero .hero-lead{color:#25566a}
+body.sk-beach .sk-hero .hero-points li{color:#0d3f4d}
+body.sk-beach .sk-hero .hero-points .tick{background:#ffc93c!important;color:#0d3f4d}
+body.sk-beach .sk-hero .hero-price{background:#fff;border:0;box-shadow:0 10px 20px -14px rgba(13,94,115,.6);color:#0d3f4d}
+body.sk-beach .sk-hero .hero-price .fee{color:#ff7b5c}
+body.sk-beach .sk-hero .hero-price .hp-from{color:#0d5e73}
+body.sk-beach .sk-hero .hero-text{background:rgba(255,255,255,.72);border-radius:28px;padding:26px 28px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+body.sk-beach .sk-deco i{position:absolute;display:block}
+body.sk-beach .sk-deco i:nth-child(1){left:calc(50% - 30px);top:40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#fff3c0 30%,#ffc93c 62%,rgba(255,201,60,0) 72%)}
+body.sk-beach .sk-deco i:nth-child(2){left:0;right:0;top:74%;height:22px;background:radial-gradient(circle at 20px 30px,transparent 22px,rgba(255,255,255,.75) 23px,rgba(255,255,255,.75) 25px,transparent 26px) 0 0/40px 22px repeat-x}
+body.sk-beach .sk-deco i:nth-child(3){left:4%;top:90px;width:70px;height:22px;border-radius:22px;background:#fff;box-shadow:34px -12px 0 6px #fff,70px 0 0 #fff;opacity:.9}
+body.sk-beach .sk-deco i:nth-child(4){right:30%;top:150px;width:50px;height:16px;border-radius:16px;background:#fff;box-shadow:24px -8px 0 4px #fff;opacity:.8}
+body.sk-beach .sk-deco i:nth-child(n+5){display:none}
+body.sk-beach .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-beach .sk-hero .form-card{border-radius:28px!important;background:#fff!important;border:0!important;box-shadow:0 40px 60px -34px rgba(13,94,115,.7)!important}
+body.sk-beach .sk-hero .form-card::before{display:none}
+body.sk-beach .sk-hero .form-card>svg{display:none}
+body.sk-beach .form-card h2{font-family:"Bricolage Grotesque",var(--sans)!important;font-weight:800;color:#0d3f4d!important}
+body.sk-beach .cta-sec{background:linear-gradient(180deg,#0d5e73,#0a4a5c)!important;background-image:radial-gradient(circle at 20px 30px,transparent 22px,rgba(255,255,255,.08) 23px,rgba(255,255,255,.08) 25px,transparent 26px),linear-gradient(180deg,#0d5e73,#0a4a5c)!important;background-size:40px 26px,auto!important}
+body.sk-beach .cta-sec::before{display:none}
+body.sk-beach .cta-sec h2{font-family:"Bricolage Grotesque",var(--sans)!important;font-weight:800}
+body.sk-beach .cta-sec h2 .gold{color:#ffc93c!important;font-style:normal}
+body.sk-beach .cta-sec .form-card{border-radius:28px!important}
+body.sk-beach .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-beach .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-beach .sk-hero .hero-text{padding:18px 16px}body.sk-beach .sec{padding-top:80px!important}}
+@media (max-width:640px){body.sk-beach .sk-mascot{top:-96px;width:112px}}

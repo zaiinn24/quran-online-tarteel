@@ -1,0 +1,57 @@
+/* Oman: a terracotta fort by a palm oasis. Mud-brick plaster, crenellated edges, palms, a falaj water line, Rakkas. */
+@font-face{font-family:"Rakkas";font-weight:400;font-display:swap;src:url("../fonts/rakkas-latin-400-normal.woff2") format("woff2")}
+body.sk-fort{--sk-h:"Rakkas",Georgia,serif;--sk-hw:400;--sk-htrack:.01em;--sk-hsize:clamp(32px,3.6vw,50px);
+--sk-card:#fbf1e3;--sk-card-b:1px solid #e3c7a6;--sk-r:6px;--sk-shadow:0 20px 34px -26px rgba(122,58,30,.6);
+--sk-feat:#a6542f;--sk-feat-c:#fff3e3;--sk-btn:#3f6b45;--sk-btn-c:#fff;--sk-btn-r:6px;--sk-btn-sh:0 4px 0 #284530;
+--sk-node:#c2683f;--sk-node-c:#fff;--sk-node-r:6px;--sk-sec1:#f6e9d6;--sk-sec2:#efdcc2;--sk-eyebrow-c:#a6542f;
+--om-crenel:linear-gradient(90deg,var(--om-c,#c2683f) 0 60%,transparent 60%) 0 0/26px 100% repeat-x;
+--om-palm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 240'%3E%3Cpath d='M78 240c4-60 6-110 2-150' stroke='%232f2018' stroke-width='7' fill='none'/%3E%3Cg fill='%233f6b45'%3E%3Cpath d='M80 88C60 60 30 56 4 70c26 0 48 8 76 18z'/%3E%3Cpath d='M80 88c20-28 50-32 76-18-26 0-48 8-76 18z'/%3E%3Cpath d='M80 86C70 52 46 34 18 34c22 10 40 26 62 52z'/%3E%3Cpath d='M80 86c10-34 34-52 62-52-22 10-40 26-62 52z'/%3E%3Cpath d='M80 86C78 54 82 26 96 4c-6 26-10 54-16 82z'/%3E%3Cpath d='M80 88C52 84 30 98 18 122c18-16 38-26 62-34z'/%3E%3Cpath d='M80 88c28-4 50 10 62 34-18-16-38-26-62-34z'/%3E%3C/g%3E%3C/svg%3E")}
+body.sk-fort main .eyebrow{font-weight:800;letter-spacing:.16em}
+body.sk-fort main .eyebrow::before{width:18px;height:12px;background:var(--om-crenel);--om-c:#c2683f;background-size:6px 100%;opacity:1}
+body.sk-fort main .eyebrow::after{display:none}
+body.sk-fort .sec{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* the falaj: a thin channel of water along the top of the darker sections */
+body.sk-fort .sec.bg-cream-2::before{content:"";position:absolute;z-index:0;left:0;right:0;top:0;height:10px;background:linear-gradient(180deg,#a6542f 0 2px,#3a8f8a 2px 8px,#a6542f 8px)}
+body.sk-fort .sec.bg-cream-2::after{content:"";position:absolute;z-index:0;right:3%;bottom:0;width:150px;height:225px;background:var(--om-palm) 0 0/100% 100% no-repeat;opacity:.35}
+/* crenellated tops on the cards */
+body.sk-fort .fcard,body.sk-fort .cy-card,body.sk-fort .ti-card,body.sk-fort .step{position:relative;overflow:visible!important;margin-top:14px}
+body.sk-fort .fcard::after,body.sk-fort .cy-card::after,body.sk-fort .ti-card::after,body.sk-fort .step::after{content:""!important;position:absolute!important;left:10px!important;right:10px!important;top:-13px!important;width:auto!important;height:13px!important;background:var(--om-crenel)!important;--om-c:#c2683f;border:0!important;transform:none!important;border-radius:0!important;opacity:1!important;display:block!important}
+body.sk-fort .faq{border-radius:6px!important;border-color:#e3c7a6!important}
+body.sk-fort .faq summary h3{font-family:"Rakkas",Georgia,serif!important;font-weight:400!important;font-size:20px!important}
+body.sk-fort .chip{border-radius:6px!important;border-color:#dcbc97!important;background:#fbf1e3!important}
+/* photo: a fort window with battlements on top */
+body.sk-fort .sk-photo{border:12px solid #c2683f;border-radius:4px;position:relative;box-shadow:0 30px 50px -30px rgba(122,58,30,.8);overflow:visible}
+body.sk-fort .sk-photo::before{content:"";position:absolute;z-index:3;left:-12px;right:-12px;top:-30px;height:20px;background:var(--om-crenel);--om-c:#c2683f;background-size:30px 100%}
+body.sk-fort .sk-photo-m{border:0;box-shadow:none}
+body.sk-fort .sk-photo-m::before{display:none}
+/* hero: the fort wall and palms at golden hour */
+body.sk-fort .sk-hero{background:linear-gradient(180deg,#f6d9b4 0%,#efc89b 50%,#e7b98a 100%)!important;color:#3a2016;padding-bottom:150px!important}
+body.sk-fort .sk-hero h1{color:#3a2016;font-size:clamp(40px,4.6vw,64px);line-height:1.04}
+body.sk-fort .sk-hero h1 .gold{color:#a6542f!important}
+body.sk-fort .sk-hero .hero-lead{color:#5a3a28}
+body.sk-fort .sk-hero .hero-points li{color:#3a2016}
+body.sk-fort .sk-hero .hero-points .tick{background:#3f6b45!important;color:#fff;border-radius:4px}
+body.sk-fort .sk-hero .hero-price{background:#fbf1e3;border:1px solid #c2683f;border-radius:6px;color:#3a2016}
+body.sk-fort .sk-hero .hero-price .fee{color:#a6542f}
+body.sk-fort .sk-hero .hero-price .hp-from{color:#3f6b45}
+body.sk-fort .sk-deco i{position:absolute;display:block}
+body.sk-fort .sk-deco i:nth-child(1){left:0;right:0;bottom:0;height:120px;background:#c2683f;box-shadow:inset 0 10px 0 rgba(0,0,0,.06)}
+body.sk-fort .sk-deco i:nth-child(2){left:0;right:0;bottom:120px;height:26px;background:linear-gradient(90deg,#c2683f 0 58%,transparent 58%) 0 0/44px 100% repeat-x}
+body.sk-fort .sk-deco i:nth-child(3){left:0;right:0;bottom:24px;height:12px;background:linear-gradient(180deg,#8a4426 0 2px,#3a8f8a 2px 10px,#8a4426 10px)}
+body.sk-fort .sk-deco i:nth-child(4){left:3%;bottom:90px;width:180px;height:270px;background:var(--om-palm) 0 0/100% 100% no-repeat}
+body.sk-fort .sk-deco i:nth-child(5){left:calc(3% + 130px);bottom:100px;width:120px;height:180px;background:var(--om-palm) 0 0/100% 100% no-repeat;transform:scaleX(-1)}
+body.sk-fort .sk-deco i:nth-child(6){right:24%;top:70px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#fff1cf 40%,rgba(255,241,207,0) 70%)}
+body.sk-fort .sk-hero .page-hero-grid{position:relative;z-index:2}
+body.sk-fort .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-fort .sk-hero .form-card{border-radius:8px!important;background:#fbf1e3!important;border:0!important;box-shadow:0 0 0 6px rgba(194,104,63,.35),0 40px 60px -30px rgba(80,36,16,.7)!important}
+body.sk-fort .sk-hero .form-card::before{display:none}
+body.sk-fort .sk-hero .form-card>svg{display:none}
+body.sk-fort .form-card h2{font-family:"Rakkas",Georgia,serif!important;font-weight:400;color:#3a2016!important;font-size:32px!important}
+body.sk-fort .cta-sec{background:#7a3a1e!important;background-image:var(--om-palm),var(--om-palm)!important;background-size:170px 255px,120px 180px!important;background-position:2% 100%,96% 100%!important;background-repeat:no-repeat!important}
+body.sk-fort .cta-sec::before{content:"";position:absolute;left:0;right:0;top:0;width:auto;height:18px;background:linear-gradient(90deg,#f6e9d6 0 58%,transparent 58%) 0 0/36px 100% repeat-x;opacity:.9;border-radius:0}
+body.sk-fort .cta-sec h2{font-family:"Rakkas",Georgia,serif!important;font-weight:400}
+body.sk-fort .cta-sec h2 .gold{color:#f2c27b!important;font-style:normal}
+body.sk-fort .cta-sec .form-card{border-radius:8px!important}
+body.sk-fort .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-fort .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-fort .sk-deco i:nth-child(5){display:none}}
+@media (max-width:640px){body.sk-fort .sk-mascot{top:-96px;width:112px}body.sk-fort .sk-hero{padding-bottom:120px!important}body.sk-fort .sk-deco i:nth-child(4){width:110px;height:165px}body.sk-fort .sk-deco i:nth-child(1){height:90px}body.sk-fort .sk-deco i:nth-child(2){bottom:90px}}

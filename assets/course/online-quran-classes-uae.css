@@ -1,0 +1,52 @@
+/* UAE: glass and gold. A night skyline with lit windows, frosted glass panels, fine gold lines, Tenor Sans. */
+@font-face{font-family:"Tenor Sans";font-weight:400;font-display:swap;src:url("../fonts/tenor-sans-latin-400-normal.woff2") format("woff2")}
+body.sk-skyline{--sk-h:"Tenor Sans",Georgia,serif;--sk-hw:400;--sk-htrack:.01em;--sk-hsize:clamp(30px,3.4vw,46px);
+--sk-card:#fff;--sk-card-b:1px solid #e6e2d6;--sk-r:2px;--sk-shadow:0 24px 40px -34px rgba(11,18,32,.6);
+--sk-feat:#0b1220;--sk-feat-c:#f3e6c4;--sk-btn:#0b1220;--sk-btn-c:#f3e6c4;--sk-btn-r:2px;
+--sk-node:#0b1220;--sk-node-c:#d4af5f;--sk-node-r:2px;--sk-sec1:#f7f6f2;--sk-sec2:#eef1f5;--sk-eyebrow-c:#a8863e}
+body.sk-skyline main .eyebrow{letter-spacing:.32em;font-weight:700;font-size:11.5px}
+body.sk-skyline main .eyebrow::before{width:34px;height:1px;background:#d4af5f;opacity:1}
+body.sk-skyline main .eyebrow::after{width:34px;height:1px;background:#d4af5f;opacity:1;display:inline-block}
+body.sk-skyline main h3,body.sk-skyline .lay-ttl{font-weight:400!important}
+/* an architectural grid of fine gold lines */
+body.sk-skyline .sec{background-image:linear-gradient(90deg,rgba(212,175,95,.16) 1px,transparent 1px);background-size:calc(100% / 6) 100%}
+body.sk-skyline .fcard,body.sk-skyline .cy-card,body.sk-skyline .ti-card,body.sk-skyline .step,body.sk-skyline .lp-card,body.sk-skyline .tl-card{border-top:2px solid #d4af5f!important}
+body.sk-skyline .faq{border-radius:2px!important;border-left:2px solid #d4af5f!important}
+body.sk-skyline .faq summary h3{font-family:"Tenor Sans",Georgia,serif!important;font-weight:400!important}
+body.sk-skyline .chip{border-radius:2px!important;border-color:#d9cfb5!important;background:#fff!important;letter-spacing:.02em}
+body.sk-skyline .step-n::before{transform:rotate(45deg)!important;border-radius:2px!important}
+body.sk-skyline .step-n span{color:#d4af5f!important}
+/* photo: a gold-lined frame offset behind */
+body.sk-skyline .sk-photo{box-shadow:18px 18px 0 -1px #f7f6f2,18px 18px 0 0 #d4af5f,0 40px 60px -40px rgba(11,18,32,.7)}
+body.sk-skyline .sk-photo-m{box-shadow:none}
+/* hero: the skyline at night */
+body.sk-skyline .sk-hero{background:linear-gradient(180deg,#05080f 0%,#0b1220 55%,#1d2433 78%,#3a2f22 100%)!important;color:#f3e6c4;padding-bottom:150px!important}
+body.sk-skyline .sk-hero h1{color:#fff;font-size:clamp(38px,4.4vw,62px);line-height:1.06;letter-spacing:.005em}
+body.sk-skyline .sk-hero h1 .gold{color:#d4af5f!important}
+body.sk-skyline .sk-hero .eyebrow{color:#d4af5f}
+body.sk-skyline .sk-hero .hero-lead{color:#c9cfdb}
+body.sk-skyline .sk-hero .hero-points li{color:#f3e6c4}
+body.sk-skyline .sk-hero .hero-points .tick{background:transparent!important;border:1px solid #d4af5f;color:#d4af5f;border-radius:2px}
+body.sk-skyline .sk-hero .hero-price{background:rgba(255,255,255,.06);border:1px solid rgba(212,175,95,.55);border-radius:2px;color:#f3e6c4}
+body.sk-skyline .sk-hero .hero-price .fee{color:#d4af5f}
+body.sk-skyline .sk-hero .hero-text{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,95,.25);padding:30px 32px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+body.sk-skyline .sk-deco i{position:absolute;display:block;bottom:0}
+body.sk-skyline .sk-deco i:nth-child(-n+5){background-color:#0f1828;background-image:repeating-linear-gradient(0deg,transparent 0 10px,rgba(255,214,130,.55) 10px 13px,transparent 13px 22px),repeating-linear-gradient(90deg,#0f1828 0 6px,transparent 6px 12px);box-shadow:inset 0 0 0 1px rgba(212,175,95,.15)}
+body.sk-skyline .sk-deco i:nth-child(1){left:3%;width:70px;height:240px}
+body.sk-skyline .sk-deco i:nth-child(2){left:9%;width:46px;height:340px;clip-path:polygon(50% 0,100% 12%,100% 100%,0 100%,0 12%)}
+body.sk-skyline .sk-deco i:nth-child(3){left:44%;width:24px;height:440px;clip-path:polygon(50% 0,70% 20%,100% 40%,100% 100%,0 100%,0 40%,30% 20%)}
+body.sk-skyline .sk-deco i:nth-child(4){right:3%;width:80px;height:280px}
+body.sk-skyline .sk-deco i:nth-child(5){right:10%;width:52px;height:380px;clip-path:polygon(0 8%,100% 0,100% 100%,0 100%)}
+body.sk-skyline .sk-deco i:nth-child(6){left:0;right:0;height:3px;bottom:0;background:linear-gradient(90deg,transparent,#d4af5f,transparent)}
+body.sk-skyline .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
+body.sk-skyline .sk-hero .form-card{border-radius:2px!important;background:#fbfaf6!important;border:1px solid #d4af5f!important;box-shadow:0 40px 70px -30px rgba(0,0,0,.8)!important}
+body.sk-skyline .sk-hero .form-card::before{inset:-10px!important;border-radius:2px!important;border:1px solid rgba(212,175,95,.4)!important}
+body.sk-skyline .form-card h2{font-family:"Tenor Sans",Georgia,serif!important;font-weight:400;color:#0b1220!important}
+body.sk-skyline .cta-sec{background:#0b1220!important;background-image:linear-gradient(90deg,rgba(212,175,95,.12) 1px,transparent 1px)!important;background-size:calc(100% / 6) 100%!important}
+body.sk-skyline .cta-sec::before{display:none}
+body.sk-skyline .cta-sec h2{font-family:"Tenor Sans",Georgia,serif!important;font-weight:400}
+body.sk-skyline .cta-sec h2 .gold{color:#d4af5f!important;font-style:normal}
+body.sk-skyline .cta-sec .form-card{border-radius:2px!important}
+body.sk-skyline .cta-sec .form-card::before{border-radius:2px!important}
+@media (max-width:960px){body.sk-skyline .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-skyline .sk-hero .hero-text{padding:20px 16px}body.sk-skyline .sk-deco i:nth-child(3){display:none}}
+@media (max-width:640px){body.sk-skyline .sk-mascot{top:-96px;width:112px}body.sk-skyline .sk-hero{padding-bottom:110px!important}body.sk-skyline .sk-deco i:nth-child(2),body.sk-skyline .sk-deco i:nth-child(5){height:220px}}

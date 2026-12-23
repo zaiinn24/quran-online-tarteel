@@ -1,0 +1,55 @@
+/* Canada: a warm cabin in winter. Snowy night hero, wood and buffalo plaid, cocoa-warm light, Arvo slab type. */
+@font-face{font-family:"Arvo";font-weight:400;font-display:swap;src:url("../fonts/arvo-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Arvo";font-weight:700;font-display:swap;src:url("../fonts/arvo-latin-700-normal.woff2") format("woff2")}
+body.sk-cabin{--sk-h:"Arvo",Georgia,serif;--sk-hw:700;--sk-htrack:-.01em;--sk-hsize:clamp(30px,3.4vw,46px);
+--sk-card:#fffaf2;--sk-card-b:1px solid #e6d6bd;--sk-r:14px;--sk-shadow:0 22px 34px -26px rgba(74,44,22,.6);
+--sk-feat:#5a3a22;--sk-feat-c:#fff3e0;--sk-btn:#a3262a;--sk-btn-c:#fff;--sk-btn-r:10px;--sk-btn-sh:0 4px 0 #6e1719;
+--sk-node:#a3262a;--sk-node-c:#fff;--sk-node-r:50%;--sk-sec1:#f8f0e4;--sk-sec2:#efe2cf;--sk-eyebrow-c:#a3262a;
+--cb-plaid:repeating-linear-gradient(0deg,rgba(0,0,0,.55) 0 6px,transparent 6px 12px),repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 6px,transparent 6px 12px),#b3262b;
+--cb-wood:repeating-linear-gradient(0deg,rgba(255,255,255,0) 0 34px,rgba(60,34,16,.12) 34px 36px),linear-gradient(90deg,#efe2cf,#eadbc4)}
+body.sk-cabin main .eyebrow{font-weight:800;letter-spacing:.16em}
+body.sk-cabin main .eyebrow::before{width:14px;height:14px;border-radius:3px;background:var(--cb-plaid);opacity:1}
+body.sk-cabin main .eyebrow::after{display:none}
+body.sk-cabin .sec.bg-cream-2{background-image:var(--cb-wood)!important}
+body.sk-cabin .sec.bg-cream,body.sk-cabin .sec.bg-white{background-image:radial-gradient(circle,rgba(90,58,34,.08) 1px,transparent 1.5px)!important;background-size:16px 16px!important}
+/* a plaid ribbon on top of each card */
+body.sk-cabin .fcard,body.sk-cabin .cy-card,body.sk-cabin .ti-card,body.sk-cabin .lp-card,body.sk-cabin .tl-card,body.sk-cabin .step,body.sk-cabin .rv-card{border-top:0!important;position:relative;overflow:hidden}
+body.sk-cabin .fcard::before,body.sk-cabin .cy-card::before,body.sk-cabin .ti-card::before,body.sk-cabin .step::before{content:""!important;position:absolute!important;left:0!important;right:0!important;top:0!important;height:8px!important;width:auto!important;background:var(--cb-plaid)!important;border:0!important;transform:none!important;border-radius:0!important;opacity:1!important;display:block!important}
+body.sk-cabin .faq{border-left:6px solid #a3262a!important}
+body.sk-cabin .chip{border-radius:10px!important;border-color:#d8c3a2!important;background:#fffaf2!important}
+/* photo: a thick wooden picture frame */
+body.sk-cabin .sk-photo{border:14px solid transparent;border-radius:8px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#7a4b2a,#4a2c16 40%,#8a5a34 60%,#4a2c16) border-box;box-shadow:0 30px 50px -28px rgba(60,34,16,.8)}
+body.sk-cabin .sk-photo img{border-radius:2px}
+body.sk-cabin .sk-photo-m{border:0;background:none;box-shadow:none}
+/* hero: snow falling on a winter night, pines along the bottom */
+body.sk-cabin .sk-hero{background:linear-gradient(180deg,#0f1e33 0%,#1d3352 60%,#2c4466 100%)!important;color:#f6efe4}
+body.sk-cabin .sk-hero::before{content:"";position:absolute;inset:-200px 0 0;background-image:radial-gradient(circle,#fff 1.4px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.75) 1px,transparent 1.5px),radial-gradient(circle,rgba(255,255,255,.6) 2px,transparent 2.6px);background-size:90px 90px,60px 60px,140px 140px;background-position:0 0,30px 20px,60px 50px;animation:cbSnow 18s linear infinite;z-index:0;pointer-events:none}
+@keyframes cbSnow{to{background-position:0 200px,30px 220px,60px 250px}}
+@media (prefers-reduced-motion:reduce){body.sk-cabin .sk-hero::before{animation:none}}
+body.sk-cabin .sk-hero h1{color:#fff8ec;font-size:clamp(38px,4.3vw,60px);line-height:1.08}
+body.sk-cabin .sk-hero h1 .gold{color:#f2c27b!important}
+body.sk-cabin .sk-hero .eyebrow{color:#f2c27b}
+body.sk-cabin .sk-hero .hero-lead{color:#dfe6f0}
+body.sk-cabin .sk-hero .hero-points li{color:#fff8ec}
+body.sk-cabin .sk-hero .hero-points .tick{background:#a3262a!important;color:#fff}
+body.sk-cabin .sk-hero .hero-price{background:rgba(255,248,236,.1);border-color:rgba(242,194,123,.6);color:#fff8ec}
+body.sk-cabin .sk-hero .hero-price .fee{color:#f2c27b}
+body.sk-cabin .sk-deco i{position:absolute;display:block}
+body.sk-cabin .sk-deco i:nth-child(1){left:0;right:0;bottom:0;height:120px;background:#13243c;clip-path:polygon(0 100%,0 70%,3% 70%,5% 30%,7% 70%,9% 70%,11% 10%,13% 70%,16% 70%,18% 40%,20% 70%,70% 80%,74% 80%,76% 25%,78% 80%,81% 80%,83% 5%,85% 80%,88% 80%,90% 35%,92% 80%,100% 80%,100% 100%)}
+body.sk-cabin .sk-deco i:nth-child(2){left:0;right:0;bottom:0;height:34px;background:#eef3f8;border-radius:50% 50% 0 0/100% 100% 0 0}
+body.sk-cabin .sk-deco i:nth-child(3){left:49%;top:34px;width:70px;height:70px;border-radius:50%;box-shadow:16px -8px 0 0 #f4ead2}
+body.sk-cabin .sk-deco i:nth-child(n+4){display:none}
+body.sk-cabin .sk-hero .page-hero-grid{padding-bottom:40px}
+body.sk-cabin .sk-mascot{left:-200px;bottom:6px;width:220px;z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+body.sk-cabin .sk-hero .form-card{border-radius:16px!important;background:#fffaf2!important;border:0!important;box-shadow:0 0 0 8px rgba(255,250,242,.15),0 40px 60px -30px rgba(0,0,0,.7)!important;overflow:hidden}
+body.sk-cabin .sk-hero .form-card::before{content:""!important;position:absolute;left:0;right:0;top:0;height:10px;inset:0 0 auto 0;border:0!important;border-radius:0!important;background:var(--cb-plaid)!important}
+body.sk-cabin .sk-hero .form-card>svg{display:none}
+body.sk-cabin .form-card h2{font-family:"Arvo",Georgia,serif!important;font-weight:700;color:#3a2516!important}
+body.sk-cabin .cta-sec{background:#3b2414!important;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,0) 0 40px,rgba(0,0,0,.22) 40px 42px),radial-gradient(60% 80% at 20% 40%,rgba(242,160,80,.28),transparent 70%)!important}
+body.sk-cabin .cta-sec::before{display:none}
+body.sk-cabin .cta-sec h2{font-family:"Arvo",Georgia,serif!important;font-weight:700}
+body.sk-cabin .cta-sec h2 .gold{color:#f2c27b!important;font-style:normal}
+body.sk-cabin .cta-sec .form-card{border-radius:16px!important}
+body.sk-cabin .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-cabin .sk-deco i:nth-child(3){display:none}body.sk-cabin .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
+@media (max-width:640px){body.sk-cabin .sk-mascot{top:-96px;width:112px}}

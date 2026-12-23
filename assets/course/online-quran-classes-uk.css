@@ -1,0 +1,60 @@
+/* UK: a transit line map. White ground, coloured lines with station stops, sign-style labels, Red Hat Display. */
+@font-face{font-family:"Red Hat Display";font-weight:700;font-display:swap;src:url("../fonts/red-hat-display-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Red Hat Display";font-weight:800;font-display:swap;src:url("../fonts/red-hat-display-latin-800-normal.woff2") format("woff2")}
+body.sk-transit{--sk-h:"Red Hat Display",var(--sans);--sk-hw:800;--sk-htrack:-.02em;--sk-hsize:clamp(30px,3.4vw,46px);--sk-label:"Red Hat Display",var(--sans);
+--sk-card:#fff;--sk-card-b:1px solid #dfe3ea;--sk-r:10px;--sk-shadow:0 12px 26px -22px rgba(28,37,65,.55);
+--sk-feat:#1c2541;--sk-feat-c:#fff;--sk-btn:#1c2541;--sk-btn-c:#fff;--sk-btn-r:999px;
+--sk-node:#fff;--sk-node-c:#1c2541;--sk-node-r:50%;--sk-sec1:#ffffff;--sk-sec2:#f2f4f7;--sk-eyebrow-c:#fff;
+--tr-red:#d63a2f;--tr-blue:#1f5fbf;--tr-green:#1f8a4c;--tr-yellow:#f2b705;--tr-purple:#7b3fa0}
+body.sk-transit main .eyebrow{background:#1c2541;padding:7px 14px 7px 12px;border-radius:6px;letter-spacing:.16em;font-weight:800;font-size:11.5px}
+body.sk-transit main .eyebrow::before{width:22px;height:6px;border-radius:6px;background:var(--tr-red);opacity:1}
+body.sk-transit main .eyebrow::after{display:none}
+/* a route line across the top of each section */
+body.sk-transit .sec::before{content:"";position:absolute;z-index:0;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--tr-red) 0 20%,var(--tr-blue) 20% 40%,var(--tr-green) 40% 60%,var(--tr-yellow) 60% 80%,var(--tr-purple) 80%)}
+body.sk-transit .sec::after{content:"";position:absolute;z-index:0;top:-6px;left:20%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#fff;border:4px solid #1c2541;box-shadow:calc(20vw) 0 0 -4px #fff,calc(20vw) 0 0 0 #1c2541}
+/* every card belongs to a line */
+body.sk-transit .fcard,body.sk-transit .tl-card,body.sk-transit .lp-card,body.sk-transit .cy-card,body.sk-transit .ti-card{border-left:6px solid var(--tr-c,var(--tr-red))!important}
+body.sk-transit .fcard:nth-child(5n+2),body.sk-transit .tl-item:nth-child(5n+2) .tl-card,body.sk-transit .cy-card:nth-child(5n+2),body.sk-transit .ti-card:nth-child(5n+2){--tr-c:var(--tr-blue)}
+body.sk-transit .fcard:nth-child(5n+3),body.sk-transit .tl-item:nth-child(5n+3) .tl-card,body.sk-transit .cy-card:nth-child(5n+3),body.sk-transit .ti-card:nth-child(5n+3){--tr-c:var(--tr-green)}
+body.sk-transit .fcard:nth-child(5n+4),body.sk-transit .tl-item:nth-child(5n+4) .tl-card,body.sk-transit .cy-card:nth-child(5n+4),body.sk-transit .ti-card:nth-child(5n+4){--tr-c:var(--tr-yellow)}
+body.sk-transit .fcard:nth-child(5n),body.sk-transit .tl-item:nth-child(5n) .tl-card,body.sk-transit .cy-card:nth-child(5n),body.sk-transit .ti-card:nth-child(5n){--tr-c:var(--tr-purple)}
+body.sk-transit .step-n::before{border:5px solid #1c2541!important;transform:none!important;border-radius:50%!important}
+body.sk-transit .steps::before{background:var(--tr-blue)!important;height:6px!important;border-radius:6px}
+body.sk-transit .lay-path::before,body.sk-transit .lay-tl::before{background:var(--tr-green)!important;width:6px!important;border-radius:6px}
+body.sk-transit .lp-node,body.sk-transit .tl-badge{border:5px solid #1c2541!important;background:#fff!important;color:#1c2541!important;border-radius:50%!important;transform:none!important}
+body.sk-transit .lp-node b{transform:none!important}
+body.sk-transit .chip{border-radius:999px!important;border:2px solid #1c2541!important;font-weight:700}
+body.sk-transit .faq{border-left:6px solid var(--tr-blue)!important;border-radius:8px!important}
+/* photo: a framed station poster */
+body.sk-transit .sk-photo{border:8px solid #1c2541;border-radius:16px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(28,37,65,.7)}
+body.sk-transit .sk-photo-m{border:0;box-shadow:none;border-radius:0}
+/* hero: the line map */
+body.sk-transit .sk-hero{background:#fff!important;color:#1c2541}
+body.sk-transit .sk-hero h1{color:#1c2541;font-size:clamp(36px,4.2vw,58px);line-height:1.04}
+body.sk-transit .sk-hero h1 .gold{color:var(--tr-red)!important}
+body.sk-transit .sk-hero .hero-lead{color:#3c4560}
+body.sk-transit .sk-hero .hero-points li{color:#1c2541}
+body.sk-transit .sk-hero .hero-points .tick{background:#fff!important;border:3px solid #1c2541;color:#1c2541;border-radius:50%}
+body.sk-transit .sk-hero .hero-price{background:#fff;border:2px solid #1c2541;color:#1c2541}
+body.sk-transit .sk-hero .hero-price .fee{color:var(--tr-red)}
+body.sk-transit .sk-hero .hero-price .hp-from{color:#1c2541}
+body.sk-transit .sk-deco i{position:absolute;display:block;border-radius:8px}
+body.sk-transit .sk-deco i:nth-child(1){left:-40px;right:44%;top:64px;height:8px;background:var(--tr-red)}
+body.sk-transit .sk-deco i:nth-child(2){left:30%;top:64px;width:8px;height:120%;background:var(--tr-blue)}
+body.sk-transit .sk-deco i:nth-child(3){left:-40px;width:60%;bottom:70px;height:8px;background:var(--tr-green)}
+body.sk-transit .sk-deco i:nth-child(4){left:55%;top:-40px;width:8px;height:58%;background:var(--tr-yellow);transform:skewX(-30deg)}
+body.sk-transit .sk-deco i:nth-child(5){left:calc(30% - 10px);top:54px;width:28px;height:28px;border-radius:50%;background:#fff;border:6px solid #1c2541;box-sizing:border-box}
+body.sk-transit .sk-deco i:nth-child(6){left:calc(30% - 10px);bottom:60px;width:28px;height:28px;border-radius:50%;background:#fff;border:6px solid #1c2541;box-sizing:border-box}
+body.sk-transit .sk-hero .hero-text{position:relative;z-index:2;background:#fff;border-radius:18px;padding:26px 28px;box-shadow:0 0 0 1px #e3e7ee}
+body.sk-transit .sk-mascot{left:-196px;bottom:-6px;width:210px;z-index:3}
+body.sk-transit .sk-hero .form-card{border-radius:18px!important;background:#fff!important;border:2px solid #1c2541!important;box-shadow:0 30px 50px -30px rgba(28,37,65,.6)!important}
+body.sk-transit .sk-hero .form-card::before{display:none}
+body.sk-transit .form-card h2{font-family:"Red Hat Display",var(--sans)!important;font-weight:800;color:#1c2541!important}
+body.sk-transit .cta-sec{background:#1c2541!important;background-image:linear-gradient(90deg,transparent 0 12%,var(--tr-red) 12% calc(12% + 6px),transparent calc(12% + 6px)),linear-gradient(0deg,transparent 0 78%,var(--tr-yellow) 78% calc(78% + 6px),transparent calc(78% + 6px))!important}
+body.sk-transit .cta-sec::before{display:none}
+body.sk-transit .cta-sec h2{font-family:"Red Hat Display",var(--sans)!important;font-weight:800}
+body.sk-transit .cta-sec h2 .gold{color:var(--tr-yellow)!important;font-style:normal}
+body.sk-transit .cta-sec .form-card{border-radius:18px!important}
+body.sk-transit .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-transit .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-transit .sk-hero .hero-text{padding:18px 16px}}
+@media (max-width:640px){body.sk-transit .sk-mascot{top:-96px;width:110px}body.sk-transit .sec::after{display:none}}
