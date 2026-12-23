@@ -47,3 +47,6 @@ body.sk-retro .cta-sec .form-card{border-radius:32px!important}
 body.sk-retro .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-retro .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-retro .sk-hero .form-card{box-shadow:0 0 0 4px #fffaf0,0 0 0 8px #1b8a8f,0 0 0 12px #f2c14e,0 0 0 16px #f08a24!important}}
 @media (max-width:640px){body.sk-retro .sk-mascot{top:-96px;width:112px}body.sk-retro .fcard,body.sk-retro .cy-card,body.sk-retro .ti-card,body.sk-retro .step,body.sk-retro .lp-card,body.sk-retro .tl-card{margin:14px 14px 18px}body.sk-retro .sk-deco i:nth-child(1){width:340px;height:340px}}
+body.sk-retro .sk-deco i:nth-child(1){left:-260px;bottom:-300px}
+@media (max-width:960px){body.sk-retro .sk-deco i:nth-child(2){right:-210px;top:-210px;opacity:.55}body.sk-retro .sec.bg-cream::after{width:150px;height:150px;right:-70px;bottom:-70px;opacity:.25}body.sk-retro .sk-deco i:nth-child(1){display:none}}
+@media (max-width:640px){body.sk-retro .sk-hero .eyebrow{padding-right:46px;padding-left:46px}}
