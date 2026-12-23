@@ -56,3 +56,6 @@ body.sk-dawn .cta-sec .form-card{border-radius:36px!important}
 body.sk-dawn .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-dawn .sk-mascot{left:auto;right:-8px;top:-120px;bottom:auto;width:140px}body.sk-dawn .sec{padding-top:80px!important;padding-bottom:80px!important}}
 @media (max-width:640px){body.sk-dawn .sk-mascot{top:-96px;width:110px}body.sk-dawn .sk-deco i:nth-child(2){display:none}}
+body.sk-dawn .sk-hero .hero-points .tick{background:#c79b45!important;color:#fff!important}
+body.sk-dawn .tl-badge{width:78px!important;height:auto!important;min-height:58px;padding:9px 6px!important;display:flex!important;flex-direction:column;justify-content:center;align-items:center;text-align:center;line-height:1.15}
+body.sk-dawn .tl-badge .lk{color:#a07a3a!important;opacity:1}
