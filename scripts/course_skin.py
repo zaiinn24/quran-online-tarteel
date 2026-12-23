@@ -13,7 +13,7 @@ p = os.path.join(ROOT, slug, "index.html")
 s = open(p, encoding="utf-8").read()
 if f'assets/course/{slug}.css' not in s:
     s = re.sub(r'(<link rel="stylesheet" href="\.\./assets/site\.css[^"]*">)', r'\1\n<link rel="stylesheet" href="../assets/course/base.css">\n<link rel="stylesheet" href="../assets/course/' + slug + '.css">', s, count=1)
-s = re.sub(r'<body data-nav="courses"( class="sk-[a-z]+")?>', f'<body data-nav="courses" class="sk-{skin}">', s, count=1)
+s = re.sub(r'<body data-nav="([a-z]+)"( class="sk-[a-z]+")?>', lambda m: f'<body data-nav="{m.group(1)}" class="sk-{skin}">', s, count=1)
 s = s.replace('<section class="page-hero pattern-dark">', '<section class="page-hero pattern-dark sk-hero">', 1)
 img = "../assets/img/course/"
 if 'class="sk-mascot"' not in s:
