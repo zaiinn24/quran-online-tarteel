@@ -48,7 +48,7 @@ body.sk-fern .sk-deco i:nth-child(3){right:2%;bottom:-30px;width:110px;height:28
 body.sk-fern .sk-deco i:nth-child(n+4){display:none}
 body.sk-fern .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
 body.sk-fern .sk-hero .form-card{border-radius:4px!important;background:#fffdf6!important;border:1px solid #d9d4c2!important;box-shadow:0 30px 50px -30px rgba(43,58,46,.6)!important}
-body.sk-fern .sk-hero .form-card::before{content:""!important;position:absolute;left:50%;top:-14px;width:120px;height:28px;margin-left:-60px;inset:auto;border:0!important;border-radius:2px!important;background:repeating-linear-gradient(45deg,rgba(138,165,114,.6) 0 7px,rgba(138,165,114,.42) 7px 14px)!important;transform:rotate(-2deg)}
+body.sk-fern .sk-hero .form-card::before{content:""!important;position:absolute;inset:auto!important;left:50%!important;top:-14px!important;width:120px;height:28px;margin-left:-60px;border:0!important;border-radius:2px!important;background:repeating-linear-gradient(45deg,rgba(138,165,114,.6) 0 7px,rgba(138,165,114,.42) 7px 14px)!important;transform:rotate(-2deg)}
 body.sk-fern .sk-hero .form-card>svg{display:none}
 body.sk-fern .form-card h2{font-family:"Lora",Georgia,serif!important;font-weight:600;color:#2b3a2e!important}
 body.sk-fern .cta-sec{background:#2b3a2e!important;background-image:var(--fn-leaf),var(--fn-leaf)!important;background-size:120px 300px,90px 230px!important;background-position:96% 110%,4% -20%!important;background-repeat:no-repeat!important}
@@ -59,3 +59,4 @@ body.sk-fern .cta-sec .form-card{border-radius:4px!important}
 body.sk-fern .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-fern .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
 @media (max-width:640px){body.sk-fern .sk-mascot{top:-96px;width:112px}body.sk-fern .sk-deco i:nth-child(1){opacity:.25}body.sk-fern .fcard{transform:none!important}}
+@media (max-width:760px){body.sk-fern .sec.bg-cream-2::after,body.sk-fern .sec.bg-cream::after{opacity:.12}body.sk-fern .sk-deco i:nth-child(1),body.sk-fern .sk-deco i:nth-child(2),body.sk-fern .sk-deco i:nth-child(3){opacity:.14}}
