@@ -95,7 +95,7 @@ PAGES_A["dua-e-masura"] = dict(
     desc="Dua-e-Masura, the dua read after Durood in the last sitting of namaz: Allahumma inni zalamtu nafsi zulman kathira, with Arabic, transliteration, meaning in English and Roman Urdu, plus other authentic duas before salam.",
     h1='Dua-e-Masura <span class="gold">(Dua Before Salam)</span>', ar_title="ظَلَمْتُ نَفْسِي",
     eyebrow="The Last Dua in Namaz", card="Allahumma inni zalamtu nafsi, and other duas before salam.",
-    intro=("Dua-e-Masura is the name given in Pakistan and India to the dua read after Durood-e-Ibrahim in the final sitting of namaz, just before salam. "
+    intro=("Dua-e-Masura is the name given in Pakistan and across South Asia to the dua read after Durood-e-Ibrahim in the final sitting of namaz, just before salam. "
            "The best known is the dua the Prophet, peace be upon him, taught Abu Bakr: Allahumma inni zalamtu nafsi. "
            "The Sunnah also teaches other short duas for this moment, so you can read one of them or more. "
            f"The full order of the last sitting is {LD('attahiyat', 'Attahiyat')}, then {LD('durood-e-ibrahim', 'Durood-e-Ibrahim')}, then one of these duas, then salam."),
@@ -113,7 +113,7 @@ PAGES_A["dua-e-masura"] = dict(
          "O Allah, I ask You for Paradise and I seek Your protection from the Fire.", "Ae Allah, main Tujh se jannat mangta hoon aur jahannam se Teri panah mangta hoon.", "1", "Abu Dawud (Hisn al-Muslim 61)"),
     ],
     faqs=[("Is Dua-e-Masura compulsory in namaz?", "No. It is a Sunnah dua. Your namaz is valid without it, but it is a great reward to ask Allah before salam, as the Prophet, peace be upon him, taught."),
-          ("Which Dua-e-Masura is most common?", "Allahumma inni zalamtu nafsi zulman kathira is the one most people in Pakistan and India learn as Dua-e-Masura. Rabbana atina fid-dunya hasanah is also widely read at this point."),
+          ("Which Dua-e-Masura is most common?", "Allahumma inni zalamtu nafsi zulman kathira is the one most people in Pakistan and across South Asia learn as Dua-e-Masura. Rabbana atina fid-dunya hasanah is also widely read at this point."),
           ("Can I read more than one dua before salam?", "Yes. You may read one or several of these duas, and you may also ask Allah for your own needs in your own words before salam in non-fard prayers.")],
 )
 
@@ -125,7 +125,7 @@ PAGES_A["dua-e-qunoot"] = dict(
     eyebrow="For the Witr Prayer", card="The Qunoot of Witr and the dhikr after it.",
     intro=("Dua-e-Qunoot is read in the Witr prayer, the odd-numbered prayer that ends the night. "
            "The Prophet, peace be upon him, taught his grandson al-Hasan the first dua below, Allahummahdini fiman hadait. "
-           "Many Hanafi families in Pakistan and India read a longer dua that begins Allahumma inna nasta'inuka; the version reported in Hisn al-Muslim from Umar, may Allah be pleased with him, is given below. "
+           "Many Hanafi families in Pakistan and across South Asia read a longer dua that begins Allahumma inna nasta'inuka; the version reported in Hisn al-Muslim from Umar, may Allah be pleased with him, is given below. "
            "Both are authentic ways of making Qunoot, so read the one your family and your teacher follow. After Witr, say the short dhikr at the end of this page."),
     items=[
         ("Qunoot taught to al-Hasan", ("H", 116), "Allāhummahdinī fīman hadayt, wa `āfinī fīman `āfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā a`ṭayt, wa qinī sharra mā qaḍayt, fa innaka taqḍī wa lā yuqḍā `alayk, innahū lā yadhillu man wālayt, (wa lā ya`izzu man `ādayt), tabārakta Rabbanā wa ta`ālayt.",
@@ -212,7 +212,7 @@ PAGES_A["sajda-e-tilawat-ki-dua"] = dict(
          "O Allah, write a reward for me with You because of it, remove a burden of sin from me because of it, keep it as a treasure for me with You, and accept it from me as You accepted it from Your servant Dawud.",
          "Ae Allah, is sajde ki wajah se mere liye Apne paas ajr likh de, is ki wajah se mujh se gunah ka bojh hata de, ise mere liye Apne paas zakheera bana de, aur ise mujh se qabool farma jaise Tu ne Apne bande Dawood se qabool farmaya.", "1", "At-Tirmidhi; Al-Hakim (Hisn al-Muslim 51)"),
     ],
-    faqs=[("How many verses of sajdah are in the Quran?", "Most printed copies used in Pakistan and India mark 14 verses of sajdah, and the sign appears in the margin next to each one."),
+    faqs=[("How many verses of sajdah are in the Quran?", "Most printed copies used in Pakistan and the rest of South Asia mark 14 verses of sajdah, and the sign appears in the margin next to each one."),
           ("Do I need wudu for Sajda-e-Tilawat?", "Most scholars say you should be in wudu and face the qiblah, as for namaz. If you cannot do it at once, you can make the sajda later."),
           ("What if I forget the dua?", "Saying Subhana Rabbiyal A'la three times is enough. The duas on this page are extra Sunnah words you can add.")],
 )

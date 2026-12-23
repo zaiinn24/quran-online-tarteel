@@ -107,7 +107,7 @@ C["learn-quran-online-for-beginners"] = [
         h2="Indo-Pak or Madani Mushaf? The Differences Beginners Notice",
         intro="Both scripts contain exactly the same Quran. They only differ in how the letters and signs are written, so pick the one your family uses and stay with it while you learn. Our teachers teach from either.",
         table=(["", "Indo-Pak script", "Madani (Uthmani) script"], [
-            ["Where it is common", "Pakistan, India, Bangladesh and families from South Asia in the UK, USA and Canada", "Saudi Arabia, the Gulf and most Arab countries, and many converts"],
+            ["Where it is common", "Pakistan, Bangladesh and other South Asian families in the UK, USA and Canada", "Saudi Arabia, the Gulf and most Arab countries, and many converts"],
             ["Letter style", "Thicker letters with more space, which many beginners find easier to read", "Finer Naskh-style letters, closer to printed Arabic books"],
             ["Silent letters", "Left without any vowel sign", "Marked with a small circle above the letter"],
             ["Stop signs", "Many stop signs, including ط ج ز ص ق and م", "Fewer stop signs: mainly م، لا، ج، صلى، قلى and the three-dot pair"],

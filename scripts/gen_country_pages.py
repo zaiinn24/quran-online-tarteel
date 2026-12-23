@@ -37,7 +37,7 @@ def gulf(c):
         compare_travel="Drive there and back in traffic",
         times=GULF_TIMES,
         lang_q=f"Do your teachers teach in Arabic, Urdu and English?",
-        lang_a=(f"Yes. Our teachers explain in English, Urdu or Arabic, whichever your child understands best. Many Pakistani and Indian families in {c['the']} choose Urdu, "
+        lang_a=(f"Yes. Our teachers explain in English, Urdu or Arabic, whichever your child understands best. Many Pakistani families in {c['the']} choose Urdu, "
                 f"Arab families often prefer Arabic, and children at international schools usually prefer English. The Quran itself is always read in Arabic. "
                 f"Tell us your preference when you book and we will match the right teacher."),
     )

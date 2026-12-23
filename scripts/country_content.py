@@ -122,7 +122,7 @@ C["kuwait"] = dict(
     kids=[
         ("After school, Sunday to Thursday", "School in Kuwait runs Sunday to Thursday and the weekend is Friday and Saturday. Most children take two to four short weekday lessons after school."),
         ("Summer Hifz plan", "Many parents use the summer break for a daily Juz Amma or Hifz plan, then go back to fewer lessons when school starts again."),
-        ("Arabic, Urdu or English", "Children from Kuwaiti, Pakistani, Indian and other families are taught in the language they understand best, while the Quran is always read in Arabic."),
+        ("Arabic, Urdu or English", "Children from Kuwaiti, Pakistani and other families are taught in the language they understand best, while the Quran is always read in Arabic."),
         ("Parents stay in control", "The link is sent to the parent, parents may sit in, and the teacher sends short WhatsApp updates."),
     ],
     women="Sisters in Kuwait often learn while children are at school or in the evening after the house settles. Every lesson is private, one-to-one and taught by a woman.",
@@ -191,7 +191,7 @@ C["bahrain"] = dict(
     ],
     kids=[
         ("Sunday to Thursday routine", "School in Bahrain runs Sunday to Thursday, and the weekend is Friday and Saturday. Two or three short lessons after school build reading steadily."),
-        ("For local, Pakistani and Indian families", "Teachers explain in Arabic, Urdu or English, so children from any background understand each rule."),
+        ("For local and Pakistani families", "Teachers explain in Arabic, Urdu or English, so children from any background understand each rule."),
         ("Holidays without a break", "Travelling home or abroad in the summer? The same teacher continues online at an adjusted time."),
         ("Parents always informed", "The class link comes to the parent, and the teacher shares short WhatsApp updates after lessons."),
     ],
