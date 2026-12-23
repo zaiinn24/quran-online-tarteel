@@ -1,0 +1,166 @@
+/* Homepage: "Courtyard walk" (Dec 2026)
+   Cream carved plaster, pointed arches, zellige tile bands, a dusk colonnade and a fountain.
+   Photos and artwork mixed; only loaded on the homepage (body.hm-court). */
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url("fonts/marcellus-latin-400-normal.woff2") format("woff2")}
+
+body.hm-court{
+  --hm-plaster:#f6efe1;--hm-plaster-2:#efe4cf;--hm-stone:#e7d8bb;--hm-white:#fcf8ef;
+  --hm-teal:#1d5a55;--hm-teal-d:#163f3c;--hm-terra:#b45f3a;--hm-gold:#c79b45;--hm-gold-2:#e2c47e;--hm-ink:#14110c;
+  --hm-head:"Marcellus","Fraunces",Georgia,serif;
+  --hm-carve:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d9c69c' stroke-opacity='.45' stroke-width='1'%3E%3Cpath d='M36 10l7.6 10.4 12.7-2-2 12.7L64.7 38.7l-10.4 7.6 2 12.7-12.7-2L36 67.4l-7.6-10.4-12.7 2 2-12.7L7.3 38.7l10.4-7.6-2-12.7 12.7 2z' transform='translate(0 -2.7)'/%3E%3Ccircle cx='36' cy='36' r='9'/%3E%3Cpath d='M0 0l10 10M72 0L62 10M0 72l10-10M72 72L62 62'/%3E%3C/g%3E%3C/svg%3E");
+  --hm-zellige:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' fill='%23163f3c'/%3E%3Cpath d='M17 3l3.4 5 6-1-1 6 5 3.4-5 3.4 1 6-6-1L17 31l-3.4-5-6 1 1-6L3.6 17.4l5-3.4-1-6 6 1z' fill='%23c79b45' transform='translate(0 -.4)'/%3E%3Cpath d='M17 9.5l2 2.9 3.5-.6-.6 3.5 2.9 2-2.9 2 .6 3.5-3.5-.6-2 2.9-2-2.9-3.5.6.6-3.5-2.9-2 2.9-2-.6-3.5 3.5.6z' fill='%23f4ecdb'/%3E%3Ccircle cx='17' cy='17' r='2.6' fill='%23b45f3a'/%3E%3Cpath d='M0 0h5L0 5zM34 0h-5l5 5zM0 34h5l-5-5zM34 34h-5l5-5z' fill='%23e2c47e'/%3E%3C/svg%3E");
+  --hm-arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V36C0 14 22 5 50 0C78 5 100 14 100 36V100Z'/%3E%3C/svg%3E");
+  --hm-star:polygon(50% 0,61% 25%,85% 15%,75% 39%,100% 50%,75% 61%,85% 85%,61% 75%,50% 100%,39% 75%,15% 85%,25% 61%,0 50%,25% 39%,15% 15%,39% 25%);
+}
+body.hm-court main h2,body.hm-court main h3,body.hm-court .hero h1{font-family:var(--hm-head)!important;font-weight:400!important;letter-spacing:.005em}
+body.hm-court main h2{font-size:clamp(30px,3.3vw,46px);line-height:1.12}
+body.hm-court main .eyebrow{font-weight:800;letter-spacing:.22em;color:var(--hm-teal)}
+body.hm-court main .eyebrow::before,body.hm-court main .eyebrow::after{width:11px!important;height:11px!important;background:var(--hm-gold)!important;clip-path:var(--hm-star);border:0!important;transform:none!important;opacity:1!important}
+body.hm-court main h2 .gold{color:var(--hm-teal)!important;font-style:normal}
+
+/* ---------- section grounds: plaster, stone, tile ---------- */
+body.hm-court .sec.bg-cream,body.hm-court .sec.bg-cream-2{background:var(--hm-plaster) var(--hm-carve)!important;background-size:72px 72px!important}
+body.hm-court .sec.bg-white{background:var(--hm-white)!important}
+body.hm-court .divider{height:30px;background:var(--hm-zellige) repeat-x;background-size:30px 30px;border-top:2px solid var(--hm-gold);border-bottom:2px solid var(--hm-gold)}
+body.hm-court .divider span{display:none}
+
+/* ---------- hero: the doorway ---------- */
+body.hm-court .hero{background:var(--hm-plaster) var(--hm-carve)!important;background-size:72px 72px!important;color:var(--hm-ink);padding:46px 0 0!important;position:relative}
+body.hm-court .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;top:auto;width:auto;height:30px;background:var(--hm-zellige) repeat-x;background-size:30px 30px;border-top:2px solid var(--hm-gold);z-index:3}
+body.hm-court .hero::after{content:none}
+body.hm-court .hero-grid{grid-template-columns:1.02fr .98fr;gap:64px;align-items:stretch;min-height:780px}
+body.hm-court .hero-text{align-self:center;padding:30px 0 90px;position:relative;z-index:2}
+body.hm-court .hero-bismillah{display:inline-block;color:var(--hm-teal-d);background:linear-gradient(90deg,transparent,rgba(199,155,69,.16),transparent);padding:2px 26px;border-top:1px solid rgba(199,155,69,.55);border-bottom:1px solid rgba(199,155,69,.55)}
+body.hm-court .hero .eyebrow{color:var(--hm-teal)}
+body.hm-court .hero h1{color:var(--hm-ink);font-size:clamp(38px,4.5vw,62px);line-height:1.06}
+body.hm-court .hero h1 .gold{color:var(--hm-terra)!important;font-style:normal;background:none;-webkit-text-fill-color:var(--hm-terra)}
+body.hm-court .hero-lead{color:#4a4034}
+body.hm-court .hero-points li{color:var(--hm-ink)}
+body.hm-court .hero-points .tick{background:var(--hm-teal)!important;color:#fff!important;border-radius:50%}
+body.hm-court .hero-actions .btn-ghost{color:var(--hm-ink)!important;border-color:rgba(20,17,12,.25)!important;background:rgba(255,255,255,.5)}
+body.hm-court .hero-actions .btn-ghost svg{fill:var(--hm-teal)!important}
+body.hm-court .hero-actions .btn-ghost:hover{background:#fff}
+/* the arch: photo of the courtyard framed in gold, the form stands in the doorway */
+body.hm-court .hm-arch{position:absolute;right:0;top:0;bottom:30px;width:calc((100% - 64px) * .49);z-index:0;-webkit-mask:var(--hm-arch) 0 0/100% 100% no-repeat;mask:var(--hm-arch) 0 0/100% 100% no-repeat;background:linear-gradient(180deg,var(--hm-gold-2),var(--hm-gold) 60%,#9c7630)}
+body.hm-court .hm-arch img{position:absolute;inset:10px 10px 0;width:calc(100% - 20px);height:calc(100% - 10px);object-fit:cover;object-position:50% 40%;-webkit-mask:var(--hm-arch) 0 0/100% 100% no-repeat;mask:var(--hm-arch) 0 0/100% 100% no-repeat}
+body.hm-court .hm-arch::after{content:"";position:absolute;inset:10px 10px 0;-webkit-mask:var(--hm-arch) 0 0/100% 100% no-repeat;mask:var(--hm-arch) 0 0/100% 100% no-repeat;background:linear-gradient(180deg,transparent 40%,rgba(20,17,12,.35))}
+body.hm-court .hero .form-card{align-self:end;position:relative;z-index:2;width:86%;margin:190px auto 54px;border-radius:24px!important;box-shadow:0 40px 70px -34px rgba(20,17,12,.7)!important}
+body.hm-court .hm-mascot{position:absolute;z-index:3;width:150px;height:auto;left:calc(51% - 132px);bottom:22px;filter:drop-shadow(0 14px 14px rgba(20,17,12,.3));pointer-events:none}
+
+/* ---------- trust: carved plaques ---------- */
+body.hm-court .trust{background:var(--hm-stone)!important;border:0;padding:26px 0}
+body.hm-court .trust-grid{gap:14px}
+body.hm-court .trust-item{flex-direction:column;text-align:center;gap:10px;padding:26px 14px 20px;border:1px solid rgba(199,155,69,.45)!important;border-radius:90px 90px 14px 14px;background:var(--hm-plaster) var(--hm-carve);background-size:54px 54px}
+body.hm-court .trust-ic{width:52px;height:52px;border-radius:50%;background:var(--hm-teal-d);box-shadow:0 0 0 4px var(--hm-plaster),0 0 0 5px rgba(199,155,69,.6)}
+body.hm-court .trust-item b{font-family:var(--hm-head);font-weight:400;font-size:17px}
+
+/* ---------- who: arched windows ---------- */
+body.hm-court .who-card{border-radius:240px 240px 24px 24px;padding:30px 34px 34px;border:1px solid rgba(199,155,69,.45);background:#fffdf7}
+body.hm-court .who-card .ar{left:0;right:0;top:56px;text-align:center;color:rgba(29,90,85,.1)}
+body.hm-court .who-media{-webkit-mask:var(--hm-arch) 0 0/100% 100% no-repeat;mask:var(--hm-arch) 0 0/100% 100% no-repeat;margin-bottom:6px}
+body.hm-court .founder-note{border-radius:18px!important;background:var(--hm-white)!important;border:1px solid rgba(199,155,69,.5)!important;box-shadow:inset 0 0 0 6px var(--hm-white),inset 0 0 0 7px rgba(199,155,69,.35)!important}
+body.hm-court .fn-seal{background:var(--hm-teal-d)!important;clip-path:var(--hm-star);border-radius:0!important;border:0!important;box-shadow:none!important;color:var(--hm-gold-2)!important}
+
+/* ---------- courses: a row of arches, each a different tile ---------- */
+body.hm-court .course{border-radius:200px 200px 18px 18px;border:1px solid rgba(199,155,69,.45);background:#fffdf7}
+body.hm-court .course-top{height:160px;background-color:var(--hm-teal-d)!important;background-image:radial-gradient(circle at 50% 115%,rgba(226,196,126,.4),transparent 62%),var(--hm-carve)!important;background-size:auto,48px 48px!important;border-bottom:4px solid var(--hm-gold)}
+body.hm-court .course:nth-child(4n+2) .course-top{background-color:#6d3522!important}
+body.hm-court .course:nth-child(4n+3) .course-top{background-color:#22304a!important}
+body.hm-court .course:nth-child(4n) .course-top{background-color:#2a2419!important}
+body.hm-court .course-top::after{display:none}
+body.hm-court .course-tag{left:50%;transform:translateX(-50%);top:auto;bottom:10px;white-space:nowrap}
+body.hm-court .course-top .ar{padding-top:8px}
+body.hm-court .course-body{padding-top:18px}
+body.hm-court .course h3{font-size:19px!important}
+body.hm-court .course .more span{background:var(--hm-teal-d)}
+
+/* ---------- teachers: the colonnade at dusk ---------- */
+body.hm-court #teachers{background:#0f1a24 url("img/home/colonnade-dusk-1600.webp") 50% 100%/cover no-repeat!important;position:relative}
+body.hm-court #teachers::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,20,.94) 0%,rgba(12,14,20,.82) 46%,rgba(12,14,20,.38) 100%),linear-gradient(0deg,rgba(12,14,20,.55),transparent 40%);z-index:0}
+body.hm-court #teachers>.container{position:relative;z-index:1}
+body.hm-court #teachers h2 .gold{color:var(--hm-gold-2)!important}
+body.hm-court #teachers .eyebrow{color:var(--hm-gold-2)}
+body.hm-court .ft-item{background:rgba(12,14,20,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(226,196,126,.3)}
+body.hm-court .ft-num{clip-path:var(--hm-star);border-radius:0;width:46px;height:46px}
+
+/* ---------- reviews, steps, table ---------- */
+body.hm-court .rv-card{border-radius:22px 22px 16px 16px!important;border-top:4px solid var(--hm-gold)!important}
+body.hm-court .step-n::before{clip-path:var(--hm-star);border-radius:0!important;transform:none!important;background:var(--hm-teal-d)!important;border:0!important}
+body.hm-court .step-n span{color:var(--hm-gold-2)!important;font-family:var(--hm-head)!important}
+body.hm-court .table-wrap{border-radius:22px;border:1px solid rgba(199,155,69,.5)}
+body.hm-court .table-wrap thead th{background:var(--hm-teal-d)!important;color:#f4ecdb!important;font-family:var(--hm-head);font-weight:400;letter-spacing:.04em}
+body.hm-court .table-wrap tbody tr:nth-child(even) td{background:#fbf5e8}
+body.hm-court .lvl{background:rgba(29,90,85,.1);color:var(--hm-teal-d)}
+
+/* ---------- free trial: two arched windows ---------- */
+body.hm-court .trial-card{border-radius:180px 180px 18px 18px;padding:70px 34px 34px;text-align:center;border:1px solid rgba(199,155,69,.5);background:#fffdf7;box-shadow:inset 0 -6px 0 var(--hm-gold)}
+body.hm-court .trial-card .big{left:0;right:0;top:18px;font-family:var(--hm-head);color:rgba(29,90,85,.18)}
+body.hm-court .trial-card .day{color:var(--hm-terra)}
+
+/* ---------- library tiles: each with a little tiled niche ---------- */
+body.hm-court .lib-tile{border-radius:16px;border:1px solid rgba(199,155,69,.45)!important}
+body.hm-court .lib-tile .lt-ar{border-radius:60px 60px 8px 8px!important;background:var(--hm-teal-d)!important;color:var(--hm-gold-2)!important}
+
+/* ---------- blog: arched photos ---------- */
+body.hm-court .lb-card{border-radius:140px 140px 16px 16px!important}
+body.hm-court .lb-img{border-radius:140px 140px 0 0;overflow:hidden}
+
+/* ---------- start today: the fountain ---------- */
+body.hm-court .cta-sec{background:#1a140c url("img/home/fountain-1400.webp") 70% 50%/cover no-repeat!important;position:relative}
+body.hm-court .cta-sec::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,12,7,.93) 0%,rgba(16,12,7,.78) 48%,rgba(16,12,7,.3) 100%)!important;width:auto;height:auto;opacity:1;z-index:0}
+body.hm-court .cta-sec::after{content:"";position:absolute;left:0;right:0;top:0;height:30px;background:var(--hm-zellige) repeat-x;background-size:30px 30px;border-bottom:2px solid var(--hm-gold);z-index:1}
+body.hm-court .cta-sec>.container{position:relative;z-index:2}
+body.hm-court .cta-sec h2{color:#fff}
+body.hm-court .cta-sec h2 .gold{color:var(--hm-gold-2)!important}
+body.hm-court .cta-sec .form-card{border-radius:200px 200px 24px 24px!important;padding-top:64px!important}
+
+/* ---------- countries + FAQ ---------- */
+body.hm-court .country-chips .chip{border-radius:22px 22px 6px 6px!important;border-color:rgba(199,155,69,.55)!important;background:#fffdf7!important}
+body.hm-court .faq{border-radius:14px!important;border-color:rgba(199,155,69,.4)!important}
+body.hm-court .faq summary h3{font-family:var(--hm-head)!important;font-size:18.5px!important}
+
+/* ---------- tablet + mobile ---------- */
+@media (max-width:960px){
+  body.hm-court .hero-grid{grid-template-columns:1fr;gap:0;min-height:0}
+  body.hm-court .hm-arch{position:relative;width:auto;height:340px;bottom:auto;margin:0 0 6px;order:-1}
+  body.hm-court .hm-arch img{object-position:50% 62%}
+  body.hm-court .hero-text{padding:20px 0 26px;text-align:center}
+  body.hm-court .hero-points,body.hm-court .hero-lead{margin-inline:auto}
+  body.hm-court .hero-actions{justify-content:center}
+  body.hm-court .hero .form-card{width:100%;margin:0 0 64px}
+  body.hm-court .hm-mascot{left:auto;right:6px;top:220px;bottom:auto;width:118px}
+  body.hm-court .trust-grid{grid-template-columns:repeat(2,1fr)}
+  body.hm-court #teachers{background-position:60% 100%!important}
+  body.hm-court #teachers::before{background:linear-gradient(180deg,rgba(12,14,20,.9),rgba(12,14,20,.82) 70%,rgba(12,14,20,.6))}
+  body.hm-court .cta-sec::before{background:rgba(16,12,7,.84)!important}
+}
+@media (max-width:640px){
+  body.hm-court .hero{padding-top:18px!important}
+  body.hm-court .hm-arch{height:290px}
+  body.hm-court .hm-mascot{top:190px;width:96px}
+  body.hm-court .hero h1{font-size:34px}
+  body.hm-court .who-card{border-radius:160px 160px 20px 20px;padding:24px 20px 26px}
+  body.hm-court .course{border-radius:140px 140px 16px 16px}
+  body.hm-court .trial-card{border-radius:140px 140px 16px 16px;padding:64px 22px 28px}
+  body.hm-court .cta-sec .form-card{border-radius:140px 140px 22px 22px!important;padding-top:56px!important}
+  body.hm-court .trust-item{border-radius:60px 60px 12px 12px}
+  body.hm-court .lb-card{border-radius:100px 100px 14px 14px!important}
+  body.hm-court .lb-img{border-radius:100px 100px 0 0}
+}
+body.hm-court .form-card h2{font-size:clamp(24px,2.2vw,30px)!important;line-height:1.15;color:var(--hm-ink)!important}
+body.hm-court .cta-sec .form-card h2{color:var(--hm-ink)!important}
+body.hm-court .course-grid>.course:last-child:nth-child(4n+1){grid-column:2/4;justify-self:center;width:calc(50% - 11px)}
+@media (max-width:1100px){body.hm-court .course-grid>.course:last-child:nth-child(4n+1){grid-column:auto;justify-self:stretch;width:auto}}
+@media (max-width:760px){body.hm-court .cta-sec{background-image:url("img/home/fountain-800.webp")!important}body.hm-court #teachers{background-image:url("img/home/colonnade-dusk-900.webp")!important}}
+/* two brass lanterns hanging over the courtyard (line art) */
+body.hm-court .hm-lanterns{position:absolute;left:0;right:0;top:0;height:300px;pointer-events:none;z-index:1;max-width:1240px;margin:0 auto}
+body.hm-court .hm-lanterns i{position:absolute;top:0;display:block;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 300'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5'%3E%3Cstop offset='0' stop-color='%23ffd98a' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23ffd98a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='60' cy='212' r='58' fill='url(%23g)'/%3E%3Cpath d='M60 0v140' stroke='%23b8903f' stroke-width='1.6' stroke-dasharray='5 3'/%3E%3Cpath d='M60 138c-7 0-11 6-11 12h22c0-6-4-12-11-12z' fill='%23c79b45'/%3E%3Cpath d='M44 150h32l-4 10H48z' fill='%23c79b45'/%3E%3Cpath d='M46 160h28l9 52-9 52H46l-9-52z' fill='%23fff6dc' fill-opacity='.55' stroke='%23b8903f' stroke-width='2'/%3E%3Cpath d='M60 170l10 18v48l-10 18-10-18v-48z' fill='%23ffd98a' fill-opacity='.7' stroke='%23b8903f' stroke-width='1.4'/%3E%3Cpath d='M46 186h28M46 238h28M37 212h46' stroke='%23b8903f' stroke-width='1' stroke-opacity='.7'/%3E%3Cpath d='M48 264h24l-6 11H54z' fill='%23c79b45'/%3E%3Ccircle cx='60' cy='282' r='4' fill='%23c79b45'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+body.hm-court .hm-lanterns i:nth-child(1){left:0;width:104px;height:260px;transform-origin:50% 0;animation:hmSway 7s ease-in-out infinite}
+body.hm-court .hm-lanterns i:nth-child(2){left:124px;width:72px;height:180px;transform-origin:50% 0;animation:hmSway 8.5s ease-in-out -2s infinite}
+@keyframes hmSway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+@media (prefers-reduced-motion:reduce){body.hm-court .hm-lanterns i{animation:none}}
+@media (max-width:1300px){body.hm-court .hm-lanterns{left:20px}}
+@media (max-width:960px){body.hm-court .hm-lanterns{display:none}}
+body.hm-court .cta-sec .eyebrow{color:var(--hm-gold-2)!important}
+body.hm-court .cta-sec .form-card::before{border-radius:212px 212px 34px 34px!important}
+@media (max-width:640px){body.hm-court .cta-sec .form-card::before{border-radius:150px 150px 30px 30px!important}}

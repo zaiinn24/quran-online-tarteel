@@ -25,6 +25,20 @@
         burger.setAttribute("aria-expanded", false);
       });
     });
+    /* header v2: the bar floats once the page scrolls */
+    var onScroll = function () { head.classList.toggle("qot-scrolled", window.scrollY > 8); };
+    onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+    /* phones and tablets: Courses and Countries fold open on tap */
+    document.querySelectorAll("#qotMenu a[data-courses]").forEach(function (a) {
+      a.setAttribute("aria-expanded", "false");
+      a.addEventListener("click", function (e) {
+        if (window.innerWidth > 1024) return;
+        e.preventDefault();
+        var li = a.parentNode, open = !li.classList.contains("qot-dd-open");
+        li.classList.toggle("qot-dd-open", open);
+        a.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
     var key = document.body.getAttribute("data-nav");
     var cur = key && document.querySelector('#qotMenu a[data-nav="' + key + '"]');
     if (cur) cur.classList.add("active");
