@@ -202,3 +202,85 @@ C["ireland"] = {
         f"Yes. In Ramadan we agree new class times with you before the month starts, built around suhoor, school and iftar. There are no classes on Eid or on Pakistan's public holidays. Our {RAM} has practical ideas for the month.",
     ],
 }
+
+# ---- round 3b: New Zealand, South Africa, Philippines ----
+
+C["new-zealand"] = {
+    "hero": "Quran Online Tarteel's online Quran classes in New Zealand pair one child, or one woman, with one female teacher in a live lesson booked in New Zealand time. From Auckland, Wellington and Christchurch to Hamilton and towns far from a mosque, students go from Noorani Qaida to Quran reading, Tajweed and Hifz, with explanations in English, Urdu or Arabic. The first 2 classes are free.",
+    "cmp_intro": "In much of New Zealand the nearest mosque class is a weekend drive away. Side by side with online lessons:",
+    "cmp_rows": [
+        ("Teacher", "A woman, every single lesson", "Whoever the mosque has"),
+        ("Distance", "Zero, the lesson comes to you", "Often a long drive each way"),
+        ("Days", "Weekday evenings or weekend afternoons", "Mostly weekends"),
+        ("Attention", "Every line your child reads is heard", "Shared across a group"),
+        ("Pace", "Slows down or speeds up for your child", "Follows the whole class"),
+    ],
+    "why_intro": "Kiwi Muslim parents mostly ask for a female teacher, explanations their child understands in English, and lessons on school nights without a trip to the mosque. These rules come with every class:",
+    "why_try": f"Try {FT} before you commit, then pick a plan in New Zealand dollars on our {FEESP}.",
+    "kids_intro": "Kids in New Zealand learn around school terms, sport and homework. Most follow the path below, and after the free trial the teacher places your child at the right step:",
+    "kids_cards": [None, ("English first, Arabic always", "Lessons are explained in the English your child uses at school, and every word of the Quran is read in Arabic."), None, ("A parent holds the link", "The class link comes to you, not your child, and you are welcome to watch any lesson.")],
+    "faq": [
+        f"In New Zealand dollars: NZ$75 a month for 2 days a week, NZ$110 for 4 days a week, and NZ$110 for the weekend plan (Saturday and Sunday), for Noorani Qaida, Quran reading (Nazra) and Tajweed. Each class is 25–30 minutes. The first 2 classes are free, so you only pay if you carry on. Hifz and Tafseer prices are in the {FEES}.",
+        "Yes. Students join from Auckland, Wellington, Christchurch, Hamilton, Tauranga, Dunedin and Palmerston North, and from towns where the nearest mosque is hours away. Every lesson is online and set in New Zealand time; a laptop, tablet or phone with a steady connection is all it takes.",
+        f"Yes. Women in New Zealand can begin with the Arabic letters, polish Tajweed, memorise surahs or study translation and Tafseer, always one-to-one with a female teacher. Many sisters book an evening lesson once the children are asleep, which is daytime for our teachers. We do not enrol adult men. More on our {WOMEN}.",
+        "Lessons are set in New Zealand time (NZST, UTC+12, or NZDT, UTC+13 in summer). Pakistan is 7 hours behind, or 8 during New Zealand daylight saving, so a 4:30 pm lesson in Auckland is 8:30 or 9:30 am for the teacher. That makes after-school and evening slots the easiest to book. Early mornings and weekend mornings in New Zealand fall in Pakistan's night, so ask us first if you need one.",
+        "Yes. Children raised in New Zealand follow our English explanations easily, while some Pakistani and Arab mothers choose Urdu or Arabic for their own lessons. Recitation is always in Arabic. Let us know your choice when booking and we will pair you with a matching teacher.",
+        f"After your {FREE2}, fees are paid monthly in advance. From New Zealand, families usually pay by bank transfer or Western Union, or a relative in Pakistan pays through JazzCash, Easypaisa or bank transfer. Card and PayPal payments are not possible at the moment. We send the payment details on WhatsApp, and the fees in New Zealand dollars are on this page.",
+        None,
+        f"Yes. Only women teach, each class has one student, and we enrol only under-18s and adult women. Parents get the class link and timing, can watch any lesson, and classes are never recorded. Every rule is written out on our {FAQ}.",
+        f"Yes. Before Ramadan we agree new class times with you, fitted around suhoor, school and iftar in New Zealand. Eid and Pakistan's public holidays are days off. Our {RAM} has ideas to help your family make the most of the month.",
+    ],
+}
+
+C["south-africa"] = {
+    "hero": "South African families use Quran Online Tarteel for online Quran classes in South Africa, taught one-to-one by female teachers in English, Urdu or Arabic. From Johannesburg, Cape Town, Durban and Pretoria to smaller towns, children and women book lessons in South African time and work through Noorani Qaida, Quran reading, Tajweed and Hifz. Your first 2 classes are free.",
+    "why_intro": "Parents in South Africa often already have a madressa in mind. What they add with us is a woman teacher, clear English and one-to-one attention on reading. These rules apply to every class:",
+    "why_try": f"Start with {FT}; if it works for your child, choose a plan in rand on our {FEESP}.",
+    "kids_intro": "Children in South Africa juggle school, madressa and homework. Most of them move through these stages, and the teacher finds your child's starting point in the free trial:",
+    "times_who": ["Mothers once the house is quiet", "Children straight from school", "Children after madressa", "Teens and working women", "Saturday catch-up and revision"],
+    "tips": [None, None,
+        ("Language", "Taught in English, or Urdu or Arabic on request."),
+        ("Payment", "In rand, monthly in advance, after the 2 free classes."),
+    ],
+    "faq": [
+        f"Noorani Qaida, Quran reading (Nazra) and Tajweed are R 670 a month for 2 days a week, R 1,000 for 4 days a week and R 1,000 for the weekend plan (Saturday and Sunday). Lessons last 25–30 minutes. You get 2 free classes first and pay only if you continue; the other courses are in the {FEES}.",
+        "Yes. Families learn with us from Johannesburg, Lenasia, Pretoria, Cape Town, Durban, Pietermaritzburg, Gqeberha (Port Elizabeth) and Polokwane. Lessons are online and set in South African time, so there is no need for a madressa nearby. You need a laptop, tablet or phone and stable internet.",
+        f"Yes. A woman in South Africa can start with the Arabic letters, sharpen her Tajweed, memorise surahs or study translation and Tafseer, always privately with a female teacher. Mornings after the school run are a common choice. Adult men are not enrolled. See our {WOMEN} for every option.",
+        "Lessons are booked in South African Standard Time (SAST, UTC+2), on weekday mornings, after school, in the early evening and at weekends. Pakistan is 3 hours ahead, so a 4:30 pm lesson in Johannesburg is 7:30 pm for the teacher. South Africa keeps the same clock all year, so your slot never shifts. Tell us your city and preferred time when you book.",
+        "Yes. Most children in South Africa are schooled in English, so that is what our teachers usually explain in, with Urdu or Arabic available too. We do not teach in Afrikaans, isiZulu or other local languages. The Quran is always read in Arabic. Share your child's age and level when you book and we will choose the right teacher.",
+        f"Fees are monthly and paid in advance, starting after the {FREE2}. Families in South Africa generally pay by bank transfer or Western Union, or a relative in Pakistan pays by JazzCash, Easypaisa or bank transfer. We do not accept card or PayPal for now. Payment details are shared on WhatsApp, and the fees in rand are listed on this page.",
+        None,
+        f"Yes. Every teacher is a woman, each lesson is one-to-one, and our students are only children under 18 and adult women. A parent receives the class link and time, any parent can sit in, and classes are not recorded. The full rules are on our {FAQ}.",
+        f"Yes. Timings change for the month, so before Ramadan we agree a new slot that fits suhoor, school and iftar. There are no classes on Eid or on Pakistan's public holidays. For a plan to make the month count, see our {RAM}.",
+    ],
+}
+
+C["philippines"] = {
+    "hero": "Filipino Muslim families in Metro Manila, Mindanao, Cebu and across the islands use Quran Online Tarteel for online Quran classes in the Philippines, taught one-to-one by female teachers in Philippine time. Boys and girls under 18 and adult women can join, starting from Noorani Qaida and moving on to Quran reading, Tajweed and Hifz. Your first 2 classes are free.",
+    "cmp_intro": "A local madrasah and online lessons can work side by side. This is how they differ for most Filipino Muslim families:",
+    "cmp_rows": [
+        ("Teacher", "A female teacher for every student", "Depends on the madrasah"),
+        ("Class size", "Just your child and the teacher", "Usually a group"),
+        ("Travel", "Learn from home, even in the rainy season", "Travel there and back"),
+        ("Schedule", "Days and times that suit your family", "Fixed class timings"),
+        ("Pace", "Adjusted to each student", "Set for the whole group"),
+        ("Community", "Online only", "Learn alongside local children"),
+    ],
+    "why_intro": "From Cotabato to Metro Manila, parents tell us what matters most: a woman teaching their child, English they can follow, and a lesson time that fits around school. Every class keeps to these rules:",
+    "why_try": f"Book {FT} first, then pick a monthly plan in pesos on our {FEESP}.",
+    "women_intro": "Filipino Muslim women often pick a late-morning lesson after the children leave for school, or a quiet evening slot. You learn alone with a female teacher, starting from the very first letter if you need to.",
+    "kids_intro": "In the Philippines, Quran lessons fit around the school day and family life. Most children move through these stages, and the teacher sees where your child should start during the free trial:",
+    "times_intro": "Every class is booked in Philippine Standard Time (UTC+8). These are the slots families in the Philippines choose most often:",
+    "times_note": "Our teachers are three hours behind Manila, so Philippine afternoons and evenings land inside their working day. With no clock changes in the Philippines, a booked time stays the same all year.",
+    "faq": [
+        f"In pesos, Noorani Qaida, Quran reading (Nazra) and Tajweed cost ₱2,600 a month at 2 days a week, ₱3,900 at 4 days a week and ₱3,900 on the weekend plan (Saturday and Sunday). Classes run 25–30 minutes. The first 2 classes are free, so there is nothing to pay until you decide to continue. Hifz and Tafseer prices are in the {FEES}.",
+        "Yes. Students join from Metro Manila, Cebu and Davao, from Cotabato, Marawi and Zamboanga, and from Sulu, Basilan and Tawi-Tawi. Lessons are online and set in Philippine time, so even a small island town is no problem. A phone, tablet or laptop with a steady connection is all you need.",
+        f"Yes. A Filipino Muslim woman can learn to read from the first letter, improve her Tajweed, memorise surahs or study translation and Tafseer, always in a private lesson with a female teacher. Late mornings while the children are at school are popular. Adult men are not enrolled. Read more on our {WOMEN} page.",
+        "We teach in the late morning, after school, in the evening and at weekends, all set in Philippine Standard Time (UTC+8). Pakistan is three hours behind, so a 6:00 pm lesson in Manila is 3:00 pm for the teacher, and afternoons and evenings are the easiest to book. Very early Philippine mornings are before dawn in Pakistan, so ask us first. There are no clock changes, so your time stays fixed all year.",
+        None,
+        f"Fees are paid monthly in advance, and we send the payment details on WhatsApp after your {FREE2}. From the Philippines, families usually use a bank transfer or Western Union, or a relative in Pakistan pays through JazzCash, Easypaisa or bank transfer. Card and PayPal are not accepted for now. The fees in Philippine pesos are listed on this page.",
+        "Yes. Most children in the Philippines study in English at school, so English is the usual language of explanation, with Urdu or Arabic available on request. We do not teach in Filipino, Maranao, Tausug or other local languages. The Quran is always recited in Arabic. Tell us your child's age and level when you book and we will match the right teacher.",
+        None,
+        None,
+    ],
+}
