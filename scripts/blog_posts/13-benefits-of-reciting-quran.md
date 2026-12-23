@@ -37,7 +37,7 @@ en: The one who is skilled in the Quran will be with the noble, righteous scribe
 ref: Sahih al-Bukhari 4937, Sahih Muslim 798
 :::
 
-This hadith is a gift to every beginner, every child in the [Noorani Qaida](/noorani-qaida-online/) and every adult [learning the Quran later in life](/blog/learn-quran-as-an-adult-woman/). Struggling is not failure. It is double reward.
+This hadith is a gift to every beginner, every child in the [Noorani Qaida](/noorani-qaida-online/) and every adult [learning the Quran later in life](/blogs/learn-quran-as-an-adult-woman/). Struggling is not failure. It is double reward.
 
 ### 3. The best of people
 
@@ -49,11 +49,11 @@ Some of the greatest benefits of the Quran are waiting for us after this life.
 
 ### 4. Intercession on the Day of Judgement
 
-"Read the Quran, for it will come on the Day of Resurrection as an intercessor for its companions" (Sahih Muslim 804). Surah Al-Baqarah and Aal Imran will come like two clouds shading their companions. [Surah Al-Mulk](/blog/surah-al-mulk-benefits/) intercedes for its reader until he is forgiven (At-Tirmidhi 2891).
+"Read the Quran, for it will come on the Day of Resurrection as an intercessor for its companions" (Sahih Muslim 804). Surah Al-Baqarah and Aal Imran will come like two clouds shading their companions. [Surah Al-Mulk](/blogs/surah-al-mulk-benefits/) intercedes for its reader until he is forgiven (At-Tirmidhi 2891).
 
 ### 5. A rank as high as your last verse
 
-"It will be said to the companion of the Quran: Read, rise and recite as you used to recite in the world, for your rank will be at the last verse you recite" (Abu Dawud 1464, At-Tirmidhi 2914). This is one reason families value [Hifz](/blog/what-is-hifz/).
+"It will be said to the companion of the Quran: Read, rise and recite as you used to recite in the world, for your rank will be at the last verse you recite" (Abu Dawud 1464, At-Tirmidhi 2914). This is one reason families value [Hifz](/blogs/what-is-hifz/).
 
 ## Benefits for the Heart and the Home
 
@@ -80,7 +80,7 @@ The Prophet, peace be upon him, compared the believer who recites the Quran to a
 
 ### 10. Remembrance that raises you
 
-Allah calls the Quran *adh-Dhikr*, the Reminder. Reciting it is the greatest form of [dhikr](/blog/what-is-dhikr/), and Allah remembers those who remember Him.
+Allah calls the Quran *adh-Dhikr*, the Reminder. Reciting it is the greatest form of [dhikr](/blogs/what-is-dhikr/), and Allah remembers those who remember Him.
 
 :::cta Turn these benefits into a daily habit | One to one classes with a female teacher, from the first letter to fluent recitation. | Book 2 Free Classes | /free-trial/
 :::
@@ -101,7 +101,7 @@ Allah calls the Quran *adh-Dhikr*, the Reminder. Reciting it is the greatest for
 
 ### Understanding multiplies the benefit
 
-Allah asks: "Do they not reflect upon the Quran?" (Quran 47:24). Reading with meaning deepens every benefit. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) and the guide to [Tafseer for beginners](/blog/tafseer-for-beginners/) help.
+Allah asks: "Do they not reflect upon the Quran?" (Quran 47:24). Reading with meaning deepens every benefit. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) and the guide to [Tafseer for beginners](/blogs/tafseer-for-beginners/) help.
 
 ### Share them with your family
 
@@ -117,7 +117,7 @@ Five minutes after Fajr or before bed, every day, is better than an hour once a 
 
 ### Improve your recitation
 
-If you are unsure of your reading, learn with a teacher. Our [online Quran classes for beginners](/learn-quran-online-for-beginners/) and [online Tajweed classes](/online-tajweed-classes/) help you recite with confidence. For a bigger goal, try our [Ramadan Quran plan](/blog/ramadan-quran-plan/).
+If you are unsure of your reading, learn with a teacher. Our [online Quran classes for beginners](/learn-quran-online-for-beginners/) and [online Tajweed classes](/online-tajweed-classes/) help you recite with confidence. For a bigger goal, try our [Ramadan Quran plan](/blogs/ramadan-quran-plan/).
 
 :::faq
 Q: What are the benefits of reciting the Quran?

@@ -139,7 +139,7 @@ Sing the steps in order or use a picture chart by the sink. Let them do it while
 
 ### Link it to salah
 
-Wudu makes sense to children when it leads to prayer. Teach it together with [how to pray salah](/blog/how-to-pray-salah-step-by-step/). Our [online salah classes](/online-salah-classes/) and [Quran classes for new Muslims](/quran-classes-for-new-muslims/) cover both.
+Wudu makes sense to children when it leads to prayer. Teach it together with [how to pray salah](/blogs/how-to-pray-salah-step-by-step/). Our [online salah classes](/online-salah-classes/) and [Quran classes for new Muslims](/quran-classes-for-new-muslims/) cover both.
 
 :::faq
 Q: What are the steps of wudu in order?

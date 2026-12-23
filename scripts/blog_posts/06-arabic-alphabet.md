@@ -71,7 +71,7 @@ Most Arabic letters are easy for English speakers. A handful need real practice 
 
 ### Throat letters
 
-ع, ح, غ, خ, ء and ه all come from the throat. The ع and ح are the hardest, because English never uses the middle of the throat. Our guide to [makharij al-huroof](/blog/makharij-al-huroof/) explains exactly where each one comes from.
+ع, ح, غ, خ, ء and ه all come from the throat. The ع and ح are the hardest, because English never uses the middle of the throat. Our guide to [makharij al-huroof](/blogs/makharij-al-huroof/) explains exactly where each one comes from.
 
 ### Heavy letters
 
@@ -88,7 +88,7 @@ Most Arabic letters are easy for English speakers. A handful need real practice 
 
 ### Why it matters in the Quran
 
-Swapping a heavy letter for a light one can change the meaning of a word. This is one reason [Tajweed](/blog/what-is-tajweed/) starts with the letters themselves.
+Swapping a heavy letter for a light one can change the meaning of a word. This is one reason [Tajweed](/blogs/what-is-tajweed/) starts with the letters themselves.
 
 ## How Arabic Letters Join
 
@@ -119,7 +119,7 @@ Fatha ( َ ) above the letter gives an "a" sound, kasra ( ِ ) below gives "i", 
 
 ### Sukoon, shaddah and tanween
 
-Sukoon ( ْ ) means no vowel. Shaddah ( ّ ) doubles the letter. Tanween ( ً ٍ ٌ ) adds an "n" sound at the end of a word. These are taught in the later lessons of the Qaida, together with [noon sakinah and tanween rules](/blog/noon-sakinah-and-tanween-rules/).
+Sukoon ( ْ ) means no vowel. Shaddah ( ّ ) doubles the letter. Tanween ( ً ٍ ٌ ) adds an "n" sound at the end of a word. These are taught in the later lessons of the Qaida, together with [noon sakinah and tanween rules](/blogs/noon-sakinah-and-tanween-rules/).
 
 :::cta Learn the letters with a teacher | A female teacher says each letter, listens to yours and corrects it live, from lesson one. | Book 2 Free Classes | /free-trial/
 :::

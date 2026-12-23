@@ -49,11 +49,11 @@ def nice(d):
 
 
 def card(p, pre):
-    url = pre + (p.get("url") or f'blog/{p["slug"]}/')
+    url = pre + (p.get("url") or f'blogs/{p["slug"]}/')
     img = p.get("img") or p["slug"]
     pub = f' data-pub="{p["date"]}"' if "date" in p else ""
     date = f'<span>{nice(p["date"])}</span>' if "date" in p else "<span>Free guide</span>"
-    return (f'<a class="lb-card" href="{url}" data-latest{pub}><div class="lb-img"><img src="{pre}blog/img/{img}-640.webp" width="640" height="336" loading="lazy" decoding="async" alt="{html.escape(p["title"])}"></div>'
+    return (f'<a class="lb-card" href="{url}" data-latest{pub}><div class="lb-img"><img src="{pre}blogs/img/{img}-640.webp" width="640" height="336" loading="lazy" decoding="async" alt="{html.escape(p["title"])}"></div>'
             f'<div class="lb-body"><span class="lb-cat">{CATL[p["cat"]]}</span><h3>{html.escape(p["title"])}</h3><p>{html.escape(p["excerpt"])}</p>'
             f'<div class="lb-foot">{date}<b>{p["mins"]} min read</b></div></div></a>')
 
@@ -67,7 +67,7 @@ def section(page, cats, pre):
     return ('<!--BLOGLATEST--><section class="sec bg-white lb-sec" aria-label="Latest from the blog"><div class="container">'
             '<div class="section-head"><span class="eyebrow">From Our Blog</span><h2>Latest Guides from Our Blog</h2>'
             '<p>Free, practical articles on learning the Quran, Tajweed, Hifz, duas and salah, written by our academy.</p></div>'
-            f'<div class="lb-grid">{cards}</div><p class="lb-more"><a class="btn btn-gold" href="{pre}blog/">Read all articles</a></p>'
+            f'<div class="lb-grid">{cards}</div><p class="lb-more"><a class="btn btn-gold" href="{pre}blogs/">Read all articles</a></p>'
             f'</div></section>{JS}<!--/BLOGLATEST-->')
 
 
@@ -86,8 +86,8 @@ def main():
         n += 1
     # routes: every page that carries the section goes through the middleware
     r = os.path.join(ROOT, "_routes.json")
-    inc = ["/api/*", "/blog", "/blog/*", "/sitemap.xml", "/llms.txt", "/"] + [f"/{p}/" for p in PAGES if p != "index.html"]
-    json.dump({"version": 1, "include": inc, "exclude": ["/blog/img/*"]}, open(r, "w"))
+    inc = ["/api/*", "/blogs", "/blogs/*", "/blog", "/blog/*", "/contact", "/contact/*", "/about", "/about/*", "/sitemap.xml", "/llms.txt", "/"] + [f"/{p}/" for p in PAGES if p != "index.html"]
+    json.dump({"version": 1, "include": inc, "exclude": ["/blogs/img/*"]}, open(r, "w"))
     print("latest-from-blog on", n, "pages; routes", len(inc))
 
 

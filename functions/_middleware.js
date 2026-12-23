@@ -1,7 +1,7 @@
 // Quran Online Tarteel - scheduled blog publishing (Cloudflare Pages middleware).
 // Also filters the 'Latest from the blog' section on the homepage, service and country pages (see _routes.json).
 // Every blog post is committed in advance with a publish date. Until that date (Pakistan time, UTC+5):
-//   - /blog/<slug>/ answers 404
+//   - /blogs/<slug>/ answers 404
 //   - cards and links pointing to it are removed from blog pages
 //   - it is left out of /sitemap.xml and /llms.txt
 // SCHEDULE is written by scripts/build_blog.py. Do not edit by hand.
@@ -78,8 +78,15 @@ export async function onRequest(context) {
   const path = url.pathname;
   const t = today();
 
-  if (path.startsWith("/blog")) {
-    const m = path.match(/^\/blog\/([a-z0-9-]+)\/?(index\.html)?$/);
+  // old addresses (renamed 23 Dec 2026): /blog -> /blogs, /contact -> /contact-us, /about -> /about-us, permanent redirect
+  const old = path.match(/^\/(blog|contact|about)(\/.*)?$/);
+  if (old) {
+    const to = { blog: "/blogs", contact: "/contact-us", about: "/about-us" }[old[1]] + (old[2] || "/");
+    return Response.redirect(url.origin + to + url.search, 301);
+  }
+
+  if (path.startsWith("/blogs")) {
+    const m = path.match(/^\/blogs\/([a-z0-9-]+)\/?(index\.html)?$/);
     if (m && SCHEDULE[m[1]] && SCHEDULE[m[1]] > t) return notFound(env, url);
     const res = await next();
     const ct = res.headers.get("content-type") || "";
@@ -96,11 +103,11 @@ export async function onRequest(context) {
     let body = await res.text();
     const future = Object.keys(SCHEDULE).filter(s => SCHEDULE[s] > t);
     if (path === "/sitemap.xml") {
-      body = body.replace(/\s*<url><loc>[^<]*\/blog\/([a-z0-9-]+)\/<\/loc>.*?<\/url>/g, (all, s) => (future.includes(s) ? "" : all));
+      body = body.replace(/\s*<url><loc>[^<]*\/blogs\/([a-z0-9-]+)\/<\/loc>.*?<\/url>/g, (all, s) => (future.includes(s) ? "" : all));
       const live = Object.values(SCHEDULE).filter(d => d <= t).sort().pop();
-      if (live) body = body.replace(/(<loc>https:\/\/quranonlinetarteel\.net\/blog\/<\/loc><lastmod>)[^<]*/, "$1" + live);
+      if (live) body = body.replace(/(<loc>https:\/\/quranonlinetarteel\.net\/blogs\/<\/loc><lastmod>)[^<]*/, "$1" + live);
     } else {
-      body = body.split("\n").filter(l => !future.some(s => l.includes("/blog/" + s + "/"))).join("\n");
+      body = body.split("\n").filter(l => !future.some(s => l.includes("/blogs/" + s + "/"))).join("\n");
     }
     const h = new Headers(res.headers);
     h.set("cache-control", "public, max-age=0, must-revalidate");

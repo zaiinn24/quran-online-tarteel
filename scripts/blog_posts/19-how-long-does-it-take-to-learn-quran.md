@@ -62,7 +62,7 @@ A child with four 30 minute classes a week gets about 8 hours of teaching a mont
 
 ### The right starting book
 
-Skipping the Qaida to "save time" usually costs more time later, fixing letters and rules. See [how to learn Quran online](/blog/how-to-learn-quran-online/) for the right order.
+Skipping the Qaida to "save time" usually costs more time later, fixing letters and rules. See [how to learn Quran online](/blogs/how-to-learn-quran-online/) for the right order.
 
 ## What Slows Learning Down
 
@@ -74,7 +74,7 @@ A two week break can undo a month of progress for a young child. If you travel, 
 
 ### No revision
 
-Students who only learn new lessons forget old ones. This matters most in Hifz, as explained in [how to memorise the Quran](/blog/how-to-memorize-quran/).
+Students who only learn new lessons forget old ones. This matters most in Hifz, as explained in [how to memorise the Quran](/blogs/how-to-memorize-quran/).
 
 ### Changing teachers often
 
@@ -93,7 +93,7 @@ With four 30 minute classes a week: letters by month 2, Qaida finished around mo
 
 ### An adult sister starting from zero
 
-With two or three classes a week: letters in 3 weeks, Qaida by month 3, slow reading by month 6, comfortable reading with basic Tajweed by about month 12. See [learning Quran as an adult woman](/blog/learn-quran-as-an-adult-woman/).
+With two or three classes a week: letters in 3 weeks, Qaida by month 3, slow reading by month 6, comfortable reading with basic Tajweed by about month 12. See [learning Quran as an adult woman](/blogs/learn-quran-as-an-adult-woman/).
 
 ### A fluent reader learning Tajweed
 

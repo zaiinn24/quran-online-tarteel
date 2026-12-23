@@ -2,7 +2,7 @@
 """Send URLs to IndexNow (Bing, Yandex, Seznam, Naver share submissions).
 
 Usage:
-  python3 scripts/indexnow_ping.py today   # blog posts that go live today (PKT) + /blog/ + home
+  python3 scripts/indexnow_ping.py today   # blog posts that go live today (PKT) + /blogs/ + home
   python3 scripts/indexnow_ping.py all     # every URL in the live sitemap (future posts are already filtered out)
   python3 scripts/indexnow_ping.py URL...  # specific URLs
 """
@@ -21,10 +21,10 @@ def today_pkt():
 def todays_urls():
     plan = json.load(open(os.path.join(ROOT, "scripts", "blog_posts", "_plan.json")))
     day = today_pkt()
-    posts = [f"{SITE}/blog/{slug}/" for slug, d in plan.items() if d == day]
+    posts = [f"{SITE}/blogs/{slug}/" for slug, d in plan.items() if d == day]
     if not posts:
         return []
-    return posts + [f"{SITE}/blog/", f"{SITE}/"]
+    return posts + [f"{SITE}/blogs/", f"{SITE}/"]
 
 
 def sitemap_urls():

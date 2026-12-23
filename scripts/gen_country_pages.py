@@ -189,7 +189,7 @@ def faqs(c):
          "never directly to the child, and parents are welcome to sit in on any lesson. We never record classes. Read our " + L("faq/", "FAQ and safeguarding page") + " for the full rules."),
         ("Are classes held during Ramadan?",
          "Yes. In Ramadan the class timings change, and we agree new times with you before the month begins, around suhoor, school and iftar. "
-         "Classes are off on Eid and on Pakistan's public holidays. See our " + L("blog/ramadan-quran-plan/", "Ramadan Quran plan") + " for ideas to make the month count."),
+         "Classes are off on Eid and on Pakistan's public holidays. See our " + L("blogs/ramadan-quran-plan/", "Ramadan Quran plan") + " for ideas to make the month count."),
     ]
 
 

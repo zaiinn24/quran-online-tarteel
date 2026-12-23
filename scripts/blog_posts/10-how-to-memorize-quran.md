@@ -28,7 +28,7 @@ Preparation decides whether Hifz is a joy or a struggle.
 
 ### Read fluently with Tajweed first
 
-You should be able to read the Quran fluently with basic Tajweed before full Hifz. Memorising with mistakes means memorising the mistakes. If you are not there yet, start with [online Tajweed classes](/online-tajweed-classes/) or read [what Tajweed is](/blog/what-is-tajweed/).
+You should be able to read the Quran fluently with basic Tajweed before full Hifz. Memorising with mistakes means memorising the mistakes. If you are not there yet, start with [online Tajweed classes](/online-tajweed-classes/) or read [what Tajweed is](/blogs/what-is-tajweed/).
 
 ### Set a clear intention
 
@@ -36,7 +36,7 @@ Memorise for the sake of Allah. The Prophet, peace be upon him, said: "It will b
 
 ### Choose your goal
 
-Not everyone aims for the whole Quran at once. Many start with [Juz Amma memorisation](/juz-amma-memorization-online/), then Surah Al-Mulk, Al-Kahf and other chosen surahs. Read [what Hifz is and the best age to start](/blog/what-is-hifz/).
+Not everyone aims for the whole Quran at once. Many start with [Juz Amma memorisation](/juz-amma-memorization-online/), then Surah Al-Mulk, Al-Kahf and other chosen surahs. Read [what Hifz is and the best age to start](/blogs/what-is-hifz/).
 
 ## The Sabaq, Sabqi and Manzil System
 
@@ -104,7 +104,7 @@ Small habits make a big difference to how well verses stick.
 - **Link the lines** | After each new line, recite from the start of the lesson. This joins the verses.
 - **Listen to one reciter** | Listening to the same reciter repeatedly trains the rhythm and pronunciation.
 - **Recite in salah** | Using your memorised surahs in prayer is the best revision there is.
-- **Understand the meaning** | Knowing what the verses say makes them easier to recall. Try [Tafseer for beginners](/blog/tafseer-for-beginners/).
+- **Understand the meaning** | Knowing what the verses say makes them easier to recall. Try [Tafseer for beginners](/blogs/tafseer-for-beginners/).
 :::
 
 ### The best time to memorise

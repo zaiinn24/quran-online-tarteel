@@ -47,15 +47,15 @@ Different publishers use different colours. Many popular editions use a system b
 
 ### Madd in red
 
-Red shades show how long to stretch a vowel. The darker the red, the longer the madd. Learn the counts in our guide to [madd in Tajweed](/blog/madd-in-tajweed/).
+Red shades show how long to stretch a vowel. The darker the red, the longer the madd. Learn the counts in our guide to [madd in Tajweed](/blogs/madd-in-tajweed/).
 
 ### Ghunnah in green
 
-Green shows where to make the nasal sound for about two counts, including the [noon sakinah and tanween rules](/blog/noon-sakinah-and-tanween-rules/) of Ikhfa, Idgham and Iqlab.
+Green shows where to make the nasal sound for about two counts, including the [noon sakinah and tanween rules](/blogs/noon-sakinah-and-tanween-rules/) of Ikhfa, Idgham and Iqlab.
 
 ### Qalqalah and silent letters
 
-Blue often marks [qalqalah](/blog/qalqalah-in-tajweed/), the bounce on the five letters. Grey letters are written but not pronounced, a common stumbling point for beginners.
+Blue often marks [qalqalah](/blogs/qalqalah-in-tajweed/), the bounce on the five letters. Grey letters are written but not pronounced, a common stumbling point for beginners.
 
 ## Who Benefits Most from a Tajweed Quran?
 
@@ -74,7 +74,7 @@ Eventually, students should read from a normal mushaf, applying rules from memor
 
 ### For Hifz students
 
-Memorising always from the same mushaf helps visual memory. Choose one print, colour-coded or plain, and stay with it, as explained in [how to memorise the Quran](/blog/how-to-memorize-quran/).
+Memorising always from the same mushaf helps visual memory. Choose one print, colour-coded or plain, and stay with it, as explained in [how to memorise the Quran](/blogs/how-to-memorize-quran/).
 
 :::cta See the rules, then hear them | A female Tajweed teacher explains each colour and corrects your recitation live. | Book 2 Free Classes | /free-trial/
 :::
@@ -93,7 +93,7 @@ Colours are a tool. Used well, they speed up learning.
 
 ### The limits of colours
 
-Colours cannot teach makharij, the place each letter comes from, or the exact sound of a ghunnah. These come only from listening and correction. See [what Tajweed is](/blog/what-is-tajweed/) and [makharij al-huroof](/blog/makharij-al-huroof/).
+Colours cannot teach makharij, the place each letter comes from, or the exact sound of a ghunnah. These come only from listening and correction. See [what Tajweed is](/blogs/what-is-tajweed/) and [makharij al-huroof](/blogs/makharij-al-huroof/).
 
 ### Pair it with a teacher
 

@@ -28,7 +28,7 @@ Makharij al-huroof (مخارج الحروف) are the points of articulation: the
 
 ### A wrong makhraj changes the word
 
-Saying ح from the chest instead of the throat turns it into ه. In some words this changes the meaning entirely. Correct makharij are part of avoiding the clear mistakes explained in [what Tajweed is](/blog/what-is-tajweed/).
+Saying ح from the chest instead of the throat turns it into ه. In some words this changes the meaning entirely. Correct makharij are part of avoiding the clear mistakes explained in [what Tajweed is](/blogs/what-is-tajweed/).
 
 ### How to test a letter's makhraj
 
@@ -48,7 +48,7 @@ The 17 points are grouped into five main areas.
 
 ### Al-Jawf: the empty space
 
-The long vowels (madd letters) have no fixed point. Their sound flows through the empty space of the mouth and throat and ends when the breath ends. This is why they can be lengthened, as in [madd rules](/blog/madd-in-tajweed/).
+The long vowels (madd letters) have no fixed point. Their sound flows through the empty space of the mouth and throat and ends when the breath ends. This is why they can be lengthened, as in [madd rules](/blogs/madd-in-tajweed/).
 
 ### Al-Khayshum: the nasal passage
 
@@ -70,7 +70,7 @@ Saying ع as a plain vowel, ح as ه, and خ as a k. Practise each pair with a t
 
 ### Why they are called throat letters
 
-These six letters are also the letters of Izhar in [noon sakinah and tanween rules](/blog/noon-sakinah-and-tanween-rules/), because they come from far away from noon.
+These six letters are also the letters of Izhar in [noon sakinah and tanween rules](/blogs/noon-sakinah-and-tanween-rules/), because they come from far away from noon.
 
 ## The Tongue Letters
 
@@ -126,7 +126,7 @@ Makharij are physical. You learn them by feeling and hearing, not by reading alo
 
 ### Start young
 
-Children copy sounds naturally, so the Qaida is the best time to fix makharij. Our [Noorani Qaida online](/noorani-qaida-online/) course teaches makharij from the first lesson, and the [Arabic alphabet guide](/blog/arabic-alphabet/) lists the tricky pairs.
+Children copy sounds naturally, so the Qaida is the best time to fix makharij. Our [Noorani Qaida online](/noorani-qaida-online/) course teaches makharij from the first lesson, and the [Arabic alphabet guide](/blogs/arabic-alphabet/) lists the tricky pairs.
 
 ### Adults can fix old habits
 

@@ -91,7 +91,7 @@ On a marketplace, you choose from many tutors, which gives choice but puts the v
 
 ### Why we focus on women and children
 
-We chose to teach only children (boys and girls under 18) and women, with female teachers only. That focus lets us build safeguarding, scheduling and teaching style around those students. Read more on our [about page](/about/).
+We chose to teach only children (boys and girls under 18) and women, with female teachers only. That focus lets us build safeguarding, scheduling and teaching style around those students. Read more on our [about page](/about-us/).
 
 :::cta Compare us fairly | Take 2 free one to one classes with a female teacher, then decide. No payment upfront. | Book 2 Free Classes | /free-trial/
 :::
@@ -106,7 +106,7 @@ Look for short 30 minute classes, a playful teacher, the [Noorani Qaida online](
 
 ### For women and adult beginners
 
-Adults want respect for their time, a female teacher if preferred and clear explanations. See our [Quran classes for women](/online-quran-classes-for-women/) and the guide on [learning Quran as an adult woman](/blog/learn-quran-as-an-adult-woman/).
+Adults want respect for their time, a female teacher if preferred and clear explanations. See our [Quran classes for women](/online-quran-classes-for-women/) and the guide on [learning Quran as an adult woman](/blogs/learn-quran-as-an-adult-woman/).
 
 ### For memorisation
 

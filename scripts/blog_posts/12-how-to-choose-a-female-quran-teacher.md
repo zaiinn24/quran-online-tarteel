@@ -75,7 +75,7 @@ Use these questions with any academy or tutor.
 
 ### Questions specific to children
 
-Ask how the teacher keeps young children focused, how she handles a shy or restless child, and whether she uses visuals on screen. See [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/) for what works at home.
+Ask how the teacher keeps young children focused, how she handles a shy or restless child, and whether she uses visuals on screen. See [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/) for what works at home.
 
 ### Questions specific to adult sisters
 
@@ -103,7 +103,7 @@ Ask yourself, or your child: did you feel comfortable, did you learn something s
 
 ### Compare more than one
 
-There is nothing wrong with trying two or three teachers or academies. Our guide to the [best online Quran classes](/blog/best-online-quran-classes/) has a full comparison checklist.
+There is nothing wrong with trying two or three teachers or academies. Our guide to the [best online Quran classes](/blogs/best-online-quran-classes/) has a full comparison checklist.
 
 ## Safeguarding Rules Every Family Should Expect
 

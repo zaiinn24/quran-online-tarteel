@@ -37,7 +37,7 @@ en: Those who believe and whose hearts find rest in the remembrance of Allah. Tr
 
 ### Dhikr and dua
 
-Dhikr praises Allah. Dua asks Him for something. Many duas begin with dhikr, which is why the two are often mentioned together. Read our full guide on [what dua is and how to make it](/blog/what-is-dua/).
+Dhikr praises Allah. Dua asks Him for something. Many duas begin with dhikr, which is why the two are often mentioned together. Read our full guide on [what dua is and how to make it](/blogs/what-is-dua/).
 
 ### Azkar, adhkar and dhikr
 
@@ -97,7 +97,7 @@ You do not need a long list. These short phrases come from authentic hadith and 
 
 ### The Quran is the greatest dhikr
 
-Allah calls the Quran itself *adh-Dhikr* (Quran 15:9). A few verses a day count as remembrance. See the [benefits of reciting the Quran](/blog/benefits-of-reciting-quran/).
+Allah calls the Quran itself *adh-Dhikr* (Quran 15:9). A few verses a day count as remembrance. See the [benefits of reciting the Quran](/blogs/benefits-of-reciting-quran/).
 
 ### Salawat on the Prophet
 

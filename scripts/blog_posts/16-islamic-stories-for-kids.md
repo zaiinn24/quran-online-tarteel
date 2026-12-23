@@ -111,7 +111,7 @@ After a story, learn the dua or verse in it. The dua of Yunus, Ibrahim's trust a
 
 ### Stories inside the Quran
 
-Read the stories directly from the Quran with your child in translation. Surah Yusuf, Surah Al-Kahf and Surah Maryam are rich in stories for older children. Our guide on [Surah Al-Kahf on Friday](/blog/surah-al-kahf-on-friday/) covers its four stories, and [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/) shows how to fit stories into a daily routine.
+Read the stories directly from the Quran with your child in translation. Surah Yusuf, Surah Al-Kahf and Surah Maryam are rich in stories for older children. Our guide on [Surah Al-Kahf on Friday](/blogs/surah-al-kahf-on-friday/) covers its four stories, and [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/) shows how to fit stories into a daily routine.
 
 ### Books and teachers
 

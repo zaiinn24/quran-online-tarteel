@@ -74,14 +74,14 @@ Here are the topics every Tajweed course covers. Our [Tajweed rules for beginner
 
 ### Start with makharij
 
-Every Tajweed teacher starts with makharij, because if a letter comes from the wrong place, no rule can fix it. Read our full guide to [makharij al-huroof](/blog/makharij-al-huroof/).
+Every Tajweed teacher starts with makharij, because if a letter comes from the wrong place, no rule can fix it. Read our full guide to [makharij al-huroof](/blogs/makharij-al-huroof/).
 
 ### Then the rules of noon and meem
 
-The rules of [noon sakinah and tanween](/blog/noon-sakinah-and-tanween-rules/) appear on almost every page of the Quran, so they come next. After that, students learn [qalqalah](/blog/qalqalah-in-tajweed/) and [madd](/blog/madd-in-tajweed/).
+The rules of [noon sakinah and tanween](/blogs/noon-sakinah-and-tanween-rules/) appear on almost every page of the Quran, so they come next. After that, students learn [qalqalah](/blogs/qalqalah-in-tajweed/) and [madd](/blogs/madd-in-tajweed/).
 
 :::tip Why a colour-coded mushaf helps
-A [colour-coded Tajweed Quran](/blog/colour-coded-tajweed-quran/) marks ghunnah, madd and silent letters in colour, so beginners see the rules while reading.
+A [colour-coded Tajweed Quran](/blogs/colour-coded-tajweed-quran/) marks ghunnah, madd and silent letters in colour, so beginners see the rules while reading.
 :::
 
 ## How to Learn Tajweed

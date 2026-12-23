@@ -36,7 +36,7 @@ There is no single correct age. Children can begin at different levels as they g
 
 ### Signs your child is ready for the Qaida
 
-Your child can sit for 15 to 20 minutes, recognise shapes and repeat sounds clearly. If not yet, keep going with listening and short surahs. We discuss this more in [what Hifz is and the best age to start](/blog/what-is-hifz/).
+Your child can sit for 15 to 20 minutes, recognise shapes and repeat sounds clearly. If not yet, keep going with listening and short surahs. We discuss this more in [what Hifz is and the best age to start](/blogs/what-is-hifz/).
 
 ### It is never too late
 
@@ -48,8 +48,8 @@ Follow the same order used in mosques and Quran schools.
 
 :::steps
 1. **Listening and love.** Play the recitation of short surahs at home, especially Al-Fatiha and the last ten surahs.
-2. **Short surahs by heart.** Al-Fatiha, Al-Ikhlas, Al-Falaq and An-Nas come first. See our list of [short surahs for kids](/blog/short-surahs-for-kids/).
-3. **The Arabic letters.** All 28 letters, by sound first. Our guide to the [Arabic alphabet](/blog/arabic-alphabet/) has a 4 week plan.
+2. **Short surahs by heart.** Al-Fatiha, Al-Ikhlas, Al-Falaq and An-Nas come first. See our list of [short surahs for kids](/blogs/short-surahs-for-kids/).
+3. **The Arabic letters.** All 28 letters, by sound first. Our guide to the [Arabic alphabet](/blogs/arabic-alphabet/) has a 4 week plan.
 4. **The Noorani Qaida.** Joining letters, harakat, sukoon, shaddah and tanween.
 5. **Reading the Quran.** Starting with Juz Amma, then the rest of the Quran.
 :::
@@ -60,7 +60,7 @@ Teach a short dua for each daily routine, such as eating and sleeping, from our 
 
 ### Salah at seven
 
-Start teaching salah gently around seven, as the Prophet, peace be upon him, advised. Our guide on [how to pray salah step by step](/blog/how-to-pray-salah-step-by-step/) helps.
+Start teaching salah gently around seven, as the Prophet, peace be upon him, advised. Our guide on [how to pray salah step by step](/blogs/how-to-pray-salah-step-by-step/) helps.
 
 ## 12 Practical Tips for Teaching Quran at Home
 
@@ -75,7 +75,7 @@ These tips come from what our teachers see working in families across many count
 - **6. Revise yesterday first** | Start each session with the last lesson before anything new.
 - **7. Praise effort** | Say "you worked so hard" rather than only "well done for finishing".
 - **8. Use a chart** | Stickers for each lesson or surah completed make progress visible.
-- **9. Tell the stories** | Share the stories behind surahs. Try our [Islamic stories for kids](/blog/islamic-stories-for-kids/).
+- **9. Tell the stories** | Share the stories behind surahs. Try our [Islamic stories for kids](/blogs/islamic-stories-for-kids/).
 - **10. A special corner** | A clean mat, a Quran stand and good light make it feel special.
 - **11. Never as punishment** | Do not use extra Quran as a punishment. It should feel like a gift.
 - **12. Get a teacher for sounds** | Correct pronunciation needs a trained ear. Use a teacher for that.
@@ -122,7 +122,7 @@ Your child is stuck on the same sounds, you are unsure if their pronunciation is
 
 ### Online or local?
 
-Online one to one classes save travel and let you watch every lesson. Local classes give community. Read [online vs local Quran classes](/blog/online-vs-local-quran-classes/) to decide, or see our [online Quran classes for kids](/online-quran-classes-for-kids/) and [Juz Amma memorisation](/juz-amma-memorization-online/) classes.
+Online one to one classes save travel and let you watch every lesson. Local classes give community. Read [online vs local Quran classes](/blogs/online-vs-local-quran-classes/) to decide, or see our [online Quran classes for kids](/online-quran-classes-for-kids/) and [Juz Amma memorisation](/juz-amma-memorization-online/) classes.
 
 :::faq
 Q: How can I teach my child Quran at home if I cannot read Arabic?

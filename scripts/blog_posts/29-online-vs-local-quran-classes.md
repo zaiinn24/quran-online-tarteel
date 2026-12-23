@@ -71,7 +71,7 @@ Look for clear rules: classes in a shared family space, parents present at home,
 
 ### Teacher gender
 
-Online, you can choose a female teacher more easily, which many sisters and parents of girls prefer. Read [how to choose a female Quran teacher](/blog/how-to-choose-a-female-quran-teacher/).
+Online, you can choose a female teacher more easily, which many sisters and parents of girls prefer. Read [how to choose a female Quran teacher](/blogs/how-to-choose-a-female-quran-teacher/).
 
 ### Local safety
 
@@ -90,7 +90,7 @@ A 45 minute local class with 20 minutes of driving each way and waiting time can
 
 ### Comparing fees fairly
 
-Compare the cost per minute of actual recitation. A free group class may give your child five minutes of recitation. A paid one to one class gives most of the class. See our [fees and plans](/fees/), and compare academies with our guide to the [best online Quran classes](/blog/best-online-quran-classes/).
+Compare the cost per minute of actual recitation. A free group class may give your child five minutes of recitation. A paid one to one class gives most of the class. See our [fees and plans](/fees/), and compare academies with our guide to the [best online Quran classes](/blogs/best-online-quran-classes/).
 
 ## Choosing, or Combining Both
 
@@ -109,7 +109,7 @@ If your child learns online, take them to the mosque for Jumu'ah, Taraweeh and e
 
 ### Support at home either way
 
-Whatever you choose, a short daily routine at home makes the biggest difference. See [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/).
+Whatever you choose, a short daily routine at home makes the biggest difference. See [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/).
 
 :::faq
 Q: Are online Quran classes better than mosque classes?

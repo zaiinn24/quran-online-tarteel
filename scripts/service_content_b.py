@@ -107,7 +107,7 @@ C["online-salah-classes"] = [
             ["Starting", "Allahu Akbar", "Allah is the Greatest", ""],
             ["Opening dua", "Subhanakallahumma wa bihamdika, wa tabarakasmuka, wa ta'ala jadduka, wa la ilaha ghayruk", "Glory and praise be to You, O Allah. Blessed is Your name, exalted is Your majesty, and there is no god but You", "Other authentic opening duas are also used"],
             ["Before Al-Fatiha", "A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim", "I seek refuge in Allah from the rejected Shaytan. In the name of Allah, the Most Merciful", ""],
-            ["Standing", "Al-Fatiha, then a short surah in the first two rakats", "", "<a href=\"../blog/short-surahs-for-kids/\" class=\"in-link\">Short surahs</a>"],
+            ["Standing", "Al-Fatiha, then a short surah in the first two rakats", "", "<a href=\"../blogs/short-surahs-for-kids/\" class=\"in-link\">Short surahs</a>"],
             ["Ruku", "Subhana Rabbiyal-'Azim (3 times)", "Glory be to my Lord, the Most Great", ""],
             ["Rising", "Sami'Allahu liman hamidah. Rabbana wa lakal-hamd", "Allah hears the one who praises Him. Our Lord, all praise is Yours", ""],
             ["Sujood", "Subhana Rabbiyal-A'la (3 times)", "Glory be to my Lord, the Most High", ""],

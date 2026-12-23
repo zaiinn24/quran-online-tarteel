@@ -66,7 +66,7 @@ Life is a test of who does the best deeds, not the most. Everything we rely on, 
 
 ### Learn it with meaning
 
-Understanding Al-Mulk makes the nightly recitation powerful. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) cover it word by word, and [Tafseer for beginners](/blog/tafseer-for-beginners/) shows how to start.
+Understanding Al-Mulk makes the nightly recitation powerful. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) cover it word by word, and [Tafseer for beginners](/blogs/tafseer-for-beginners/) shows how to start.
 
 ## When and How to Recite Surah Al-Mulk
 
@@ -78,7 +78,7 @@ Following the hadith of Jabir, recite it after Isha or in bed. Many families mak
 
 ### Recite with Tajweed
 
-Al-Mulk has many examples of madd, ghunnah and qalqalah, which makes it a good practice surah. See [what Tajweed is](/blog/what-is-tajweed/) or improve with our [online Tajweed classes](/online-tajweed-classes/).
+Al-Mulk has many examples of madd, ghunnah and qalqalah, which makes it a good practice surah. See [what Tajweed is](/blogs/what-is-tajweed/) or improve with our [online Tajweed classes](/online-tajweed-classes/).
 
 ### Listen if you cannot read yet
 
@@ -102,7 +102,7 @@ Thirty verses sounds like a lot, but split into small portions it takes two to t
 
 ### Tips that help
 
-Use the same mushaf every day, recite new verses in your sunnah prayers and recite to a teacher before moving on. Read [how to memorise the Quran](/blog/how-to-memorize-quran/) for more techniques.
+Use the same mushaf every day, recite new verses in your sunnah prayers and recite to a teacher before moving on. Read [how to memorise the Quran](/blogs/how-to-memorize-quran/) for more techniques.
 
 ### For children
 

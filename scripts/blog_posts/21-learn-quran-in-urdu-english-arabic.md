@@ -91,7 +91,7 @@ Reading fluently is the first goal. Understanding comes next.
 
 ### Translations to use
 
-English readers can use The Clear Quran or Sahih International; Urdu readers often use Asaan Tarjuma-e-Quran or Tafheem-ul-Quran. Our guide to the [best English translation of the Quran](/blog/best-english-translation-of-quran/) compares them.
+English readers can use The Clear Quran or Sahih International; Urdu readers often use Asaan Tarjuma-e-Quran or Tafheem-ul-Quran. Our guide to the [best English translation of the Quran](/blogs/best-english-translation-of-quran/) compares them.
 
 ### Word by word learning
 

@@ -39,7 +39,7 @@ Because dua shows our need for Allah and His power over everything, it is one of
 
 ### Dua and dhikr
 
-Dhikr is remembering and praising Allah, while dua is asking Him. They go together: most duas of the Prophet, peace be upon him, begin with praise. Read more in our guide to [what dhikr is](/blog/what-is-dhikr/).
+Dhikr is remembering and praising Allah, while dua is asking Him. They go together: most duas of the Prophet, peace be upon him, begin with praise. Read more in our guide to [what dhikr is](/blogs/what-is-dhikr/).
 
 ### Types of dua
 
@@ -76,7 +76,7 @@ Allah hears every dua, at every time, but the Sunnah names moments of special ac
 - **Between adhan and iqamah** | The dua made in this time is not rejected (Abu Dawud 521, At-Tirmidhi 212).
 - **On Friday** | There is an hour on Friday in which a Muslim asks for good and it is given (Sahih al-Bukhari 935).
 - **While fasting and at iftar** | The fasting person is among those whose dua is not rejected (At-Tirmidhi 3598).
-- **On Laylatul Qadr** | See our guide to the [last ten nights of Ramadan](/blog/laylatul-qadr-last-ten-nights/).
+- **On Laylatul Qadr** | See our guide to the [last ten nights of Ramadan](/blogs/laylatul-qadr-last-ten-nights/).
 :::
 
 ### Times of hardship
@@ -112,7 +112,7 @@ The most famous comprehensive dua is the one the Prophet, peace be upon him, mad
 dua: For good in this world and the next
 :::
 
-You can find forty more in our collection of [Rabbana duas](/duas-azkar/rabbana-duas/), and specific duas in our guide to [dua for success, protection and knowledge](/blog/dua-for-success-protection-knowledge/).
+You can find forty more in our collection of [Rabbana duas](/duas-azkar/rabbana-duas/), and specific duas in our guide to [dua for success, protection and knowledge](/blogs/dua-for-success-protection-knowledge/).
 
 :::cta Learn duas with meaning | Our Daily Duas course teaches children and women the Arabic, the meaning and when to say each dua. | Book 2 Free Classes | /free-trial/
 :::

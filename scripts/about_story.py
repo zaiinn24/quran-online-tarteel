@@ -65,7 +65,7 @@ HOME_NOTE = (
     '<!--FOUNDERNOTE--><div class="founder-note"><span class="fn-seal" aria-hidden="true"><small>SINCE</small>2010</span>'
     '<p><span class="fn-q">&ldquo;As a mother, I know what parents worry about before the first lesson. That is why every teacher here is a woman, '
     'every class is one to one, and you are always welcome to sit in.&rdquo;</span>'
-    '<span class="fn-by">Our founder, teaching the Quran since 2010 &middot; <a href="about/#our-story" class="in-link">Read our story</a></span></p></div><!--/FOUNDERNOTE-->')
+    '<span class="fn-by">Our founder, teaching the Quran since 2010 &middot; <a href="about-us/#our-story" class="in-link">Read our story</a></span></p></div><!--/FOUNDERNOTE-->')
 
 CSS = '''
 /* about story + promises + founder note */
@@ -105,7 +105,7 @@ CSS = '''
 
 
 def main():
-    p = os.path.join(ROOT, "about", "index.html")
+    p = os.path.join(ROOT, "about-us", "index.html")
     s = open(p).read()
     for tag in ("STORY", "PROMISE"):
         s = re.sub(rf"<!--{tag}-->.*?<!--/{tag}-->", "", s, flags=re.S)

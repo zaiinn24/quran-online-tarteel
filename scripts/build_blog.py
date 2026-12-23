@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the blog: scripts/blog_posts/*.md -> blog/<slug>/index.html, blog/index.html listing,
+"""Build the blog: scripts/blog_posts/*.md -> blogs/<slug>/index.html, blogs/index.html listing,
 sitemap + llms.txt entries and the publish schedule used by functions/_middleware.js.
 
 Posts with a future `date` are committed now but hidden by the Pages middleware until that date
@@ -41,7 +41,7 @@ SVG_USER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 def iv(name):
     """cache-busting version for a blog image file"""
     import hashlib
-    f = os.path.join(ROOT, "blog", "img", name)
+    f = os.path.join(ROOT, "blogs", "img", name)
     return hashlib.md5(open(f, "rb").read()).hexdigest()[:8] if os.path.exists(f) else "0"
 
 
@@ -229,7 +229,7 @@ def fix_links(h, post, sched):
                 rel = "nofollow noopener"
             extra = f' target="_blank" rel="{rel}"'
         elif href.startswith("/"):
-            mm = re.match(r"^/blog/([a-z0-9-]+)/", href)
+            mm = re.match(r"^/blogs/([a-z0-9-]+)/", href)
             if mm:
                 tgt = mm.group(1)
                 if tgt not in sched:
@@ -237,7 +237,7 @@ def fix_links(h, post, sched):
                 if sched[tgt] > post["date"]:
                     extra = f' data-pub="{sched[tgt]}" data-pub-mode="unwrap"'
             path = href[1:]
-            if path.split("#")[0] and not path.startswith("blog/") and not os.path.exists(os.path.join(ROOT, path.split("#")[0].split("?")[0], "index.html")) \
+            if path.split("#")[0] and not path.startswith("blogs/") and not os.path.exists(os.path.join(ROOT, path.split("#")[0].split("?")[0], "index.html")) \
                     and not os.path.exists(os.path.join(ROOT, path.split("#")[0])):
                 raise SystemExit(f"{post['slug']}: broken internal link {href}")
             href = "../../" + path
@@ -411,8 +411,8 @@ def emblem(cat):
 
 
 def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
-    canon = f"{SITE}/blog/{p['slug']}/"
-    img = f"{SITE}/blog/img/{p['slug']}-og.webp"  # titled version for social sharing
+    canon = f"{SITE}/blogs/{p['slug']}/"
+    img = f"{SITE}/blogs/img/{p['slug']}-og.webp"  # titled version for social sharing
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": p["h1"], "description": p["desc"],
         "image": [img], "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
@@ -426,7 +426,7 @@ def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
             for q, a in p["faq"]]})
     ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blogs/"},
         {"@type": "ListItem", "position": 3, "name": p["h1"], "item": canon}]})
     extra = (f'<meta property="article:published_time" content="{p["date"]}T00:00:00+05:00">\n'
              f'<meta property="article:section" content="{esc(CAT[p["cat"]])}">\n')
@@ -449,7 +449,7 @@ def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
             + p["html"] +
             f'<div class="bp-author"><div class="av">{brand_svg}</div><div><strong>Written by the Quran Online Tarteel team</strong>'
             '<p>Quran Online Tarteel is an online Quran academy where female teachers teach children and women live, one to one, '
-            'in English, Urdu and Arabic. Read more <a href="../../about/">about our academy</a> or see our '
+            'in English, Urdu and Arabic. Read more <a href="../../about-us/">about our academy</a> or see our '
             '<a href="../../female-quran-teachers/">female Quran teachers</a>.</p></div></div></article>')
     out += ('<aside class="bp-aside">'
             f'<nav class="bp-side bp-toc" aria-label="Table of contents"><h2>In this article</h2><ol>{toc_items}</ol></nav>'
@@ -475,7 +475,7 @@ def write_post(p, posts, sched, ga, icon, sitecss, header, footer, brand_svg):
             '<p style="text-align:center;margin-top:30px"><a class="btn btn-gold" href="../">See all articles</a></p></div></section>\n')
     out += "</main>\n" + footer.replace("<footer", "<footer", 1)
     out = out.replace("</body>", BLOG_JS + "</body>")
-    d = os.path.join(ROOT, "blog", p["slug"])
+    d = os.path.join(ROOT, "blogs", p["slug"])
     os.makedirs(d, exist_ok=True)
     assert "—" not in out, f"em dash in {p['slug']}"
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
@@ -504,13 +504,13 @@ var h=location.hash.slice(1);if(h&&document.querySelector('.bl-filters [data-f="
 
 
 def write_index(posts, ga, icon, sitecss):
-    p0 = os.path.join(ROOT, "blog", "index.html")
+    p0 = os.path.join(ROOT, "blogs", "index.html")
     t = open(p0, encoding="utf-8").read()
     body_start = t.index("<body")
     header = t[body_start:t.index("<main>")]
     footer = t[t.index("</main>") + len("</main>"):]
     footer = re.sub(r"<script>\(function\(\)\{var t=new Date.*?</script>\n", "", footer, flags=re.S)
-    canon = SITE + "/blog/"
+    canon = SITE + "/blogs/"
     title = "Quran Blog: Learn Quran, Tajweed, Duas and Salah Guides"
     desc = ("Free guides from Quran Online Tarteel: learn the Quran online, Tajweed rules, Hifz tips, duas, dhikr, "
             "salah and Ramadan, written for parents, kids and women.")
@@ -520,7 +520,7 @@ def write_index(posts, ga, icon, sitecss):
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
               {"@type": "ListItem", "position": 2, "name": "Blog", "item": canon}]}]
-    out = head(title, desc, canon, "", ld, "../", ga, icon, sitecss.replace("../../", "../../"), og_img=f"{SITE}/blog/img/blog-cover-og.webp", og_type="website")
+    out = head(title, desc, canon, "", ld, "../", ga, icon, sitecss.replace("../../", "../../"), og_img=f"{SITE}/blogs/img/blog-cover-og.webp", og_type="website")
     out = out.replace('href="../../assets/site.css', 'href="../assets/site.css')
     out += header + "<main>\n"
     out += ('<section class="page-hero pattern-dark center"><div class="container page-hero-grid"><div class="hero-text">'
@@ -558,8 +558,8 @@ def write_schedule(posts):
 def write_sitemap(posts):
     f = os.path.join(ROOT, "sitemap.xml")
     s = open(f, encoding="utf-8").read()
-    s = re.sub(r"\s*<url><loc>https://quranonlinetarteel\.net/blog/[a-z0-9-]+/</loc>.*?</url>", "", s)
-    add = "".join(f'\n  <url><loc>{SITE}/blog/{p["slug"]}/</loc><lastmod>{p.get("updated", p["date"])}</lastmod><priority>0.7</priority></url>'
+    s = re.sub(r"\s*<url><loc>https://quranonlinetarteel\.net/blogs/[a-z0-9-]+/</loc>.*?</url>", "", s)
+    add = "".join(f'\n  <url><loc>{SITE}/blogs/{p["slug"]}/</loc><lastmod>{p.get("updated", p["date"])}</lastmod><priority>0.7</priority></url>'
                   for p in posts)
     s = s.replace("\n</urlset>", add + "\n</urlset>")
     open(f, "w", encoding="utf-8").write(s)
@@ -568,7 +568,7 @@ def write_sitemap(posts):
 def write_llms(posts):
     f = os.path.join(ROOT, "llms.txt")
     s = open(f, encoding="utf-8").read()
-    block = "## Blog articles\n\n" + "".join(f'- [{p["h1"]}]({SITE}/blog/{p["slug"]}/): {p["desc"]}\n' for p in posts)
+    block = "## Blog articles\n\n" + "".join(f'- [{p["h1"]}]({SITE}/blogs/{p["slug"]}/): {p["desc"]}\n' for p in posts)
     if "## Blog articles" in s:
         s = re.sub(r"## Blog articles\n\n(?:- .*\n)*", block, s)
     else:

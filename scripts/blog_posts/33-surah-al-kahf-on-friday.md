@@ -88,7 +88,7 @@ Musa, peace be upon him, travelled to learn from Al-Khidr, who did three things 
 
 ### Dhul-Qarnayn
 
-A just ruler who travelled east and west, helped a people by building a barrier and said: "This is a mercy from my Lord" (18:98). Children love this story; see our [Islamic stories for kids](/blog/islamic-stories-for-kids/).
+A just ruler who travelled east and west, helped a people by building a barrier and said: "This is a mercy from my Lord" (18:98). Children love this story; see our [Islamic stories for kids](/blogs/islamic-stories-for-kids/).
 
 :::cta Understand Surah Al-Kahf | Word by word meaning and Tafseer with a female teacher, so the Friday reading truly speaks to you. | Book 2 Free Classes | /free-trial/
 :::
@@ -107,11 +107,11 @@ A few small steps make Friday reading stick.
 
 ### Memorising the first ten verses
 
-Ten verses is a realistic goal for most children and adults, at one or two verses a day. Read [how to memorise the Quran](/blog/how-to-memorize-quran/) for techniques, or join our [online Hifz program](/online-hifz-program/).
+Ten verses is a realistic goal for most children and adults, at one or two verses a day. Read [how to memorise the Quran](/blogs/how-to-memorize-quran/) for techniques, or join our [online Hifz program](/online-hifz-program/).
 
 ### Study its meaning
 
-Al-Kahf is rich in lessons. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) and the guide to [Tafseer for beginners](/blog/tafseer-for-beginners/) help you understand it. Pair it with [Surah Al-Mulk](/blog/surah-al-mulk-benefits/) at night for a complete weekly Quran habit.
+Al-Kahf is rich in lessons. Our [Translation and Tafseer classes](/quran-translation-tafseer-classes/) and the guide to [Tafseer for beginners](/blogs/tafseer-for-beginners/) help you understand it. Pair it with [Surah Al-Mulk](/blogs/surah-al-mulk-benefits/) at night for a complete weekly Quran habit.
 
 :::faq
 Q: Why do Muslims read Surah Al-Kahf on Friday?

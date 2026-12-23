@@ -82,7 +82,7 @@ export async function onRequestPost({ env, request }) {
   try {
     await fetch(`https://formsubmit.co/ajax/${LEAD_EMAIL}`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json", "Origin": origin, "Referer": origin + "/contact/" },
+      headers: { "Content-Type": "application/json", "Accept": "application/json", "Origin": origin, "Referer": origin + "/contact-us/" },
       body: JSON.stringify({
         _subject: `New ${stars}-star review from ${name} - Quran Online Tarteel`, _template: "table", _captcha: "false", _cc: CC_EMAIL,
         name, stars: "★".repeat(stars), country, course, who, review: body,

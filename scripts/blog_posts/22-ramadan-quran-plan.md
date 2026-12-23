@@ -37,7 +37,7 @@ Jibreel would meet the Prophet, peace be upon him, every night of Ramadan and st
 
 ### Multiplied reward
 
-Every letter of the Quran already earns ten good deeds (At-Tirmidhi 2910). In the blessed month, and especially on [Laylatul Qadr](/blog/laylatul-qadr-last-ten-nights/), the opportunity is even greater. See more [benefits of reciting the Quran](/blog/benefits-of-reciting-quran/).
+Every letter of the Quran already earns ten good deeds (At-Tirmidhi 2910). In the blessed month, and especially on [Laylatul Qadr](/blogs/laylatul-qadr-last-ten-nights/), the opportunity is even greater. See more [benefits of reciting the Quran](/blogs/benefits-of-reciting-quran/).
 
 ## Plans to Finish the Quran in Ramadan
 
@@ -94,7 +94,7 @@ Read in small pieces: 2 pages after Fajr while the house is quiet, 2 after Dhuhr
 
 ### For children
 
-Set a child-sized goal: one short surah memorised per week, a Qaida milestone or a juz read with a parent. A Ramadan chart with stickers works wonders. See [how to prepare kids for Ramadan](/blog/prepare-kids-for-ramadan/).
+Set a child-sized goal: one short surah memorised per week, a Qaida milestone or a juz read with a parent. A Ramadan chart with stickers works wonders. See [how to prepare kids for Ramadan](/blogs/prepare-kids-for-ramadan/).
 
 ## Getting Ready Before Ramadan Starts
 
@@ -114,7 +114,7 @@ Many people read best after Fajr and after Taraweeh, and struggle in the late af
 
 ### Reflect, do not only race
 
-Choose one verse a day to read in translation and think about. A khatam with reflection changes the heart. Our [Tafseer for beginners](/blog/tafseer-for-beginners/) guide helps you start.
+Choose one verse a day to read in translation and think about. A khatam with reflection changes the heart. Our [Tafseer for beginners](/blogs/tafseer-for-beginners/) guide helps you start.
 
 :::faq
 Q: How can I finish the Quran in Ramadan?

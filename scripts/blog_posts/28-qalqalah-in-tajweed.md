@@ -32,7 +32,7 @@ The five qalqalah letters share two qualities: they are strong (shiddah), so the
 
 ### Where it fits in Tajweed
 
-Qalqalah is one of the qualities of letters (sifaat), studied after [makharij al-huroof](/blog/makharij-al-huroof/) and alongside the [noon sakinah rules](/blog/noon-sakinah-and-tanween-rules/). See the full picture in [what Tajweed is](/blog/what-is-tajweed/).
+Qalqalah is one of the qualities of letters (sifaat), studied after [makharij al-huroof](/blogs/makharij-al-huroof/) and alongside the [noon sakinah rules](/blogs/noon-sakinah-and-tanween-rules/). See the full picture in [what Tajweed is](/blogs/what-is-tajweed/).
 
 ## The Levels of Qalqalah
 
@@ -108,7 +108,7 @@ Swallowing the letter, so أَحَدْ sounds like "aha". The dal must be heard.
 
 ### Applying it to the wrong letters
 
-Only the five letters of qutbu jad have qalqalah. Letters like ك and ت are released with a breath, not a bounce. A teacher in our [online Tajweed classes](/online-tajweed-classes/) will catch this quickly, and the [Tajweed rules for beginners](/resources/tajweed-rules/) summary keeps all rules on one page. Next, learn [madd](/blog/madd-in-tajweed/).
+Only the five letters of qutbu jad have qalqalah. Letters like ك and ت are released with a breath, not a bounce. A teacher in our [online Tajweed classes](/online-tajweed-classes/) will catch this quickly, and the [Tajweed rules for beginners](/resources/tajweed-rules/) summary keeps all rules on one page. Next, learn [madd](/blogs/madd-in-tajweed/).
 
 :::faq
 Q: What are the qalqalah letters?

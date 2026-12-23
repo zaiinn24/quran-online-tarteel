@@ -36,7 +36,7 @@ Allah tells us fasting helps us gain taqwa, being aware of Allah (Quran 2:183). 
 
 ### The night better than a thousand months
 
-Tell older children about Laylatul Qadr, a night in the last ten nights that is better than a thousand months. See our guide to the [last ten nights of Ramadan](/blog/laylatul-qadr-last-ten-nights/).
+Tell older children about Laylatul Qadr, a night in the last ten nights that is better than a thousand months. See our guide to the [last ten nights of Ramadan](/blogs/laylatul-qadr-last-ten-nights/).
 
 ## Practice Fasting by Age
 
@@ -59,12 +59,12 @@ If an older child fasts on school days, let teachers know, especially for sports
 
 ## Quran and Dua Goals for Kids
 
-Ramadan is the month of the Quran, for children too. Our [Ramadan Quran plan](/blog/ramadan-quran-plan/) has goals for every level.
+Ramadan is the month of the Quran, for children too. Our [Ramadan Quran plan](/blogs/ramadan-quran-plan/) has goals for every level.
 
 :::cards
 - **Qaida stage** | Finish a set of Qaida lessons or the whole Qaida by Eid.
 - **Reading stage** | Read Juz Amma during the month, a few pages a day with a parent.
-- **Memorising** | One short surah a week, four by Eid. See [short surahs for kids](/blog/short-surahs-for-kids/).
+- **Memorising** | One short surah a week, four by Eid. See [short surahs for kids](/blogs/short-surahs-for-kids/).
 - **Duas** | Learn the iftar dua and the Laylatul Qadr dua from our [Ramadan duas](/duas-azkar/ramadan-duas/).
 :::
 
@@ -92,7 +92,7 @@ Pick a few that suit your family. You do not need all fifteen.
 4. **An iftar job** for each child: dates, water, setting the table.
 5. **A charity jar** for coins, given away before Eid.
 6. **Cook for neighbours** and let children deliver a plate.
-7. **Story time** with a Prophet story each night. Try our [Islamic stories for kids](/blog/islamic-stories-for-kids/).
+7. **Story time** with a Prophet story each night. Try our [Islamic stories for kids](/blogs/islamic-stories-for-kids/).
 8. **A Ramadan journal** to draw or write one thing they are thankful for each day.
 9. **A "dua jar"** where children write duas to make before iftar.
 10. **Pray Maghrib together** right after breaking the fast.

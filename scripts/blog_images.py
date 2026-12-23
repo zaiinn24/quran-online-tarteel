@@ -7,7 +7,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "blog", "img")
+OUT = os.path.join(ROOT, "blogs", "img")
 FONTS = "file://" + os.path.join(ROOT, "assets", "fonts")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_blog import load_posts, CAT, LEGACY  # noqa

@@ -79,7 +79,7 @@ Your child reads the Quran fluently from the mushaf, knows basic Tajweed, can si
 
 ### Is it too late for adults?
 
-No. Many adults, including mothers, memorise the Quran or large parts of it. The pace is slower, but the reward is the same. See [how to memorise the Quran](/blog/how-to-memorize-quran/) for an adult timetable.
+No. Many adults, including mothers, memorise the Quran or large parts of it. The pace is slower, but the reward is the same. See [how to memorise the Quran](/blogs/how-to-memorize-quran/) for an adult timetable.
 
 :::cta Start Hifz with a female hafizah | Our Hifz teachers plan sabaq, sabqi and manzil for your child and send parents regular updates. | Book 2 Free Classes | /free-trial/
 :::
@@ -94,7 +94,7 @@ Full-time Hifz students in a madrasa may memorise one to two pages a day and fin
 
 ### Start with Juz Amma
 
-Many families begin with the 30th juz, which is short surahs used in daily salah. Our [Juz Amma memorisation](/juz-amma-memorization-online/) course and the list of [short surahs for kids](/blog/short-surahs-for-kids/) are a good first step.
+Many families begin with the 30th juz, which is short surahs used in daily salah. Our [Juz Amma memorisation](/juz-amma-memorization-online/) course and the list of [short surahs for kids](/blogs/short-surahs-for-kids/) are a good first step.
 
 ## Preparing for a Successful Hifz Journey
 
@@ -102,11 +102,11 @@ A few decisions at the start make the journey smoother.
 
 ### Tajweed first
 
-Memorising with mistakes means memorising the mistakes. Make sure reading and [Tajweed](/blog/what-is-tajweed/) are solid, through our [online Tajweed classes](/online-tajweed-classes/) if needed.
+Memorising with mistakes means memorising the mistakes. Make sure reading and [Tajweed](/blogs/what-is-tajweed/) are solid, through our [online Tajweed classes](/online-tajweed-classes/) if needed.
 
 ### Family support
 
-Hifz needs a daily routine at home: a quiet time, a parent who listens to revision, and encouragement on hard days. Keep it joyful, never a punishment. Read [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/).
+Hifz needs a daily routine at home: a quiet time, a parent who listens to revision, and encouragement on hard days. Keep it joyful, never a punishment. Read [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/).
 
 ### A teacher who tracks revision
 

@@ -96,7 +96,7 @@ def main():
              "plans of 2 or 4 days a week, or weekends; 25–30 minute classes (Tafseer 45–60); fees from $40 a month; WhatsApp +92 334 5259952.", "",
              "## Courses"] + [f"- [{n}]({SITE}{u})" for n, u in COURSES] + ["", "## Fees and booking",
              f"- [Fees and plans]({SITE}fees/)", f"- [Book 2 free classes]({SITE}free-trial/)", f"- [FAQ and safeguarding]({SITE}faq/)",
-             f"- [About us]({SITE}about/)", f"- [Female Quran teachers]({SITE}female-quran-teachers/)", "", "## Countries"] + \
+             f"- [About us]({SITE}about-us/)", f"- [Female Quran teachers]({SITE}female-quran-teachers/)", "", "## Countries"] + \
             [f"- [Online Quran classes in {n}]({SITE}{u})" for u, n in COUNTRIES] + ["", "## Free resources",
              f"- [Duas & Azkar library: 188 authentic duas with English and Roman Urdu meaning]({SITE}duas-azkar/)",
              f"- [Free Noorani Qaida PDF (63 colour pages)]({SITE}downloads/noorani-qaida-quran-online-tarteel.pdf)",

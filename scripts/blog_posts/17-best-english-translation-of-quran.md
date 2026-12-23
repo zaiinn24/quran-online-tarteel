@@ -81,7 +81,7 @@ The best translation depends on who is reading and why.
 - **Teenagers** | The Clear Quran or Abdel Haleem keep them reading.
 - **Children** | A children's edition or simplified stories of the Quran, with a parent.
 - **Study circles** | Compare two translations side by side to see the range of meaning.
-- **Deeper study** | Pair any translation with Tafseer. See [Tafseer for beginners](/blog/tafseer-for-beginners/).
+- **Deeper study** | Pair any translation with Tafseer. See [Tafseer for beginners](/blogs/tafseer-for-beginners/).
 :::
 
 ### Read two side by side
@@ -108,7 +108,7 @@ Many of our students and families understand Urdu best. These Urdu translations 
 
 ### Choosing between Urdu and English
 
-Use the language you think in. Many bilingual families use English for children raised abroad and Urdu for parents. Read our guide on [learning Quran in Urdu, English or Arabic](/blog/learn-quran-in-urdu-english-arabic/).
+Use the language you think in. Many bilingual families use English for children raised abroad and Urdu for parents. Read our guide on [learning Quran in Urdu, English or Arabic](/blogs/learn-quran-in-urdu-english-arabic/).
 
 ### Reading Urdu translation with children
 

@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Step 8: real family reviews. Adds a (hidden until reviews exist) reviews section to the main pages, the review form on /contact/,
+"""Step 8: real family reviews. Adds a (hidden until reviews exist) reviews section to the main pages, the review form on /contact-us/,
 and loads assets/reviews.js. Safe to run again (idempotent)."""
 import os, re, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = ("blog", "duas-azkar", "resources", "privacy-policy", "terms", "contact", "assets", "data", "downloads", "functions", "scripts")
+SKIP_DIRS = ("blogs", "duas-azkar", "resources", "privacy-policy", "terms", "contact-us", "assets", "data", "downloads", "functions", "scripts")
 COURSES = ["Noorani Qaida", "Quran Reading (Nazra)", "Tajweed", "Hifz", "Translation and Tafseer", "Islamic Studies",
            "Juz Amma Memorisation", "Salah (Prayer) Lessons", "Daily Duas Course", "40 Hadith for Kids", "Classes for New Muslims"]
 COUNTRIES = ["United States", "United Kingdom", "Canada", "Australia", "UAE", "Saudi Arabia", "Pakistan", "Other"]
 
 
 def section(prefix, bg, limit=6, form_link=True):
-    btn = (f'<div class="rv-more"><a href="{prefix}contact/#review" class="btn btn-dark">Write a review</a></div>' if form_link else "")
+    btn = (f'<div class="rv-more"><a href="{prefix}contact-us/#review" class="btn btn-dark">Write a review</a></div>' if form_link else "")
     return (f'<!--REVIEWS--><section class="sec {bg} reviews-sec" data-reviews data-limit="{limit}" hidden><div class="container">'
             f'<div class="section-head"><span class="eyebrow">Family Reviews</span><h2>What Families Say About Us</h2><p class="rv-sum"></p></div>'
             f'<div class="rv-grid"></div>{btn}</div></section><!--/REVIEWS-->')
@@ -85,7 +85,7 @@ def main():
         s = add_script(s, prefix)
         open(f, "w").write(s)
         done.append(rel)
-    c = os.path.join(ROOT, "contact", "index.html")
+    c = os.path.join(ROOT, "contact-us", "index.html")
     s = open(c).read()
     s = re.sub(r"<!--REVIEWFORM-->.*?<!--/REVIEWFORM-->", "", s, flags=re.S)
     i = s.index('<section class="sec bg-white" id="faq"')

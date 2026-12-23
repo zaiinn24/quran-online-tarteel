@@ -70,13 +70,13 @@ You do not need to start with Surah Al-Baqarah. Start with what you recite every
 1. **Al-Fatiha first.** Learn its meaning word by word and its tafseer. You recite it at least 17 times a day.
 2. **The short surahs you pray with,** such as Al-Ikhlas, Al-Falaq, An-Nas and Al-Asr.
 3. **The rest of Juz Amma,** a surah a week.
-4. **Surahs with weekly or nightly practice,** like [Surah Al-Kahf](/blog/surah-al-kahf-on-friday/) and [Surah Al-Mulk](/blog/surah-al-mulk-benefits/).
+4. **Surahs with weekly or nightly practice,** like [Surah Al-Kahf](/blogs/surah-al-kahf-on-friday/) and [Surah Al-Mulk](/blogs/surah-al-mulk-benefits/).
 5. **Then longer surahs,** with a teacher or study circle.
 :::
 
 ### Read with a translation first
 
-Before the tafseer, read the verses in a good translation. Our guide to the [best English translation of the Quran](/blog/best-english-translation-of-quran/) helps you choose.
+Before the tafseer, read the verses in a good translation. Our guide to the [best English translation of the Quran](/blogs/best-english-translation-of-quran/) helps you choose.
 
 ### Keep a reflection notebook
 
@@ -107,7 +107,7 @@ Children can learn tafseer too, in a simpler form.
 
 ### Stories and simple lessons
 
-Start with the stories of the Prophets and the meaning of short surahs. See our [Islamic stories for kids](/blog/islamic-stories-for-kids/).
+Start with the stories of the Prophets and the meaning of short surahs. See our [Islamic stories for kids](/blogs/islamic-stories-for-kids/).
 
 ### Age-appropriate depth
 

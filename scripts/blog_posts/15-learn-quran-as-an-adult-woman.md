@@ -32,7 +32,7 @@ Children memorise sounds quickly. Adults understand rules, plan their practice a
 
 ### A double reward for effort
 
-The Prophet, peace be upon him, said the one who recites the Quran and stumbles over it, finding it difficult, has two rewards (Sahih al-Bukhari 4937, Sahih Muslim 798). Every hard minute counts. Read more [benefits of reciting the Quran](/blog/benefits-of-reciting-quran/).
+The Prophet, peace be upon him, said the one who recites the Quran and stumbles over it, finding it difficult, has two rewards (Sahih al-Bukhari 4937, Sahih Muslim 798). Every hard minute counts. Read more [benefits of reciting the Quran](/blogs/benefits-of-reciting-quran/).
 
 ## Find Your Starting Level
 
@@ -67,7 +67,7 @@ Two 30 minute classes a week plus ten minutes of daily practice works for most b
 
 ### Learn alongside your children
 
-Some mothers book a class right after their child's class, or sit in on it. Teaching your children what you learn doubles the benefit. See [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/).
+Some mothers book a class right after their child's class, or sit in on it. Teaching your children what you learn doubles the benefit. See [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/).
 
 :::cta A female teacher for sisters | Live one to one classes for women, at your pace and your time, in English, Urdu or Arabic. | Book 2 Free Classes | /free-trial/
 :::
@@ -78,7 +78,7 @@ Many adult women feel embarrassed to read aloud badly. This feeling is very comm
 
 ### Why a female teacher helps
 
-With another woman, many sisters feel free to recite, make mistakes and ask anything. All our teachers are female. Meet them on our [female Quran teachers](/female-quran-teachers/) page, or read [how to choose a female Quran teacher](/blog/how-to-choose-a-female-quran-teacher/).
+With another woman, many sisters feel free to recite, make mistakes and ask anything. All our teachers are female. Meet them on our [female Quran teachers](/female-quran-teachers/) page, or read [how to choose a female Quran teacher](/blogs/how-to-choose-a-female-quran-teacher/).
 
 ### Your camera, your choice
 
@@ -93,7 +93,7 @@ Finishing the Qaida, reading your first full page, reciting Al-Fatiha with corre
 This is an example for a sister starting from zero with two to three classes a week.
 
 :::steps
-1. **Month 1:** Arabic letters, their sounds and shapes. See the [Arabic alphabet guide](/blog/arabic-alphabet/).
+1. **Month 1:** Arabic letters, their sounds and shapes. See the [Arabic alphabet guide](/blogs/arabic-alphabet/).
 2. **Month 2:** harakat, joining letters and short words.
 3. **Month 3:** sukoon, shaddah, tanween and the first Tajweed basics.
 4. **Month 4:** finishing the Qaida and reading Juz Amma slowly.
@@ -103,11 +103,11 @@ This is an example for a sister starting from zero with two to three classes a w
 
 ### What progress really looks like
 
-Some months feel fast, others slow. If you keep the routine, you will be reading the Quran within months. Read [how long it takes to learn the Quran](/blog/how-long-does-it-take-to-learn-quran/) for realistic timelines.
+Some months feel fast, others slow. If you keep the routine, you will be reading the Quran within months. Read [how long it takes to learn the Quran](/blogs/how-long-does-it-take-to-learn-quran/) for realistic timelines.
 
 ### Adding meaning
 
-Once you read comfortably, add word by word meaning. Understanding what you recite in salah changes how prayer feels. Start with [Tafseer for beginners](/blog/tafseer-for-beginners/).
+Once you read comfortably, add word by word meaning. Understanding what you recite in salah changes how prayer feels. Start with [Tafseer for beginners](/blogs/tafseer-for-beginners/).
 
 :::faq
 Q: Can an adult woman learn to read the Quran from scratch?

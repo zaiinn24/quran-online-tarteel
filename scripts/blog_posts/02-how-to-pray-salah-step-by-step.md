@@ -28,7 +28,7 @@ A prayer is only valid when certain conditions are met before you begin. These a
 
 ### Purity (taharah)
 
-You need wudu, and if you are in a state that requires a full bath (ghusl), you must take it first. Your body, clothes and the place you pray on should be clean. If you are not sure how to make wudu, read our guide on [how to perform wudu step by step](/blog/how-to-perform-wudu/), and learn the [wudu dua](/duas-azkar/wudu-and-masjid-duas/) said afterwards.
+You need wudu, and if you are in a state that requires a full bath (ghusl), you must take it first. Your body, clothes and the place you pray on should be clean. If you are not sure how to make wudu, read our guide on [how to perform wudu step by step](/blogs/how-to-perform-wudu/), and learn the [wudu dua](/duas-azkar/wudu-and-masjid-duas/) said afterwards.
 
 ### Covering, direction and time
 
@@ -52,7 +52,7 @@ Every prayer has a number of fard (obligatory) rakats. The table below shows the
 
 ### Sunnah and Witr
 
-Alongside the fard prayers, the Prophet, peace be upon him, regularly prayed extra sunnah rakats, and Witr is prayed after Isha. We explain these in detail in our guide to [sunnah prayers](/blog/sunnah-prayers/).
+Alongside the fard prayers, the Prophet, peace be upon him, regularly prayed extra sunnah rakats, and Witr is prayed after Isha. We explain these in detail in our guide to [sunnah prayers](/blogs/sunnah-prayers/).
 
 ### Praying in congregation
 
@@ -99,7 +99,7 @@ Each position needs a moment of stillness (tuma'ninah). The Prophet, peace be up
 
 ### Mispronouncing Al-Fatiha
 
-Changing a letter can change a meaning. Common errors are mixing up the heavy and light letters, such as ص and س, or ح and ه. Learning the basics of [Tajweed](/blog/what-is-tajweed/) solves most of these.
+Changing a letter can change a meaning. Common errors are mixing up the heavy and light letters, such as ص and س, or ح and ه. Learning the basics of [Tajweed](/blogs/what-is-tajweed/) solves most of these.
 
 ### Forgetting the order
 
@@ -118,7 +118,7 @@ Pray next to your child so they copy you. Put a rakat chart on the wall. Let the
 
 ### One prayer at a time
 
-Start with one prayer a day, usually Maghrib or Isha when the family is home, then add the others. Praise effort, not perfection. For more ideas, see [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/) and our [daily duas for kids](/duas-azkar/daily-duas-for-kids/).
+Start with one prayer a day, usually Maghrib or Isha when the family is home, then add the others. Praise effort, not perfection. For more ideas, see [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/) and our [daily duas for kids](/duas-azkar/daily-duas-for-kids/).
 
 ### Words they should learn
 

@@ -58,7 +58,7 @@ Once the Qaida is complete, the student opens the Quran itself. Most teachers st
 
 ### Stage 3: Tajweed
 
-Tajweed is the set of rules that make recitation sound the way it was revealed. Basic Tajweed is taught alongside reading, then studied properly as its own course. Read [what Tajweed is and why it matters](/blog/what-is-tajweed/) or jump to our [Tajweed rules for beginners](/resources/tajweed-rules/).
+Tajweed is the set of rules that make recitation sound the way it was revealed. Basic Tajweed is taught alongside reading, then studied properly as its own course. Read [what Tajweed is and why it matters](/blogs/what-is-tajweed/) or jump to our [Tajweed rules for beginners](/resources/tajweed-rules/).
 
 ### Stage 4 and 5: Memorisation and meaning
 
@@ -77,7 +77,7 @@ Not every online class is equal. These are the signs of a class that will actual
 
 ### Teacher gender and comfort
 
-Many sisters and parents of daughters prefer a female teacher. At Quran Online Tarteel every teacher is female, for children and for women. Read more about our [female Quran teachers](/female-quran-teachers/) or see [how to choose a female Quran teacher online](/blog/how-to-choose-a-female-quran-teacher/).
+Many sisters and parents of daughters prefer a female teacher. At Quran Online Tarteel every teacher is female, for children and for women. Read more about our [female Quran teachers](/female-quran-teachers/) or see [how to choose a female Quran teacher online](/blogs/how-to-choose-a-female-quran-teacher/).
 
 ### Language of teaching
 
@@ -132,7 +132,7 @@ A good academy offers slots that fit your evening, not just its own day. We teac
 
 ### Fees
 
-Fees depend on the course and the number of days per week. Ask for the price in your own currency and check there are no joining fees or long contracts. Our [online Quran classes fees](/fees/) are listed openly for every country. If you are comparing academies, our guide to the [best online Quran classes](/blog/best-online-quran-classes/) lists what to check.
+Fees depend on the course and the number of days per week. Ask for the price in your own currency and check there are no joining fees or long contracts. Our [online Quran classes fees](/fees/) are listed openly for every country. If you are comparing academies, our guide to the [best online Quran classes](/blogs/best-online-quran-classes/) lists what to check.
 
 :::faq
 Q: Can I learn the Quran online on my own without a teacher?

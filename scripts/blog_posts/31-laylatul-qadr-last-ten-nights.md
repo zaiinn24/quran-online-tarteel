@@ -71,7 +71,7 @@ dua: In the last ten nights (Laylatul Qadr)
 
 ### Say it often
 
-Repeat it throughout the night, in sujood, between prayers and before suhoor. Add your own duas in any language. Read [what dua is and how to make it](/blog/what-is-dua/) for the etiquette.
+Repeat it throughout the night, in sujood, between prayers and before suhoor. Add your own duas in any language. Read [what dua is and how to make it](/blogs/what-is-dua/) for the etiquette.
 
 ### More duas for these nights
 
@@ -90,7 +90,7 @@ He would also spend the last ten days in i'tikaf, staying in the mosque for wors
 
 ### Waking the family
 
-Involve your children: let older ones stay up for part of the night, pray two rakats with you and make dua. See [how to prepare kids for Ramadan](/blog/prepare-kids-for-ramadan/).
+Involve your children: let older ones stay up for part of the night, pray two rakats with you and make dua. See [how to prepare kids for Ramadan](/blogs/prepare-kids-for-ramadan/).
 
 ## A Simple Plan for Each of the Last Ten Nights
 
@@ -99,8 +99,8 @@ You do not need to stay up all night to benefit. Choose a plan you can keep for 
 :::steps
 1. **After Maghrib:** break your fast, pray Maghrib and make dua before eating much.
 2. **Isha and Taraweeh:** pray in congregation or at home.
-3. **Quran:** read your daily portion from the [Ramadan Quran plan](/blog/ramadan-quran-plan/), or Surah Al-Qadr with its meaning.
-4. **Dhikr:** SubhanAllah, Alhamdulillah, Allahu Akbar and La ilaha illallah, as in [what dhikr is](/blog/what-is-dhikr/).
+3. **Quran:** read your daily portion from the [Ramadan Quran plan](/blogs/ramadan-quran-plan/), or Surah Al-Qadr with its meaning.
+4. **Dhikr:** SubhanAllah, Alhamdulillah, Allahu Akbar and La ilaha illallah, as in [what dhikr is](/blogs/what-is-dhikr/).
 5. **Last third of the night:** two or more rakats of Tahajjud and long sujood with dua.
 6. **Before Fajr:** suhoor, istighfar and the Laylatul Qadr dua.
 :::

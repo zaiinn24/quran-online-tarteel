@@ -38,7 +38,7 @@ A count (harakah) is the length of one short vowel. Teachers often measure count
 
 ### Why madd matters
 
-Shortening a long vowel, or lengthening a short one, can change the meaning of a word. This is why madd mistakes can be clear mistakes, as explained in [what Tajweed is](/blog/what-is-tajweed/).
+Shortening a long vowel, or lengthening a short one, can change the meaning of a word. This is why madd mistakes can be clear mistakes, as explained in [what Tajweed is](/blogs/what-is-tajweed/).
 
 ## Natural Madd (Madd Tabi'i)
 
@@ -104,7 +104,7 @@ When you stop at the end of a verse such as <span class="ar">ٱلرَّحِيم�
 
 ### Spotting madd in the mushaf
 
-Most mushafs place a wavy line (~) over a madd letter when the madd is longer than 2 counts. In a [colour-coded Tajweed Quran](/blog/colour-coded-tajweed-quran/), madd lengths are shown in different shades.
+Most mushafs place a wavy line (~) over a madd letter when the madd is longer than 2 counts. In a [colour-coded Tajweed Quran](/blogs/colour-coded-tajweed-quran/), madd lengths are shown in different shades.
 
 ### Choose one length and keep it
 
@@ -128,7 +128,7 @@ Al-Fatiha contains natural madd, madd 'aarid at the verse ends and madd lazim in
 
 ### Learn madd with the other rules
 
-Madd works alongside [qalqalah](/blog/qalqalah-in-tajweed/) and the [noon sakinah rules](/blog/noon-sakinah-and-tanween-rules/). Our [Tajweed rules for beginners](/resources/tajweed-rules/) puts them all on one page.
+Madd works alongside [qalqalah](/blogs/qalqalah-in-tajweed/) and the [noon sakinah rules](/blogs/noon-sakinah-and-tanween-rules/). Our [Tajweed rules for beginners](/resources/tajweed-rules/) puts them all on one page.
 
 :::faq
 Q: What is madd in Tajweed?

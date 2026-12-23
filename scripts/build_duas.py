@@ -210,7 +210,7 @@ def build_hub():
             f'<div class="lib-stats"><span><b>{sum(len(PAGES[o]["items"]) for o in ORDER)}</b> duas</span><span><b>{len(ORDER)}</b> topics</span><span><b>100%</b> Quran &amp; authentic Sunnah</span><span><b>Free</b> for every family</span></div></div></div></section>')
     body = (f'<section class="sec bg-cream lib-sec"><div class="container"><div class="lib-bar"><div class="lib-search"><input type="search" id="libq" placeholder="Search duas, e.g. sleeping, anxiety, iftar" aria-label="Search the library"></div>'
             f'<div class="lib-tabs" role="group" aria-label="Filter by topic">{tabs}</div></div>'
-            f'<div class="lib-grid">{cards}</div><p class="lib-empty" hidden>No matches. Try another word, or <a href="../contact/" class="in-link">ask us</a> for a dua.</p>'
+            f'<div class="lib-grid">{cards}</div><p class="lib-empty" hidden>No matches. Try another word, or <a href="../contact-us/" class="in-link">ask us</a> for a dua.</p>'
             f'<div class="dua-learn" style="margin-top:34px"><div><h3>Learn duas and Quran with a female teacher</h3><p>Correct pronunciation and meaning in live one-to-one lessons for kids and women.</p></div>'
             f'<div class="acts"><a href="../online-duas-course/" class="btn btn-gold">Online Duas Course</a><a href="../free-trial/" class="btn btn-ghost" style="color:#e2c47e;border-color:#e2c47e">Book 2 Free Classes</a></div></div>'
             f'</div></section>')

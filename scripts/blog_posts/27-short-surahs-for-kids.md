@@ -66,7 +66,7 @@ For children aged about 4 to 9, one short surah a week is a good pace. Longer su
 
 ### Revise old surahs every day
 
-Each day, recite one or two older surahs too. Children forget quickly without revision, as explained in [how to memorise the Quran](/blog/how-to-memorize-quran/).
+Each day, recite one or two older surahs too. Children forget quickly without revision, as explained in [how to memorise the Quran](/blogs/how-to-memorize-quran/).
 
 ### Keep a surah chart
 
@@ -90,11 +90,11 @@ Small habits keep memorisation joyful.
 
 ### Link to stories
 
-Many short surahs have stories. Al-Fil tells of the year of the elephant, Al-Masad of Abu Lahab. Children remember surahs better when they know the story. Try our [Islamic stories for kids](/blog/islamic-stories-for-kids/).
+Many short surahs have stories. Al-Fil tells of the year of the elephant, Al-Masad of Abu Lahab. Children remember surahs better when they know the story. Try our [Islamic stories for kids](/blogs/islamic-stories-for-kids/).
 
 ### Keep it gentle
 
-Never use memorisation as a punishment. Read [how to teach Quran to kids at home](/blog/how-to-teach-quran-to-kids-at-home/) for more ideas.
+Never use memorisation as a punishment. Read [how to teach Quran to kids at home](/blogs/how-to-teach-quran-to-kids-at-home/) for more ideas.
 
 ## After the First 14 Surahs
 
@@ -106,7 +106,7 @@ The 30th juz has 37 surahs. Most children complete it in one to two years. Our [
 
 ### Next steps
 
-After Juz Amma, many families add [Surah Al-Mulk](/blog/surah-al-mulk-benefits/), then decide whether to start full Hifz. Read [what Hifz is and the best age to start](/blog/what-is-hifz/) and see our [online Hifz program](/online-hifz-program/).
+After Juz Amma, many families add [Surah Al-Mulk](/blogs/surah-al-mulk-benefits/), then decide whether to start full Hifz. Read [what Hifz is and the best age to start](/blogs/what-is-hifz/) and see our [online Hifz program](/online-hifz-program/).
 
 :::faq
 Q: Which surah should kids memorize first?

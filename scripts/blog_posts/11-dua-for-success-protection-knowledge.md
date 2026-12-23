@@ -135,7 +135,7 @@ For worry and stress, see our collection of [duas for anxiety](/duas-azkar/duas-
 
 ### Make your own dua too
 
-Alongside these, ask Allah in your own words for your exact need. Read [what dua is and how to make it](/blog/what-is-dua/) for the etiquette.
+Alongside these, ask Allah in your own words for your exact need. Read [what dua is and how to make it](/blogs/what-is-dua/) for the etiquette.
 
 ### Effort and tawakkul
 

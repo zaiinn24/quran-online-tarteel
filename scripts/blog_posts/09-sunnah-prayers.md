@@ -101,11 +101,11 @@ Prayed after sunrise until just before Dhuhr, at least 2 rakats. The Prophet, pe
 
 ### Tahajjud (night prayer)
 
-Prayed after Isha and some sleep, before Fajr, in sets of two. The best prayer after the fard is the night prayer (Sahih Muslim 1163). The last third of the night is also a special time for [dua](/blog/what-is-dua/).
+Prayed after Isha and some sleep, before Fajr, in sets of two. The best prayer after the fard is the night prayer (Sahih Muslim 1163). The last third of the night is also a special time for [dua](/blogs/what-is-dua/).
 
 ### Tahiyyat al-Masjid and after wudu
 
-When you enter a mosque, pray 2 rakats before sitting (Sahih al-Bukhari 444). Two rakats after wudu are also recommended. See [how to perform wudu](/blog/how-to-perform-wudu/).
+When you enter a mosque, pray 2 rakats before sitting (Sahih al-Bukhari 444). Two rakats after wudu are also recommended. See [how to perform wudu](/blogs/how-to-perform-wudu/).
 
 ## Helping Children Learn the Sunnah Prayers
 

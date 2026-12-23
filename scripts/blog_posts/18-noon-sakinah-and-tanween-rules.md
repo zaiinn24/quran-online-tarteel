@@ -36,7 +36,7 @@ The doubled vowel at the end of a noun: fathatain ( ً ), kasratain ( ٍ ) or da
 
 ### Why they matter
 
-Getting these rules wrong does not usually change the meaning, but it is one of the clearest marks of recitation without Tajweed. Read [what Tajweed is](/blog/what-is-tajweed/) for the difference between clear and hidden mistakes.
+Getting these rules wrong does not usually change the meaning, but it is one of the clearest marks of recitation without Tajweed. Read [what Tajweed is](/blogs/what-is-tajweed/) for the difference between clear and hidden mistakes.
 
 ## The Four Rules at a Glance
 
@@ -111,7 +111,7 @@ Before heavy letters (ص ض ط ظ ق), the ghunnah sounds deeper, as in <span cl
 
 ### Practise with Surah Al-Falaq
 
-Surah Al-Falaq contains Ikhfa several times in <span class="ar">مِن شَرِّ</span>. Recite it slowly, holding each ghunnah for two counts. Colour-coded mushafs mark Ikhfa clearly; see our guide to the [colour-coded Tajweed Quran](/blog/colour-coded-tajweed-quran/).
+Surah Al-Falaq contains Ikhfa several times in <span class="ar">مِن شَرِّ</span>. Recite it slowly, holding each ghunnah for two counts. Colour-coded mushafs mark Ikhfa clearly; see our guide to the [colour-coded Tajweed Quran](/blogs/colour-coded-tajweed-quran/).
 
 ## How to Master These Rules
 
@@ -122,12 +122,12 @@ Knowing the chart is not the same as reciting correctly. Practise in this order.
 2. **Spot the rules** on one page of Juz Amma with a pencil.
 3. **Recite slowly** that page, applying each rule.
 4. **Recite to a teacher** who checks your ghunnah length and your Ikhfa.
-5. **Move to meem sakinah**, which has three similar rules, then [qalqalah](/blog/qalqalah-in-tajweed/) and [madd](/blog/madd-in-tajweed/).
+5. **Move to meem sakinah**, which has three similar rules, then [qalqalah](/blogs/qalqalah-in-tajweed/) and [madd](/blogs/madd-in-tajweed/).
 :::
 
 ### Getting the sound right
 
-Ikhfa and Iqlab are about sound, which is learned by ear. Our [online Tajweed classes](/online-tajweed-classes/) focus on exactly this, and our [Tajweed rules for beginners](/resources/tajweed-rules/) gives you the whole system on one page. Correct letter articulation comes first, explained in [makharij al-huroof](/blog/makharij-al-huroof/).
+Ikhfa and Iqlab are about sound, which is learned by ear. Our [online Tajweed classes](/online-tajweed-classes/) focus on exactly this, and our [Tajweed rules for beginners](/resources/tajweed-rules/) gives you the whole system on one page. Correct letter articulation comes first, explained in [makharij al-huroof](/blogs/makharij-al-huroof/).
 
 ### Move on to meem sakinah
 
