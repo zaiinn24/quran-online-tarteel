@@ -1,0 +1,60 @@
+/* Hifz: night sky. 30 juz as a ring of stars, constellations, crescent, dawn sections, engraved Cinzel headings. */
+@font-face{font-family:"Cinzel";font-weight:600;font-display:swap;src:url("../fonts/cinzel-latin-600-normal.woff2") format("woff2")}
+body.sk-night{--sk-h:"Cinzel",var(--serif);--sk-hw:600;--sk-htrack:.02em;--sk-hsize:clamp(24px,2.6vw,36px);
+--sk-card:rgba(255,255,255,.045);--sk-card-b:1px solid rgba(226,196,126,.3);--sk-r:18px;--sk-shadow:0 0 0 1px rgba(226,196,126,.05),0 24px 40px -28px rgba(0,0,0,.9);
+--sk-feat:#e2c47e;--sk-feat-c:#14110c;--sk-btn:#e2c47e;--sk-btn-c:#14110c;--sk-btn-r:999px;--sk-btn-sh:0 0 22px -4px rgba(226,196,126,.7);
+--sk-node:#14110c;--sk-node-c:#ffe9a8;--sk-node-r:50%;--sk-sec1:#0f0e0b;--sk-sec2:#f6ecd5;--sk-eyebrow-c:#e2c47e;
+--hz-stars:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='320'%3E%3Cg fill='%23f3dc9c'%3E%3Ccircle cx='20' cy='30' r='1.2'/%3E%3Ccircle cx='80' cy='140' r='.9'/%3E%3Ccircle cx='150' cy='60' r='1.6'/%3E%3Ccircle cx='210' cy='250' r='1'/%3E%3Ccircle cx='260' cy='110' r='.8'/%3E%3Ccircle cx='330' cy='40' r='1.3'/%3E%3Ccircle cx='390' cy='200' r='1'/%3E%3Ccircle cx='60' cy='290' r='1.4'/%3E%3Ccircle cx='300' cy='300' r='.9'/%3E%3Ccircle cx='120' cy='210' r='.7'/%3E%3Ccircle cx='360' cy='130' r='.7'/%3E%3C/g%3E%3Cg stroke='%23e2c47e' stroke-width='.6' opacity='.45' fill='none'%3E%3Cpath d='M150 60L260 110L330 40M260 110L390 200'/%3E%3C/g%3E%3C/svg%3E");
+--hz-dawn:linear-gradient(180deg,#f6ecd5 0%,#fbf4e3 60%,#f3dfb4 100%)}
+body.sk-night main .eyebrow{font-family:"Cinzel",serif;font-size:13px;letter-spacing:.3em;font-weight:600}
+body.sk-night main .eyebrow::before,body.sk-night main .eyebrow::after{width:10px;height:10px;background:#e2c47e;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:1}
+/* night sections (cream / white) and dawn sections (cream-2) */
+body.sk-night .sec.bg-cream,body.sk-night .sec.bg-white{background-image:var(--hz-stars),radial-gradient(ellipse at 80% 0%,rgba(199,155,69,.18),transparent 55%);background-size:420px 320px,100% 100%;color:#e9e0cd}
+body.sk-night .sec.bg-cream h2,body.sk-night .sec.bg-white h2,body.sk-night .sec.bg-cream h3,body.sk-night .sec.bg-white h3,body.sk-night .sec.bg-cream .lay-ttl,body.sk-night .sec.bg-white .lay-ttl,body.sk-night .sec.bg-cream .lay-main,body.sk-night .sec.bg-white .lay-main,body.sk-night .sec.bg-cream .pl-head{color:#fbf3df}
+body.sk-night .sec.bg-cream p,body.sk-night .sec.bg-white p,body.sk-night .sec.bg-cream .lf,body.sk-night .sec.bg-white .lf,body.sk-night .sec.bg-cream li,body.sk-night .sec.bg-white li{color:#cfc4ad}
+body.sk-night .sec.bg-cream .in-link,body.sk-night .sec.bg-white .in-link{color:#e2c47e}
+body.sk-night .sec.bg-cream .lk,body.sk-night .sec.bg-white .lk{color:#e2c47e}
+body.sk-night .sec.bg-cream-2{background-image:var(--hz-dawn)!important;color:#2b251c}
+body.sk-night .sec.bg-cream-2::before{content:"";position:absolute;z-index:0;left:50%;bottom:-160px;width:520px;height:320px;margin-left:-260px;border-radius:50% 50% 0 0;background:radial-gradient(circle at 50% 100%,rgba(226,170,80,.45),transparent 70%)}
+body.sk-night .sec.bg-cream-2 .cy-card,body.sk-night .sec.bg-cream-2 .fcard,body.sk-night .sec.bg-cream-2 .fee-card,body.sk-night .sec.bg-cream-2 .tl-card,body.sk-night .sec.bg-cream-2 .pl-card{background:#fffaf0!important;border-color:rgba(199,155,69,.45)!important;box-shadow:0 22px 34px -26px rgba(120,80,20,.5)!important}
+body.sk-night .cy-ring{box-shadow:0 0 0 8px #f6ecd5,0 0 30px rgba(226,196,126,.6)!important}
+body.sk-night .tl-badge{box-shadow:0 0 18px rgba(226,196,126,.45)}
+body.sk-night .rv-card .rv-body,body.sk-night .rv-card .rv-who b{color:#e9e0cd}
+body.sk-night .lb-card h3{color:#fbf3df}
+body.sk-night .faq summary h3{color:#fbf3df!important}
+body.sk-night .faq .ans{color:#cfc4ad}
+body.sk-night .faq .pm{background:#e2c47e!important}
+body.sk-night .chip{background:rgba(255,255,255,.05)!important;color:#e9e0cd!important;border-color:rgba(226,196,126,.35)!important}
+body.sk-night .pl-bar{background:rgba(226,196,126,.2)!important}
+body.sk-night .note-box{background:rgba(255,255,255,.05)!important;color:#cfc4ad!important}
+/* photo: round moon window */
+body.sk-night .sk-photo{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 2px rgba(226,196,126,.6),0 0 0 14px rgba(226,196,126,.08),0 0 80px -10px rgba(226,196,126,.55)}
+body.sk-night .sk-photo img{height:100%;object-fit:cover}
+body.sk-night .sk-photo-m{border-radius:0;box-shadow:none;overflow:visible;aspect-ratio:auto}
+body.sk-night .sk-photo-m img{filter:drop-shadow(0 0 40px rgba(255,214,120,.55))}
+/* hero: 30 juz ring of stars */
+body.sk-night .sk-hero{background:#0b0a08!important;background-image:var(--hz-stars),radial-gradient(ellipse at 78% 30%,rgba(199,155,69,.25),transparent 55%)!important;background-size:420px 320px,100% 100%!important}
+body.sk-night .sk-hero h1{color:#fbf3df;font-size:clamp(26px,3vw,42px);line-height:1.18}
+body.sk-night .sk-hero h1 .gold{color:#ffe0a0!important;text-shadow:0 0 24px rgba(255,214,120,.45)}
+body.sk-night .sk-deco i:nth-child(1){right:-160px;top:-160px;width:620px;height:620px;border-radius:50%;background:repeating-conic-gradient(from -6deg,#f3dc9c 0 2deg,transparent 2deg 12deg);-webkit-mask:radial-gradient(circle,transparent 63%,#000 63.5%,#000 65.5%,transparent 66%);mask:radial-gradient(circle,transparent 63%,#000 63.5%,#000 65.5%,transparent 66%);opacity:.8;animation:hzTurn 120s linear infinite}
+body.sk-night .sk-deco i:nth-child(2){right:-60px;top:-60px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(226,196,126,.25)}
+body.sk-night .sk-deco i:nth-child(3){left:6%;top:50px;width:70px;height:70px;border-radius:50%;box-shadow:16px -6px 0 0 #f3dc9c;transform:rotate(-20deg);filter:drop-shadow(0 0 12px rgba(243,220,156,.6))}
+body.sk-night .sk-deco i:nth-child(4){left:40%;top:70px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px #fff,60px 120px 0 -1px #f3dc9c,-90px 260px 0 -1px #f3dc9c,140px 330px 0 0 #fff;animation:hzTw 3s ease-in-out infinite}
+@keyframes hzTurn{to{transform:rotate(360deg)}}
+@keyframes hzTw{50%{opacity:.3}}
+body.sk-night .sk-mascot{left:-200px;bottom:10px;width:230px;filter:drop-shadow(0 0 40px rgba(255,214,120,.5));animation:hzFloat 5s ease-in-out infinite}
+@keyframes hzFloat{50%{transform:translateY(-14px)}}
+body.sk-night .sk-hero .form-card{border-radius:22px!important;background:#fffaf0!important;border:0!important;box-shadow:0 0 0 1px rgba(226,196,126,.5),0 0 70px -20px rgba(226,196,126,.5),0 40px 70px -30px rgba(0,0,0,.95)!important}
+body.sk-night .sk-hero .form-card::before{display:none}
+body.sk-night .sk-hero .form-card>svg{display:none}
+body.sk-night .form-card h2{font-family:"Cinzel",serif!important;font-size:24px!important;letter-spacing:.02em}
+body.sk-night .cta-sec{background:#080706!important;background-image:var(--hz-stars)!important;background-size:420px 320px!important}
+body.sk-night .cta-sec::before{display:none}
+body.sk-night .cta-sec h2{font-family:"Cinzel",serif!important}
+body.sk-night .cta-sec .form-card{border-radius:22px!important}
+body.sk-night .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-night .sk-mascot{left:auto;right:-8px;top:-120px;bottom:auto;width:140px}body.sk-night .sk-deco i:nth-child(1){width:420px;height:420px;right:-200px}}
+@media (max-width:640px){body.sk-night .sk-mascot{top:-96px;width:110px}}
+@media (prefers-reduced-motion:reduce){body.sk-night .sk-deco i,body.sk-night .sk-mascot{animation:none}}
+body.sk-night .form-card h2,body.sk-night .form-card h3{color:#14110c!important}
+body.sk-night .fee-note{background:transparent!important}

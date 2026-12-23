@@ -1,0 +1,63 @@
+/* Quran Reading (Nazra): explorer's journey map. Parchment with contour lines, compass rose, dotted trails,
+   map-pin cards, Special Elite typewriter labels. */
+@font-face{font-family:"Special Elite";font-weight:400;font-display:swap;src:url("../fonts/special-elite-latin-400-normal.woff2") format("woff2")}
+body.sk-map{--sk-h:"Special Elite",var(--serif);--sk-hw:400;--sk-htrack:0;--sk-hsize:clamp(30px,3.6vw,48px);--sk-label:"Special Elite",var(--sans);
+--sk-card:#fbf3e0;--sk-card-b:1px solid #cdb68a;--sk-r:3px;--sk-shadow:2px 3px 0 rgba(120,90,40,.25),0 16px 26px -20px rgba(80,55,20,.55);
+--sk-feat:#5a4220;--sk-feat-c:#fbf3e0;--sk-btn:#8a3b23;--sk-btn-c:#fbf3e0;--sk-btn-r:3px;--sk-btn-sh:0 3px 0 #5e2716;
+--sk-node:#8a3b23;--sk-node-c:#fbf3e0;--sk-node-r:50% 50% 50% 0;--sk-sec1:#f2e6c9;--sk-sec2:#ead9b2;--sk-eyebrow-c:#8a3b23;
+--mp-contour:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='480' viewBox='0 0 600 480'%3E%3Cg fill='none' stroke='%23a3895a' stroke-width='1' opacity='.35'%3E%3Cpath d='M120 240c0-70 60-120 140-110s120 70 100 130-90 80-150 70-90-40-90-90z'/%3E%3Cpath d='M90 240c0-90 80-150 175-140s150 90 125 160-115 105-190 92-110-52-110-112z'/%3E%3Cpath d='M60 240c0-110 95-180 210-168s180 110 150 195-140 128-230 112S60 315 60 240z'/%3E%3Cpath d='M30 245c0-130 115-215 245-200s210 130 175 230-165 150-270 132S30 330 30 245z'/%3E%3Cpath d='M470 90c30-20 80-10 90 30s-30 60-70 50-50-55-20-80z'/%3E%3Cpath d='M450 85c40-35 110-20 125 35s-40 90-95 75-75-75-30-110z'/%3E%3C/g%3E%3C/svg%3E");
+--mp-paper:radial-gradient(ellipse at 10% 10%,rgba(160,110,50,.18),transparent 45%),radial-gradient(ellipse at 95% 90%,rgba(140,95,40,.2),transparent 50%),radial-gradient(ellipse at 60% 40%,rgba(255,250,235,.4),transparent 60%)}
+body.sk-map main .eyebrow{letter-spacing:.12em;font-size:13px}
+body.sk-map main .eyebrow::before{width:18px;height:18px;border-radius:50%;background:none;border:2px dashed #8a3b23;opacity:1}
+body.sk-map main .eyebrow::after{display:none}
+body.sk-map .sec{background-image:var(--mp-contour),var(--mp-paper);background-size:600px 480px,100% 100%,100% 100%,100% 100%;background-repeat:repeat,no-repeat,no-repeat,no-repeat}
+body.sk-map .sec::after{content:"";position:absolute;z-index:0;right:3%;top:30px;width:110px;height:110px;opacity:.35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%235a4220' stroke-width='1.2'%3E%3Ccircle cx='50' cy='50' r='44'/%3E%3Ccircle cx='50' cy='50' r='36' stroke-dasharray='2 3'/%3E%3C/g%3E%3Cpath d='M50 4L57 50L50 96L43 50Z' fill='%238a3b23'/%3E%3Cpath d='M4 50L50 43L96 50L50 57Z' fill='%235a4220'/%3E%3Ctext x='46' y='16' font-size='10' fill='%235a4220' font-family='serif'%3EN%3C/text%3E%3C/svg%3E") center/contain no-repeat}
+body.sk-map .sec:nth-of-type(odd)::after{right:auto;left:3%;top:auto;bottom:30px;transform:rotate(18deg)}
+/* trails between steps and path items */
+body.sk-map .steps::before{display:block!important;left:8%!important;right:8%!important;top:44px!important;height:0!important;border-top:3px dashed #8a3b23;background:none!important}
+body.sk-map .step{background:#fbf3e0!important;clip-path:polygon(0 3%,4% 0,30% 2%,55% 0,80% 2%,100% 0,98% 30%,100% 60%,98% 100%,70% 98%,40% 100%,10% 98%,0 100%,2% 60%)}
+body.sk-map .step-n::before{border-radius:50% 50% 50% 0!important;transform:rotate(-45deg)!important;inset:8px!important;border:0!important}
+body.sk-map .step-n span{font-family:"Special Elite",var(--serif)!important}
+body.sk-map .ch-card{border-top:6px solid #8a3b23!important}
+body.sk-map .fcard{padding-top:40px!important}
+body.sk-map .fcard::before{content:"";position:absolute!important;left:22px!important;top:-12px!important;width:24px!important;height:24px!important;border-radius:50% 50% 50% 0!important;transform:rotate(-45deg)!important;background:#8a3b23!important;box-shadow:inset 0 0 0 7px #8a3b23,inset 0 0 0 12px #fbf3e0!important;font-size:0!important;color:transparent!important}
+body.sk-map .lay-bento>.fcard:first-child::before{background:#e8c97a!important;box-shadow:inset 0 0 0 7px #e8c97a,inset 0 0 0 12px #5a4220!important}
+body.sk-map .lay-vs{background:#fbf3e0!important}
+body.sk-map .vs-head{background:#5a4220!important;color:#fbf3e0!important;font-family:"Special Elite",var(--serif)}
+body.sk-map .vs-row{border-color:#cdb68a!important}
+/* photo: pinned to the map */
+body.sk-map .sk-photo{padding:12px 12px 40px;background:#fbf3e0;box-shadow:0 20px 34px -20px rgba(80,55,20,.6);transform:rotate(2deg);position:relative}
+body.sk-map .sk-photo::before{content:"";position:absolute;z-index:2;left:50%;top:-10px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d0674a,#8a3b23);box-shadow:0 3px 4px rgba(0,0,0,.4)}
+body.sk-map .sk-photo-m{background:none;box-shadow:none;padding:0;transform:none}
+body.sk-map .sk-photo-m::before{display:none}
+/* hero: the map itself */
+body.sk-map .sk-hero{background:#ead9b2!important;background-image:var(--mp-contour),var(--mp-paper)!important;background-size:700px 560px,100% 100%,100% 100%,100% 100%!important;background-repeat:repeat,no-repeat,no-repeat,no-repeat!important;color:#3a2a14}
+body.sk-map .sk-hero .eyebrow{color:#8a3b23;font-family:"Special Elite",var(--sans);letter-spacing:.14em}
+body.sk-map .sk-hero h1{color:#3a2a14;font-size:clamp(34px,4vw,56px);line-height:1.12}
+body.sk-map .sk-hero h1 .gold{color:#8a3b23!important}
+body.sk-map .sk-hero .hero-lead{color:#4d3a20}
+body.sk-map .sk-hero .hero-points li{color:#3a2a14}
+body.sk-map .sk-hero .hero-points .tick{background:#8a3b23!important;color:#fbf3e0;border-radius:50% 50% 50% 0!important;transform:rotate(-45deg)}
+body.sk-map .sk-hero .hero-points .tick svg{transform:rotate(45deg)}
+body.sk-map .sk-hero .hero-price{border:1.5px dashed #8a3b23;color:#3a2a14;background:rgba(251,243,224,.6)}
+body.sk-map .sk-hero .hero-price .fee{color:#8a3b23}
+body.sk-map .sk-deco i:nth-child(1){left:-40px;bottom:-60px;width:520px;height:260px;border-top:3px dashed rgba(138,59,35,.55);border-radius:50% 50% 0 0;transform:rotate(-8deg)}
+body.sk-map .sk-deco i:nth-child(2){left:30%;top:28px;width:16px;height:16px;border-radius:50%;background:#8a3b23;box-shadow:0 0 0 5px rgba(138,59,35,.2)}
+body.sk-map .sk-deco i:nth-child(3){left:6%;top:60px;width:120px;height:120px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%235a4220' stroke-width='1.2'%3E%3Ccircle cx='50' cy='50' r='44'/%3E%3Ccircle cx='50' cy='50' r='36' stroke-dasharray='2 3'/%3E%3C/g%3E%3Cpath d='M50 4L57 50L50 96L43 50Z' fill='%238a3b23'/%3E%3Cpath d='M4 50L50 43L96 50L50 57Z' fill='%235a4220'/%3E%3C/svg%3E") center/contain no-repeat;animation:mpTurn 30s linear infinite}
+body.sk-map .sk-deco i:nth-child(4){right:44%;bottom:40px;font:400 22px/1 "Special Elite",serif;color:#8a3b23;opacity:.6;transform:rotate(-12deg)}
+body.sk-map .sk-deco i:nth-child(4)::before{content:"\2715"}
+@keyframes mpTurn{to{transform:rotate(360deg)}}
+body.sk-map .sk-mascot{left:-200px;bottom:-24px;width:230px;filter:drop-shadow(0 10px 8px rgba(80,55,20,.35))}
+body.sk-map .sk-hero .form-card{border-radius:3px!important;background:#fbf3e0!important;border:1px solid #cdb68a!important;box-shadow:0 30px 50px -30px rgba(80,55,20,.7)!important}
+body.sk-map .sk-hero .form-card::before{display:none}
+body.sk-map .sk-hero .form-card>svg{display:none}
+body.sk-map .form-card h2{font-family:"Special Elite",var(--serif)!important;font-weight:400}
+body.sk-map .cta-sec{background:#3a2a14!important;background-image:var(--mp-contour)!important;background-size:700px 560px!important}
+body.sk-map .cta-sec::before{display:none}
+body.sk-map .cta-sec h2{font-family:"Special Elite",var(--serif)!important;font-weight:400}
+body.sk-map .cta-sec h2 .gold{color:#e8c97a!important}
+body.sk-map .cta-sec .form-card{border-radius:3px!important}
+body.sk-map .cta-sec .form-card::before{display:none}
+@media (max-width:960px){body.sk-map .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-map .steps::before{display:none!important}}
+@media (max-width:640px){body.sk-map .sk-deco i:nth-child(3),body.sk-map .sk-deco i:nth-child(2){display:none}body.sk-map .sk-mascot{top:-92px;width:112px}body.sk-map .sec::after{width:70px;height:70px}}
+@media (prefers-reduced-motion:reduce){body.sk-map .sk-deco i{animation:none}}

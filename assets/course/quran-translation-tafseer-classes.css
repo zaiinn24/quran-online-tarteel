@@ -1,0 +1,70 @@
+/* Tafseer: a scholar's reference dictionary. EB Garamond, bible paper, headword entries, thumb-index tabs,
+   footnote numbers and margin rules. */
+@font-face{font-family:"EB Garamond";font-weight:400;font-display:swap;src:url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"EB Garamond";font-weight:600;font-display:swap;src:url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2")}
+body.sk-dict{--sk-h:"EB Garamond",Georgia,serif;--sk-hw:600;--sk-htrack:0;--sk-hsize:clamp(32px,3.6vw,50px);--sk-body:"EB Garamond",Georgia,serif;
+--sk-card:transparent;--sk-card-b:0;--sk-r:0;--sk-shadow:none;--sk-feat:#14110c;--sk-feat-c:#f6f1e4;
+--sk-btn:#14110c;--sk-btn-c:#f6f1e4;--sk-btn-r:2px;--sk-node:transparent;--sk-node-c:#7a1f1f;--sk-node-r:0;
+--sk-sec1:#f8f4ea;--sk-sec2:#f1ead9;--sk-eyebrow-c:#7a1f1f;
+--dc-paper:repeating-linear-gradient(0deg,rgba(0,0,0,.012) 0 1px,transparent 1px 3px),radial-gradient(ellipse at 50% 0,rgba(255,255,255,.6),transparent 60%)}
+body.sk-dict main{font-size:18px}
+body.sk-dict main p,body.sk-dict .lf,body.sk-dict .prose li{font-size:18px;line-height:1.7;color:#2b251c}
+body.sk-dict main .eyebrow{font-family:"EB Garamond",serif;font-variant:small-caps;text-transform:lowercase;letter-spacing:.14em;font-size:18px;font-weight:600}
+body.sk-dict main .eyebrow::before,body.sk-dict main .eyebrow::after{width:auto;height:auto;background:none;opacity:1;content:"\00A7";font-size:16px}
+body.sk-dict main .eyebrow::after{content:""}
+body.sk-dict .section-head{border-top:3px double #14110c;border-bottom:1px solid #14110c;padding:14px 0 16px}
+body.sk-dict .section-head h2{font-weight:600}
+body.sk-dict main h3{font-variant:small-caps;letter-spacing:.04em;font-size:24px}
+/* entries instead of cards */
+body.sk-dict .fcard,body.sk-dict .ti-card,body.sk-dict .step{border-bottom:1px solid rgba(20,17,12,.25)!important;padding:22px 6px 22px 0!important;text-align:left}
+body.sk-dict .fgrid,body.sk-dict .lay-tiles{gap:0 48px!important;column-rule:1px solid rgba(20,17,12,.2)}
+body.sk-dict .ti-card .ti-ar,body.sk-dict .fcard .ar-mark{position:static!important;display:inline-block!important;font-size:30px!important;color:#7a1f1f!important;margin-right:10px}
+body.sk-dict .lay-num>.fcard::before{color:#7a1f1f!important;font-family:"EB Garamond",serif!important;font-size:34px!important;font-weight:600}
+body.sk-dict .lay-books>.fcard{border:1px solid rgba(20,17,12,.3)!important;border-left:10px solid #7a1f1f!important;padding:22px 22px!important;background:#fbf8f0!important;box-shadow:0 14px 24px -22px rgba(0,0,0,.6)!important;margin-bottom:14px}
+body.sk-dict .lay-bento>.fcard:first-child{padding:30px!important;border:0!important}
+body.sk-dict .rv-card,body.sk-dict .lb-card,body.sk-dict .fee-card,body.sk-dict .faq,body.sk-dict .lay-vs{background:#fbf8f0!important;border:1px solid rgba(20,17,12,.22)!important;box-shadow:none!important}
+body.sk-dict .faq{border-width:0 0 1px 0!important;background:transparent!important}
+body.sk-dict .faq summary h3{font-variant:small-caps;font-size:21px!important}
+body.sk-dict .chip{border-radius:2px!important;background:transparent!important;border:0!important;border-bottom:1px solid #7a1f1f!important;font-family:"EB Garamond",serif!important;font-size:17px!important;padding:4px 2px!important}
+body.sk-dict .chip::before{display:none}
+/* page edge thumb index */
+body.sk-dict .sec{background-image:var(--dc-paper)}
+body.sk-dict .sec::after{content:attr(data-tab);position:absolute;z-index:2;right:0;top:80px;width:38px;padding:14px 0;text-align:center;background:#14110c;color:#f6f1e4;font:700 22px/1 var(--arabic);border-radius:8px 0 0 8px}
+body.sk-dict .sec:nth-of-type(6n+1)::after{content:"\0627";top:90px}
+body.sk-dict .sec:nth-of-type(6n+2)::after{content:"\062A";top:160px}
+body.sk-dict .sec:nth-of-type(6n+3)::after{content:"\062C";top:230px}
+body.sk-dict .sec:nth-of-type(6n+4)::after{content:"\0633";top:300px}
+body.sk-dict .sec:nth-of-type(6n+5)::after{content:"\0639";top:370px}
+body.sk-dict .sec:nth-of-type(6n)::after{content:"\0645";top:440px}
+body.sk-dict .sec::before{content:"";position:absolute;z-index:0;left:calc(50% - 600px);top:0;bottom:0;border-left:1px solid rgba(122,31,31,.22)}
+body.sk-dict .sk-photo{box-shadow:0 0 0 1px rgba(20,17,12,.35),12px 12px 0 -1px #f1ead9,12px 12px 0 0 rgba(20,17,12,.35)}
+body.sk-dict .sk-photo img{filter:sepia(.15) contrast(1.03)}
+body.sk-dict .sk-photo-m{box-shadow:none}
+body.sk-dict .sk-photo-m img{filter:none}
+/* hero: the title page of a reference book */
+body.sk-dict .sk-hero{background:#f8f4ea!important;background-image:var(--dc-paper)!important;color:#14110c;border-bottom:3px double #14110c}
+body.sk-dict .sk-hero h1{color:#14110c;font-size:clamp(36px,4.2vw,60px);line-height:1.08;font-weight:600}
+body.sk-dict .sk-hero h1 .gold{color:#7a1f1f!important;font-style:italic;font-weight:400}
+body.sk-dict .sk-hero .eyebrow{color:#7a1f1f}
+body.sk-dict .sk-hero .hero-lead{color:#2b251c;font-size:19px}
+body.sk-dict .sk-hero .hero-points li{color:#14110c;font-size:17px}
+body.sk-dict .sk-hero .hero-points .tick{background:transparent!important;border:1px solid #7a1f1f;color:#7a1f1f;border-radius:0!important}
+body.sk-dict .sk-hero .hero-price{border:0;border-top:1px solid #14110c;border-bottom:1px solid #14110c;border-radius:0;background:transparent;color:#14110c}
+body.sk-dict .sk-hero .hero-price .fee{color:#7a1f1f}
+body.sk-dict .sk-deco i:nth-child(1){left:4%;top:36px;font:700 120px/1 var(--arabic);color:rgba(122,31,31,.1)}
+body.sk-dict .sk-deco i:nth-child(1)::before{content:"\062A\064E\0641\0652\0633\0650\064A\0631"}
+body.sk-dict .sk-deco i:nth-child(2){right:0;top:60px;width:40px;height:420px;background:repeating-linear-gradient(180deg,#14110c 0 64px,#f8f4ea 64px 70px);border-radius:8px 0 0 8px;opacity:.9}
+body.sk-dict .sk-mascot{left:-190px;bottom:-14px;width:220px;filter:drop-shadow(0 12px 10px rgba(0,0,0,.2))}
+body.sk-dict .sk-hero .form-card{border-radius:2px!important;background:#fffdf7!important;border:1px solid rgba(20,17,12,.35)!important;box-shadow:10px 10px 0 -1px #f1ead9,10px 10px 0 0 rgba(20,17,12,.35)!important}
+body.sk-dict .sk-hero .form-card::before{display:none}
+body.sk-dict .sk-hero .form-card>svg{display:none}
+body.sk-dict .form-card h2{font-family:"EB Garamond",serif!important;font-variant:small-caps;font-size:30px!important}
+body.sk-dict .cta-sec{background:#1a1612!important;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 40px)!important}
+body.sk-dict .cta-sec::before{display:none}
+body.sk-dict .cta-sec h2{font-family:"EB Garamond",serif!important}
+body.sk-dict .cta-sec h2 .gold{color:#e2c47e!important;font-style:italic}
+body.sk-dict .cta-sec .form-card{border-radius:2px!important}
+body.sk-dict .cta-sec .form-card::before{display:none}
+@media (max-width:1240px){body.sk-dict .sec::before{display:none}}
+@media (max-width:960px){body.sk-dict .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-dict .sk-deco i:nth-child(2){display:none}}
+@media (max-width:640px){body.sk-dict .sk-mascot{top:-92px;width:110px}body.sk-dict .sec::after{width:28px;font-size:16px;padding:10px 0}body.sk-dict .sk-deco i:nth-child(1){font-size:70px}}
