@@ -54,3 +54,8 @@ body.sk-island .cta-sec .form-card{border-radius:32px!important}
 body.sk-island .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-island .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-island .sk-deco i:nth-child(2){display:none}body.sk-island .sk-deco i:nth-child(1){left:-90px;width:150px;height:195px}}
 @media (max-width:640px){body.sk-island .sk-mascot{top:-96px;width:112px}body.sk-island .sk-deco i:nth-child(3){width:150px;height:195px}}
+@media (max-width:640px){body.sk-island .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}
+body.sk-island .sk-deco i:nth-child(1){left:-110px;top:-70px}
+body.sk-island .sk-deco i:nth-child(2){left:10px;top:-95px}
+@media (max-width:1300px){body.sk-island .sk-deco i:nth-child(2){display:none}}
+@media (max-width:760px){body.sk-island .sec.bg-cream-2::after{right:-70px;top:-40px;width:100px;height:130px;opacity:.55}body.sk-island .sec.bg-cream-2::before{left:-60px;width:90px;height:117px;opacity:.5}body.sk-island .sk-deco i:nth-child(4){left:auto;right:150px;top:-30px;width:80px;height:80px}}

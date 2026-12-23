@@ -60,3 +60,4 @@ body.sk-fern .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-fern .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
 @media (max-width:640px){body.sk-fern .sk-mascot{top:-96px;width:112px}body.sk-fern .sk-deco i:nth-child(1){opacity:.25}body.sk-fern .fcard{transform:none!important}}
 @media (max-width:760px){body.sk-fern .sec.bg-cream-2::after,body.sk-fern .sec.bg-cream::after{opacity:.12}body.sk-fern .sk-deco i:nth-child(1),body.sk-fern .sk-deco i:nth-child(2),body.sk-fern .sk-deco i:nth-child(3){opacity:.14}}
+@media (max-width:640px){body.sk-fern .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}

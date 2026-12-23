@@ -47,3 +47,5 @@ body.sk-dunes .cta-sec .form-card{border-radius:24px!important}
 @media (max-width:960px){body.sk-dunes .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
 @media (max-width:640px){body.sk-dunes .sk-mascot{top:-96px;width:112px}body.sk-dunes .sk-hero{padding-bottom:130px!important}}
 @media (max-width:760px){body.sk-dunes .sk-hero{background:radial-gradient(circle,rgba(255,255,255,.7) 1.2px,transparent 1.7px) 20px 30px/150px 150px,linear-gradient(180deg,#0e0d24 0%,#1b1a3a 45%,#4a2f4f 72%,#c87a4a 92%)!important}}
+@media (max-width:640px){body.sk-dunes .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}
+@media (max-width:640px){body.sk-dunes .sk-deco i:nth-child(1){top:14px;right:auto;left:22px;width:56px;height:56px;box-shadow:14px -7px 0 0 #f6e7c3}}

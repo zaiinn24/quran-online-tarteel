@@ -1,13 +1,13 @@
-/* Bahrain: mother of pearl. Iridescent shimmer, floating pearls, deep sea navy, Italiana display type. */
-@font-face{font-family:"Italiana";font-weight:400;font-display:swap;src:url("../fonts/italiana-latin-400-normal.woff2") format("woff2")}
-body.sk-pearl{--sk-h:"Italiana",Georgia,serif;--sk-hw:400;--sk-htrack:.01em;--sk-hsize:clamp(34px,3.9vw,54px);
+/* Bahrain: mother of pearl. Iridescent shimmer, floating pearls, deep sea navy, Cormorant Garamond display type. */
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2")}@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2")}
+body.sk-pearl{--sk-h:"Cormorant Garamond",Georgia,serif;--sk-hw:600;--sk-htrack:.01em;--sk-hsize:clamp(34px,3.9vw,54px);
 --sk-card:#fff;--sk-card-b:1px solid transparent;--sk-r:26px;--sk-shadow:0 26px 44px -34px rgba(20,50,74,.55);
 --sk-feat:#14324a;--sk-feat-c:#f4f1ec;--sk-btn:#14324a;--sk-btn-c:#fff;--sk-btn-r:999px;
 --sk-node:#fff;--sk-node-c:#14324a;--sk-node-r:50%;--sk-sec1:#fbfaf7;--sk-sec2:#f3f1f7;--sk-eyebrow-c:#5d6f8a;
 --pl-iri:conic-gradient(from 200deg,#f3d9e6,#dcd6f2,#d3eef0,#f2e8d0,#f3d9e6);
 --pl-pearl:radial-gradient(circle at 35% 30%,#fff 0 18%,#f4eff4 32%,#d9d3e6 62%,#b9b3c9 74%,transparent 75%)}
-body.sk-pearl main h2,body.sk-pearl main h3{font-weight:400!important}
-body.sk-pearl main h3,body.sk-pearl .lay-ttl{font-size:23px!important;font-family:"Italiana",Georgia,serif!important}
+body.sk-pearl main h2,body.sk-pearl main h3{font-weight:600!important}
+body.sk-pearl main h3,body.sk-pearl .lay-ttl{font-size:23px!important;font-family:"Cormorant Garamond",Georgia,serif!important}
 body.sk-pearl main .eyebrow{font-weight:700;letter-spacing:.3em;font-size:11.5px}
 body.sk-pearl main .eyebrow::before{width:12px;height:12px;border-radius:50%;background:var(--pl-pearl);opacity:1}
 body.sk-pearl main .eyebrow::after{display:none}
@@ -15,7 +15,7 @@ body.sk-pearl .sec.bg-cream-2{background-image:radial-gradient(60% 80% at 10% 0%
 /* iridescent edges on the cards */
 body.sk-pearl .fcard,body.sk-pearl .cy-card,body.sk-pearl .ti-card,body.sk-pearl .step,body.sk-pearl .lp-card,body.sk-pearl .tl-card,body.sk-pearl .rv-card,body.sk-pearl .faq{background:linear-gradient(#fff,#fff) padding-box,var(--pl-iri) border-box!important;border:2px solid transparent!important}
 body.sk-pearl .faq{border-radius:22px!important}
-body.sk-pearl .faq summary h3{font-family:"Italiana",Georgia,serif!important;font-weight:400!important;font-size:21px!important}
+body.sk-pearl .faq summary h3{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:600!important;font-size:22px!important}
 body.sk-pearl .chip{border-radius:999px!important;background:linear-gradient(#fff,#fff) padding-box,var(--pl-iri) border-box!important;border:2px solid transparent!important}
 body.sk-pearl .step-n::before{background:var(--pl-pearl)!important;border:0!important;transform:none!important}
 /* photo: an oval like the inside of a shell */
@@ -42,12 +42,18 @@ body.sk-pearl .sk-mascot{left:-200px;bottom:-4px;width:220px;z-index:3}
 body.sk-pearl .sk-hero .form-card{border-radius:30px!important;background:linear-gradient(#fff,#fff) padding-box,var(--pl-iri) border-box!important;border:3px solid transparent!important;box-shadow:0 40px 70px -40px rgba(20,50,74,.6)!important}
 body.sk-pearl .sk-hero .form-card::before{display:none}
 body.sk-pearl .sk-hero .form-card>svg{display:none}
-body.sk-pearl .form-card h2{font-family:"Italiana",Georgia,serif!important;font-weight:400;color:#14324a!important;font-size:34px!important}
+body.sk-pearl .form-card h2{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:600;color:#14324a!important;font-size:34px!important}
 body.sk-pearl .cta-sec{background:radial-gradient(60% 80% at 90% 10%,rgba(138,106,168,.35),transparent 60%),radial-gradient(60% 80% at 10% 90%,rgba(58,143,160,.35),transparent 60%),#14324a!important}
 body.sk-pearl .cta-sec::before{content:"";position:absolute;left:6%;top:16%;width:60px;height:60px;border-radius:50%;background:var(--pl-pearl);box-shadow:none;opacity:.9}
-body.sk-pearl .cta-sec h2{font-family:"Italiana",Georgia,serif!important;font-weight:400;font-size:clamp(36px,4vw,56px)!important}
+body.sk-pearl .cta-sec h2{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:600;font-size:clamp(36px,4vw,56px)!important}
 body.sk-pearl .cta-sec h2 .gold{color:#e9d6f2!important;font-style:normal}
 body.sk-pearl .cta-sec .form-card{border-radius:30px!important}
 body.sk-pearl .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-pearl .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-pearl .sk-deco i:nth-child(n+3){display:none}}
 @media (max-width:640px){body.sk-pearl .sk-mascot{top:-96px;width:112px}body.sk-pearl .sk-hero h1{font-size:42px}}
+body.sk-pearl .sk-deco i:nth-child(2){left:4.5%;top:175px;width:28px;height:28px}
+body.sk-pearl .step-n{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:600!important;font-size:26px!important}
+@media (max-width:1300px){body.sk-pearl .sk-deco i:nth-child(2){display:none}body.sk-pearl .sk-deco i:nth-child(1){left:1%;top:30px}}
+@media (max-width:960px){body.sk-pearl .sk-deco i:nth-child(1){left:-28px;top:14px;width:56px;height:56px}body.sk-pearl .sk-deco i:nth-child(2){display:none}}
+body.sk-pearl main h1,body.sk-pearl main h2,body.sk-pearl main h3,body.sk-pearl .step-n,body.sk-pearl .form-card h2,body.sk-pearl .lay-ttl{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+@media (max-width:640px){body.sk-pearl .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}

@@ -55,3 +55,7 @@ body.sk-fort .cta-sec .form-card{border-radius:8px!important}
 body.sk-fort .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-fort .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-fort .sk-deco i:nth-child(5){display:none}}
 @media (max-width:640px){body.sk-fort .sk-mascot{top:-96px;width:112px}body.sk-fort .sk-hero{padding-bottom:120px!important}body.sk-fort .sk-deco i:nth-child(4){width:110px;height:165px}body.sk-fort .sk-deco i:nth-child(1){height:90px}body.sk-fort .sk-deco i:nth-child(2){bottom:90px}}
+@media (min-width:961px){body.sk-fort .sk-deco i:nth-child(4){left:-50px;bottom:110px;width:140px;height:210px}body.sk-fort .sk-deco i:nth-child(5){left:40px;bottom:112px;width:90px;height:135px}}
+@media (min-width:961px) and (max-width:1366px){body.sk-fort .sk-deco i:nth-child(5){display:none}body.sk-fort .sk-deco i:nth-child(4){left:-80px}}
+@media (max-width:760px){body.sk-fort .sec.bg-cream-2::after{display:none}}
+@media (max-width:640px){body.sk-fort .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}

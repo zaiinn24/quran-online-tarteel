@@ -54,3 +54,4 @@ body.sk-cabin .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-cabin .sk-deco i:nth-child(3){display:none}body.sk-cabin .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}}
 @media (max-width:640px){body.sk-cabin .sk-mascot{top:-96px;width:112px}}
 @media (max-width:760px){body.sk-cabin .sk-hero::before{opacity:.45}}
+@media (max-width:640px){body.sk-cabin .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}

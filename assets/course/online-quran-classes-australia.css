@@ -52,3 +52,4 @@ body.sk-beach .cta-sec .form-card{border-radius:28px!important}
 body.sk-beach .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-beach .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-beach .sk-hero .hero-text{padding:18px 16px}body.sk-beach .sec{padding-top:80px!important}}
 @media (max-width:640px){body.sk-beach .sk-mascot{top:-96px;width:112px}}
+@media (max-width:640px){body.sk-beach .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}

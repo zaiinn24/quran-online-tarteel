@@ -50,3 +50,4 @@ body.sk-savanna .cta-sec .form-card{border-radius:18px!important}
 body.sk-savanna .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-savanna .sk-mascot{left:auto;right:-6px;top:-118px;bottom:auto;width:140px}body.sk-savanna .sk-deco i:nth-child(1){width:240px;height:240px;margin-left:-120px}}
 @media (max-width:640px){body.sk-savanna .sk-mascot{top:-96px;width:112px}body.sk-savanna .sk-hero{padding-bottom:130px!important}body.sk-savanna .sk-deco i:nth-child(5){width:150px;height:94px}body.sk-savanna .sk-deco i:nth-child(6){display:none}body.sk-savanna .fcard,body.sk-savanna .cy-card,body.sk-savanna .ti-card,body.sk-savanna .step{margin:0 10px 10px 0}}
+@media (max-width:640px){body.sk-savanna .sk-hero .eyebrow{padding-left:46px;padding-right:46px}}
