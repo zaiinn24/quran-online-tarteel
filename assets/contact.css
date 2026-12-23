@@ -261,3 +261,14 @@ a.ct2-row:hover .ct2-go{transform:rotate(45deg);border-color:var(--gold);backgro
   #faq .faq .ans{padding:0 0 24px 38px;font-size:15.5px}
 }
 @media (prefers-reduced-motion:reduce){#review::before,#review .form-card.flat.rv-form::before{animation:none}#faq .faq[open] .ans{animation:none}}
+
+/* ===== clear dividers between sections ===== */
+.ct2-write,.reviews-sec,#faq,.policy-strip,.ct2-reach{position:relative}
+.ct2-write::before,.reviews-sec::before,#faq::before,.policy-strip::before{content:"";position:absolute;z-index:3;top:0;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 40px));border-top:1.5px solid rgba(20,17,12,.45)}
+.ct2-write::after,.reviews-sec::after,#faq::after,.policy-strip::after{content:"";position:absolute;z-index:4;top:-7px;left:50%;width:13px;height:13px;margin-left:-6.5px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 0 6px var(--sep-bg,#f6f0e2)}
+.ct2-write,.reviews-sec,#faq{--sep-bg:#f6f0e2}
+#faq{border-top:0}
+.policy-strip{--sep-bg:#14110c}
+.policy-strip::before{border-color:rgba(226,196,126,.5)}
+#review{border-top:3px solid var(--gold)}
+.ct2-ticker{border-top-width:2px;border-bottom-width:2px}
