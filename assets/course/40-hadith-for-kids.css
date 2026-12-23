@@ -55,3 +55,6 @@ body.sk-comic .cta-sec .form-card{border-radius:6px!important;box-shadow:10px 10
 body.sk-comic .cta-sec .form-card::before{display:none}
 @media (max-width:960px){body.sk-comic .sk-mascot{left:auto;right:-8px;top:-110px;bottom:auto;width:140px}body.sk-comic .sk-deco{display:none}}
 @media (max-width:640px){body.sk-comic .sk-mascot{top:-92px;width:110px}body.sk-comic .sk-hero .hero-text{padding:20px 16px;transform:none}body.sk-comic .fcard,body.sk-comic .ti-card,body.sk-comic .step{transform:none!important}}
+body.sk-comic .cta-sec .form-card h2{color:#14110c!important}
+@media (min-width:961px){body.sk-comic .sk-mascot{left:-250px;bottom:-70px;width:210px}}
+@media (max-width:640px){body.sk-comic .section-head h2,body.sk-comic .prose h2{-webkit-text-stroke:1px #14110c;text-shadow:2px 2px 0 #14110c;font-size:30px!important;line-height:1.05}}
