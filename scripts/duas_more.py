@@ -381,7 +381,7 @@ def apply(PAGES, ORDER):
         ],
         faqs=[("What is the dua before sleeping?", "The shortest is \"Bismika Allahumma amutu wa ahya\" - In Your name, O Allah, I die and I live (Sahih al-Bukhari). The Prophet, peace be upon him, also recited the 3 Quls and Ayatul Kursi every night."),
               ("Which surahs should I read before sleeping?", "The 3 Quls (blown into the hands three times), Ayatul Kursi and the last two verses of Surah Al-Baqarah are all authentic bedtime recitations."),
-              ("What should children say before sleeping?", "Start with Bismika Allahumma amutu wa ahya and the 3 Quls. Our <a href=\"../../online-duas-course/\" class=\"in-link\">duas course</a> teaches them step by step.")])
+              ("What should children say before sleeping?", "Start with Bismika Allahumma amutu wa ahya and the 3 Quls. Our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a> teach them step by step.")])
 
     PAGES["travel-dua"] = dict(
         title="Travel Dua (Safar ki Dua) with Meaning | Duas for a Journey",
@@ -445,7 +445,7 @@ def apply(PAGES, ORDER):
         ],
         faqs=[("What is the dua after wudu?", "\"Ash-hadu an la ilaha illallahu wahdahu la sharika lah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh\". The Prophet, peace be upon him, said the eight gates of Paradise are opened for whoever says it (Sahih Muslim)."),
               ("What is the dua for entering the masjid?", "\"Allahummaftah li abwaba rahmatik\" - O Allah, open for me the doors of Your mercy (Sahih Muslim 713). Enter with the right foot."),
-              ("Can my child learn wudu and salah online?", "Yes. Our <a href=\"../../online-salah-classes/\" class=\"in-link\">online salah classes</a> teach wudu and salah step by step with a female teacher.")])
+              ("Can my child learn wudu and salah online?", "Yes. Our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a> teach wudu and salah step by step with a female teacher.")])
 
     for s in ("sleeping-duas", "travel-dua", "wudu-and-masjid-duas"):
         if s not in ORDER:

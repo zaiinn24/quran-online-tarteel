@@ -54,8 +54,6 @@ CSS = '''
 COURSES = [("Noorani Qaida", "noorani-qaida-online/"), ("Quran Reading for Beginners", "learn-quran-online-for-beginners/"),
            ("Tajweed", "online-tajweed-classes/"), ("Hifz (Quran Memorisation)", "online-hifz-program/"),
            ("Quran Translation and Tafseer", "quran-translation-tafseer-classes/"), ("Islamic Studies", "online-islamic-studies/"),
-           ("Juz Amma Memorisation", "juz-amma-memorization-online/"), ("Salah (Prayer) Classes", "online-salah-classes/"),
-           ("Daily Duas Course", "online-duas-course/"), ("40 Hadith for Kids", "40-hadith-for-kids/"),
            ("Quran Classes for New Muslims", "quran-classes-for-new-muslims/"), ("Quran Classes for Kids", "online-quran-classes-for-kids/"),
            ("Quran Classes for Women", "online-quran-classes-for-women/")]
 

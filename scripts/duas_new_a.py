@@ -40,7 +40,7 @@ PAGES_A["namaz-ki-duain"] = dict(
     ],
     faqs=[("Which namaz duas should a beginner learn first?", "Start with the Sana, Subhana Rabbiyal Azim for ruku and Subhana Rabbiyal A'la for sajda. They are short and repeated in every rakah. After that learn Attahiyat, Durood-e-Ibrahim and Dua-e-Masura."),
           ("How many times do you say the ruku and sajda tasbih?", "At least three times each is the common practice. You may say more, but always an odd number is a good habit, as many scholars recommend."),
-          ("Can children learn these duas online?", f"Yes. Our female teachers teach every namaz dua with correct pronunciation in the {L('online-salah-classes/', 'online salah classes')} for kids and women, and the first 2 classes are free.")],
+          ("Can children learn these duas online?", f"Yes. Our female teachers teach every namaz dua with correct pronunciation in our {L('online-islamic-studies/', 'Islamic studies classes')} for kids and women, and the first 2 classes are free.")],
 )
 
 PAGES_A["attahiyat"] = dict(
@@ -61,7 +61,7 @@ PAGES_A["attahiyat"] = dict(
     ],
     faqs=[("When is Attahiyat read in namaz?", "In every sitting. In a two rakah prayer you read it once before salam. In three and four rakah prayers you read it in the middle sitting after the second rakah and again in the last sitting."),
           ("What do you read after Attahiyat?", "In the middle sitting you stand up after Attahiyat. In the last sitting you read Durood-e-Ibrahim, then a dua such as Dua-e-Masura, and then say salam."),
-          ("How can my child memorise Attahiyat?", f"Break it into four short parts, learn one part a day and repeat the earlier parts each time. A teacher who listens daily makes it much faster; see our {L('online-salah-classes/', 'online salah classes')}.")],
+          ("How can my child memorise Attahiyat?", f"Break it into four short parts, learn one part a day and repeat the earlier parts each time. A teacher who listens daily makes it much faster; see our {L('online-islamic-studies/', 'Islamic studies classes')}.")],
 )
 
 PAGES_A["durood-e-ibrahim"] = dict(
@@ -86,7 +86,7 @@ PAGES_A["durood-e-ibrahim"] = dict(
     ],
     faqs=[("Is Durood-e-Ibrahim the same as Durood Sharif?", "Durood Sharif is any sending of blessings on the Prophet, peace be upon him. Durood-e-Ibrahim is the wording he taught himself, so it is the most complete Durood and the one read in namaz."),
           ("When should Durood-e-Ibrahim be read?", "In the last sitting of every namaz after Attahiyat. It is also good to read it often during the day, especially on Friday and whenever the Prophet's name is mentioned."),
-          ("Can kids learn Durood-e-Ibrahim easily?", f"Yes. Its two halves are almost the same, which makes it easy to memorise. Our {L('online-duas-course/', 'online duas course')} teaches it with meaning and correct pronunciation.")],
+          ("Can kids learn Durood-e-Ibrahim easily?", f"Yes. Its two halves are almost the same, which makes it easy to memorise. Our {L('online-islamic-studies/', 'Islamic studies classes')} teach it with meaning and correct pronunciation.")],
 )
 
 PAGES_A["dua-e-masura"] = dict(
@@ -146,7 +146,7 @@ PAGES_A["dua-e-qunoot"] = dict(
     ],
     faqs=[("When is Dua-e-Qunoot read in Witr?", "In the last rakah of Witr. Many Hanafi families read it before ruku after raising the hands with takbir; others read it after rising from ruku. Follow the way your teacher or local mosque follows."),
           ("What if I do not know Dua-e-Qunoot yet?", "Until you learn it, you may read any short dua from the Quran, such as Rabbana atina fid-dunya hasanah, and keep practising Dua-e-Qunoot until it is memorised."),
-          ("Can my child learn Dua-e-Qunoot online?", f"Yes. It is one of the longer duas, so a teacher helps a lot. Our {L('online-duas-course/', 'online duas course')} teaches it line by line with meaning.")],
+          ("Can my child learn Dua-e-Qunoot online?", f"Yes. It is one of the longer duas, so a teacher helps a lot. Our {L('online-islamic-studies/', 'Islamic studies classes')} teach it line by line with meaning.")],
 )
 
 PAGES_A["istikhara-dua"] = dict(
@@ -243,7 +243,7 @@ PAGES_A["khana-khane-ki-dua"] = dict(
     ],
     faqs=[("What is the dua before eating?", "Simply say Bismillah. If you forget at the start, say Bismillahi fi awwalihi wa akhirihi when you remember."),
           ("What is the dua after eating?", "Alhamdulillahil-ladhi at'amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah. The Prophet, peace be upon him, said past sins are forgiven for the one who says it (At-Tirmidhi)."),
-          ("How do I teach my child the eating duas?", f"Say them aloud together at every meal; children learn them within days. Our {L('online-duas-course/', 'online duas course')} also teaches them with meaning.")],
+          ("How do I teach my child the eating duas?", f"Say them aloud together at every meal; children learn them within days. Our {L('online-islamic-studies/', 'Islamic studies classes')} also teach them with meaning.")],
 )
 
 PAGES_A["toilet-ki-dua"] = dict(

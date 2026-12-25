@@ -5,11 +5,11 @@ h1: Short Surahs for Kids: The First 14 Surahs to Memorize, in Order
 desc: Short surahs for kids to memorize in order: Al-Fatiha and the last surahs of Juz Amma, with verse counts, meanings, a memorization plan and tips for parents.
 kw: short surahs for kids, small surahs for kids, short surahs to memorize, easy surahs for kids, juz amma for kids, surahs for salah
 cat: kids
-date: 2027-01-18
+date: 2027-02-05
 ar: قصار السور
 alt: Short surahs for kids to memorize featured image with a star motif
 excerpt: The fourteen short surahs most children learn first, in a sensible order, with verse counts, one-line meanings and a weekly plan that works.
-side: Juz Amma Memorisation=/juz-amma-memorization-online/;Quran Classes for Kids=/online-quran-classes-for-kids/;Online Hifz Program=/online-hifz-program/;Ayatul Kursi and 4 Quls=/duas-azkar/ayatul-kursi-and-4-quls/
+side: Quran Classes for Kids=/online-quran-classes-for-kids/;Online Hifz Program=/online-hifz-program/;Ayatul Kursi and 4 Quls=/duas-azkar/ayatul-kursi-and-4-quls/
 related: how-to-teach-quran-to-kids-at-home, what-is-hifz, how-to-memorize-quran
 faqtitle: Short Surahs for Kids: Questions Answered
 ---
@@ -102,7 +102,7 @@ Once these are strong, children continue backwards through Juz Amma.
 
 ### Completing Juz Amma
 
-The 30th juz has 37 surahs. Most children complete it in one to two years. Our [Juz Amma memorisation](/juz-amma-memorization-online/) course follows this path.
+The 30th juz has 37 surahs. Most children complete it in one to two years. Our [Hifz program](/online-hifz-program/) can follow this path.
 
 ### Next steps
 

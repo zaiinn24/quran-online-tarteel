@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Build every fee block on the site from data/fees.json.
+"""
+Build every fee block on the site from data/fees.json.
 
 Run from the repo root:  python3 scripts/build_fees.py
 Change a price once in data/fees.json, run this, commit -> the whole site updates.
 Blocks live between <!--FEES:...--> and <!--/FEES--> markers and are fully regenerated.
 """
+import sys as _sys
+if "--force" not in _sys.argv:
+    _sys.exit("build_fees.py is out of date (Dec 2026): running it rewrites country FAQ answers and removes the Find-your-class picker. "
+              "Edit fee blocks by hand, or update this script first and run with --force.")
+
 import json, math, re, html, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -148,15 +154,11 @@ COURSE_PAGES = {
     "online-hifz-program": ["hifz"],
     "quran-translation-tafseer-classes": ["tafseer"],
     "online-islamic-studies": ["islamic"],
-    "juz-amma-memorization-online": ["juzamma"],
-    "online-salah-classes": ["salah"],
-    "online-duas-course": ["duas"],
-    "40-hadith-for-kids": ["hadith40"],
     "quran-classes-for-new-muslims": ["newmuslim"],
 }
 AUDIENCE_PAGES = {
-    "online-quran-classes-for-kids": (["qaida", "nazra", "tajweed", "hifz", "islamic", "juzamma", "salah", "duas", "hadith40"], "USD"),
-    "online-quran-classes-for-women": (["qaida", "nazra", "tajweed", "hifz", "tafseer", "islamic", "salah", "duas", "newmuslim"], "USD"),
+    "online-quran-classes-for-kids": (["qaida", "nazra", "tajweed", "hifz", "islamic"], "USD"),
+    "online-quran-classes-for-women": (["qaida", "nazra", "tajweed", "hifz", "tafseer", "islamic", "newmuslim"], "USD"),
 }
 COUNTRY = {
     "online-quran-classes-usa": ("USD", "the USA", "US dollars"),
@@ -175,7 +177,7 @@ COUNTRY = {
     "online-quran-classes-ireland": ("EUR", "Ireland", "euros"),
     "online-quran-classes-south-africa": ("ZAR", "South Africa", "South African rand"),
 }
-OVERVIEW = ["qaida", "nazra", "tajweed", "hifz", "tafseer", "islamic", "juzamma", "salah", "duas", "hadith40", "newmuslim"]
+OVERVIEW = ["qaida", "nazra", "tajweed", "hifz", "tafseer", "islamic", "newmuslim"]
 ENROL = '<section class="cta-sec dark pattern-dark" id="enrol">'
 HIDDEN_PAGES = {p: ids[0] for p, ids in COURSE_PAGES.items() if ids[0] in HIDDEN}
 COURSE_PAGES = {p: ids for p, ids in COURSE_PAGES.items() if ids[0] not in HIDDEN}

@@ -141,11 +141,11 @@ TB_SALAH = {"namaz-ki-duain", "attahiyat", "durood-e-ibrahim", "dua-e-masura", "
 
 def teach_box(slug, prefix):
     if slug in TB_SALAH:
-        c, n = "online-salah-classes", "Salah (Namaz) Classes"
+        c, n = "online-islamic-studies", "Islamic Studies"
     elif slug == "ayatul-kursi-and-4-quls":
-        c, n = "juz-amma-memorization-online", "Juz Amma Memorisation"
+        c, n = "online-hifz-program", "Hifz Program"
     else:
-        c, n = "online-duas-course", "Daily Duas Course"
+        c, n = "online-islamic-studies", "Islamic Studies"
     return ('<aside class="teach-box" aria-label="Learn this with a teacher">'
             f'<img src="{prefix}assets/img/course/{c}-mascot-120.webp" alt="" width="66" height="66" loading="lazy" decoding="async">'
             '<div class="tb-txt"><span class="tb-k">Learn this with a teacher</span>'
@@ -175,7 +175,7 @@ def build_page(slug, P, prefix="../../"):
             f'<div class="dua-stage">{cards}<div class="dua-pager" hidden><button type="button" class="dp-prev">&larr; Previous</button>'
             f'<span class="dp-pos"></span><button type="button" class="dp-next">Next &rarr;</button></div></div></div>'
             f'<div class="dua-learn"><div><h3>Learn these duas with a female teacher</h3><p>Correct Arabic pronunciation, meaning and a daily habit, in live one-to-one lessons for kids and women.</p></div>'
-            f'<div class="acts"><a href="{prefix}online-duas-course/" class="btn btn-gold">Online Duas Course</a><a href="{prefix}free-trial/" class="btn btn-dark">Book 2 Free Classes</a></div></div>'
+            f'<div class="acts"><a href="{prefix}free-trial/" class="btn btn-gold">Book 2 Free Classes</a></div></div>'
             f'<p class="dua-source">Sources: Arabic of the hadith duas from Hisn al-Muslim and the cited hadith collections (sunnah.com); Quran text from the King Fahd Complex Uthmani script. English and Roman Urdu meanings written by Quran Online Tarteel.</p>'
             f'</div></div></section>'
             f'<section class="sec bg-cream" style="padding:64px 0"><div class="container"><div class="section-head" style="margin-bottom:22px"><span class="eyebrow">More Duas</span><h2>Explore the Duas &amp; Azkar Library</h2></div>'
@@ -197,7 +197,7 @@ def build_hub():
     title = "Duas & Azkar in English and Urdu | Masnoon Duas with Meaning"
     desc = "A free library of authentic duas and azkar from the Quran and Sunnah: morning and evening azkar, duas after namaz, daily duas for kids, Rabbana duas and more, in English and Roman Urdu."
     faqs = [("Are these duas authentic?", "Yes. Every dua is from the Quran or from authentic hadith, with its reference. The Arabic is taken from Hisn al-Muslim and the King Fahd Complex Quran text."),
-            ("Can my child learn these duas with a teacher?", "Yes. Our female teachers teach duas with correct pronunciation and meaning in the <a href=\"../online-duas-course/\" class=\"in-link\">online duas course</a>, with 2 free classes."),
+            ("Can my child learn these duas with a teacher?", "Yes. Our female teachers teach duas with correct pronunciation and meaning in our <a href=\"../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a>, with 2 free classes."),
             ("Are the translations in Urdu?", "Each dua has its meaning in English and in Roman Urdu (Urdu written in English letters), so the whole family can understand it.")]
     s = head(TPL, title, desc, url, [("Home", SITE), ("Duas & Azkar", url)], faqs, article=False)
     s = s.replace('"../../', '"../').replace("'../../", "'../")
@@ -236,7 +236,7 @@ def build_hub():
             f'<div class="lib-tabs" role="group" aria-label="Filter by topic">{tabs}</div></div>'
             f'<div class="lib-grid">{cards}</div><p class="lib-empty" hidden>No matches. Try another word, or <a href="../contact-us/" class="in-link">ask us</a> for a dua.</p>'
             f'<div class="dua-learn" style="margin-top:34px"><div><h3>Learn duas and Quran with a female teacher</h3><p>Correct pronunciation and meaning in live one-to-one lessons for kids and women.</p></div>'
-            f'<div class="acts"><a href="../online-duas-course/" class="btn btn-gold">Online Duas Course</a><a href="../free-trial/" class="btn btn-ghost" style="color:#e2c47e;border-color:#e2c47e">Book 2 Free Classes</a></div></div>'
+            f'<div class="acts"><a href="../free-trial/" class="btn btn-gold">Book 2 Free Classes</a></div></div>'
             f'</div></section>')
     a = s.index('<section class="page-hero'); b = s.index('<section class="cta-sec')
     s = s[:a] + hero + body + s[b:]

@@ -5,11 +5,11 @@ h1: Islamic Stories for Kids: 8 Short Stories of the Prophets with Lessons
 desc: Islamic stories for kids: 8 short, authentic stories of the Prophets from the Quran and hadith, each with a lesson and a question to ask.
 kw: islamic stories for kids, children's islamic stories, islamic stories of prophets, short islamic stories, prophet stories for kids
 cat: kids
-date: 2026-12-27
+date: 2026-12-29
 ar: قصص الأنبياء
 alt: Islamic stories for kids featured image with a star motif
 excerpt: Eight short bedtime stories from the Quran and authentic hadith, each with a simple lesson, its surah reference and questions to talk about.
-side: Quran Classes for Kids=/online-quran-classes-for-kids/;40 Hadith for Kids=/40-hadith-for-kids/;Islamic Studies Online=/online-islamic-studies/;Daily Duas for Kids=/duas-azkar/daily-duas-for-kids/
+side: Quran Classes for Kids=/online-quran-classes-for-kids/;Islamic Studies Online=/online-islamic-studies/;Daily Duas for Kids=/duas-azkar/daily-duas-for-kids/
 related: how-to-teach-quran-to-kids-at-home, short-surahs-for-kids, prepare-kids-for-ramadan
 faqtitle: Islamic Stories for Kids: Questions Answered
 ---
@@ -105,7 +105,7 @@ Many popular "Islamic stories" online have no reliable source. Use the Quran, au
 
 ### Turn stories into learning
 
-After a story, learn the dua or verse in it. The dua of Yunus, Ibrahim's trust and Musa's words are perfect short lessons. Our [40 Hadith for kids](/40-hadith-for-kids/) and [Islamic studies online](/online-islamic-studies/) courses use stories this way, alongside [daily duas for kids](/duas-azkar/daily-duas-for-kids/).
+After a story, learn the dua or verse in it. The dua of Yunus, Ibrahim's trust and Musa's words are perfect short lessons. Our [Islamic studies online](/online-islamic-studies/) classes use stories this way, alongside [daily duas for kids](/duas-azkar/daily-duas-for-kids/).
 
 ## Where to Find More Stories
 

@@ -54,7 +54,7 @@ PAGES = {
   ],
   faqs=[("Which duas should kids learn first?", "Start with the duas a child uses every day: waking up, before and after eating, before sleeping, and the toilet duas. Add one new dua each week."),
         ("At what age can children learn duas?", "Even 3 and 4 year olds can learn short duas like Bismillah and Alhamdulillah by hearing them often. Longer duas come easily from around age 5 or 6."),
-        ("How can I help my child remember duas?", "Say each dua together at the right moment, every day. Repetition in real life is what makes a dua stick. Our <a href=\"../../online-duas-course/\" class=\"in-link\">online duas course</a> also teaches duas with meaning, one by one.")],
+        ("How can I help my child remember duas?", "Say each dua together at the right moment, every day. Repetition in real life is what makes a dua stick. Our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a> also teach duas with meaning, one by one.")],
  ),
  "morning-evening-azkar": dict(
   title="Morning and Evening Adhkar PDF with Meaning (Subah Shaam Azkar)",
@@ -98,7 +98,7 @@ PAGES = {
   ],
   faqs=[("When should the morning azkar be read?", "The morning azkar are read after Fajr until sunrise. If you miss that time, read them later in the morning."),
         ("When should the evening azkar be read?", "The evening azkar are read after Asr until sunset, and many scholars allow them after Maghrib as well."),
-        ("Can children read the morning and evening azkar?", "Yes. Start with Ayatul Kursi and the 3 Quls, which are short and easy to memorize. Our <a href=\"../../online-duas-course/\" class=\"in-link\">duas course</a> teaches them step by step.")],
+        ("Can children read the morning and evening azkar?", "Yes. Start with Ayatul Kursi and the 3 Quls, which are short and easy to memorize. Our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a> teach them step by step.")],
  ),
  "azkar-after-namaz": dict(
   title="Azkar After Namaz (Namaz ke Baad ke Azkar) with Meaning",
@@ -137,7 +137,7 @@ PAGES = {
   ],
   faqs=[("What should I say after salam?", "Start with Astaghfirullah three times, then Allahumma antas-salam wa minkas-salam, tabarakta ya dhal-jalali wal-ikram."),
         ("How many times is SubhanAllah said after namaz?", "SubhanAllah 33 times, Alhamdulillah 33 times and Allahu Akbar 33 times, then La ilaha illallahu wahdahu la sharika lah... once to complete 100."),
-        ("Want to learn salah step by step?", "Join our <a href=\"../../online-salah-classes/\" class=\"in-link\">online salah classes</a> with a female teacher.")],
+        ("Want to learn salah step by step?", "Join our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a>, where a female teacher teaches salah step by step.")],
  ),
  "duas-for-anxiety": dict(
   title="Duas for Anxiety and Stress (Pareshani ki Dua) from Quran & Sunnah",
@@ -248,7 +248,7 @@ PAGES = {
   ],
   faqs=[("Why is Ayatul Kursi so important?", "The Prophet, peace be upon him, called Ayatul Kursi the greatest verse in the Book of Allah (Sahih Muslim). It is read after every prayer, in the morning and evening and before sleeping."),
         ("What are the 4 Quls?", "The four surahs that begin with \"Qul\" (Say): Al-Kafirun (109), Al-Ikhlas (112), Al-Falaq (113) and An-Nas (114)."),
-        ("Can my child memorize these with a teacher?", "Yes. They are among the first surahs children learn in our <a href=\"../../juz-amma-memorization-online/\" class=\"in-link\">Juz Amma memorization classes</a>.")],
+        ("Can my child memorize these with a teacher?", "Yes. They are among the first surahs children learn in our <a href=\"../../online-hifz-program/\" class=\"in-link\">Hifz program</a>.")],
  ),
  "duas-for-illness": dict(
   title="Dua for Illness and Healing (Bimari ki Dua) & Visiting the Sick",
@@ -334,7 +334,7 @@ PAGES = {
   ],
   faqs=[("What is the dua for a newly married couple?", "\"Barakallahu lak, wa baraka 'alayk, wa jama'a baynakuma fi khayr\" - May Allah bless you, shower blessings upon you and unite you in goodness."),
         ("Is \"Barakallahu lakuma\" correct too?", "Yes. When speaking to both the bride and groom together, many people say \"Barakallahu lakuma\". The wording above is the form reported in the hadith."),
-        ("Can women learn these duas with a teacher?", "Yes. Our female teachers teach duas with meaning in the <a href=\"../../online-duas-course/\" class=\"in-link\">online duas course</a>.")],
+        ("Can women learn these duas with a teacher?", "Yes. Our female teachers teach duas with meaning in our <a href=\"../../online-islamic-studies/\" class=\"in-link\">Islamic studies classes</a>.")],
  ),
  "new-clothes-dua": dict(
   title="Dua for Wearing New Clothes (Naye Kapde Pehenne ki Dua)",

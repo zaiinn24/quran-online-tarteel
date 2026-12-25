@@ -62,7 +62,7 @@ Tajweed is the set of rules that make recitation sound the way it was revealed. 
 
 ### Stage 4 and 5: Memorisation and meaning
 
-Many families add [Juz Amma memorisation](/juz-amma-memorization-online/) early, because short surahs are needed for salah. Full Hifz and Tafseer come later, when reading is strong.
+Many families start memorising the short surahs of Juz Amma early, because they are needed for salah. Full Hifz and Tafseer come later, when reading is strong.
 
 ## What a Good Online Quran Class Looks Like
 
@@ -120,7 +120,7 @@ If you learned as a child and lost it, you usually do not need to start from the
 
 ### New Muslims
 
-Reverts often want to learn salah, short surahs and the meaning of what they recite, all at once. Our [Quran classes for new Muslims](/quran-classes-for-new-muslims/) combine reading with [online salah classes](/online-salah-classes/) and basic [Islamic studies online](/online-islamic-studies/), at a gentle pace.
+Reverts often want to learn salah, short surahs and the meaning of what they recite, all at once. Our [Quran classes for new Muslims](/quran-classes-for-new-muslims/) combine reading with salah lessons and basic [Islamic studies online](/online-islamic-studies/), at a gentle pace.
 
 ## Choosing Where to Learn: Country, Time Zone and Fees
 

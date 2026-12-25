@@ -9,7 +9,7 @@ date: 2026-12-23
 ar: الوضوء
 alt: How to perform wudu step by step featured image with a mosque arch motif
 excerpt: Every step of wudu in order, the four obligatory acts from the Quran, the dua to say afterwards, what breaks wudu and tips for children.
-side: Online Salah Classes=/online-salah-classes/;Wudu and Masjid Duas=/duas-azkar/wudu-and-masjid-duas/;Classes for New Muslims=/quran-classes-for-new-muslims/;Islamic Studies Online=/online-islamic-studies/
+side: Wudu and Masjid Duas=/duas-azkar/wudu-and-masjid-duas/;Classes for New Muslims=/quran-classes-for-new-muslims/;Islamic Studies Online=/online-islamic-studies/
 related: how-to-pray-salah-step-by-step, sunnah-prayers, what-is-dhikr
 faqtitle: Wudu: Questions Answered
 ---
@@ -139,7 +139,7 @@ Sing the steps in order or use a picture chart by the sink. Let them do it while
 
 ### Link it to salah
 
-Wudu makes sense to children when it leads to prayer. Teach it together with [how to pray salah](/blogs/how-to-pray-salah-step-by-step/). Our [online salah classes](/online-salah-classes/) and [Quran classes for new Muslims](/quran-classes-for-new-muslims/) cover both.
+Wudu makes sense to children when it leads to prayer. Teach it together with [how to pray salah](/blogs/how-to-pray-salah-step-by-step/). Our [Islamic studies online](/online-islamic-studies/) and [Quran classes for new Muslims](/quran-classes-for-new-muslims/) cover both.
 
 :::faq
 Q: What are the steps of wudu in order?

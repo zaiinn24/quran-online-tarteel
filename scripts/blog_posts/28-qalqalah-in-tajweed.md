@@ -5,11 +5,11 @@ h1: Qalqalah in Tajweed: The 5 Letters, Their Levels and Examples
 desc: Qalqalah in Tajweed explained: the 5 qalqalah letters (qutbu jad), minor and major qalqalah, how to pronounce it, examples and mistakes.
 kw: qalqalah, qalqalah letters, qalqalah tajweed, qutbu jad, qalqalah sughra kubra, qalqalah examples
 cat: tajweed
-date: 2027-01-20
+date: 2027-02-09
 ar: القلقلة
 alt: Qalqalah in Tajweed featured image with a recitation wave motif
 excerpt: The five echoing letters of Tajweed, when the bounce is light or strong, clear examples from Juz Amma and the mistakes to avoid.
-side: Online Tajweed Classes=/online-tajweed-classes/;Tajweed Rules for Beginners=/resources/tajweed-rules/;Juz Amma Memorisation=/juz-amma-memorization-online/;Noorani Qaida Online=/noorani-qaida-online/
+side: Online Tajweed Classes=/online-tajweed-classes/;Tajweed Rules for Beginners=/resources/tajweed-rules/;Noorani Qaida Online=/noorani-qaida-online/
 related: noon-sakinah-and-tanween-rules, madd-in-tajweed, makharij-al-huroof
 faqtitle: Qalqalah: Questions Answered
 ---
@@ -65,7 +65,7 @@ The short surahs of Juz Amma are perfect qalqalah practice.
 
 ### Listen, then imitate
 
-Play a slow recitation of Al-Ikhlas and listen only to the ends of the verses. Then recite and match the bounce. Our [Juz Amma memorisation](/juz-amma-memorization-online/) classes use this method.
+Play a slow recitation of Al-Ikhlas and listen only to the ends of the verses. Then recite and match the bounce. Our [Tajweed classes](/online-tajweed-classes/) use this method.
 
 :::cta Get your qalqalah checked | A female Tajweed teacher listens and corrects your echo letter by letter, one to one. | Book 2 Free Classes | /free-trial/
 :::

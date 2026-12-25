@@ -56,7 +56,7 @@ if 'class="course" href="online-salah-classes/"' not in s:
     i = s.index('<a class="course" href="online-islamic-studies/">')
     j = s.index("</a>", i) + 4
     s = s[:j] + cards + s[j:]
-    s = s.replace("<p>Eight structured courses, one clear path.", "<p>Thirteen structured courses, one clear path.")
+    s = s.replace("<p>Eight structured courses, one clear path.", "<p>Nine structured courses, one clear path.")
     open(p, "w").write(s)
 
 # 6. sitemap

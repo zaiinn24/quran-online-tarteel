@@ -9,7 +9,7 @@ date: 2026-12-09
 ar: الذكر
 alt: What is dhikr in Islam featured image with raised hands motif
 excerpt: What dhikr means, why the Quran calls it the greatest act, the best words to say and a simple daily dhikr routine for busy families.
-side: Morning and Evening Azkar=/duas-azkar/morning-evening-azkar/;Azkar After Namaz=/duas-azkar/azkar-after-namaz/;Daily Duas Course=/online-duas-course/;Islamic Studies Online=/online-islamic-studies/
+side: Morning and Evening Azkar=/duas-azkar/morning-evening-azkar/;Azkar After Namaz=/duas-azkar/azkar-after-namaz/;Islamic Studies Online=/online-islamic-studies/
 related: what-is-dua, dua-for-success-protection-knowledge, benefits-of-reciting-quran
 faqtitle: Dhikr in Islam: Questions Answered
 ---
@@ -124,7 +124,7 @@ The Prophet, peace be upon him, counted tasbih on the fingers of his right hand 
 
 ### Teaching dhikr to children
 
-Say dhikr aloud together in the car or at bedtime. Children love counting 33 on their fingers. Our [daily duas for kids](/duas-azkar/daily-duas-for-kids/) and the [online duas course](/online-duas-course/) build these habits gently.
+Say dhikr aloud together in the car or at bedtime. Children love counting 33 on their fingers. Our [daily duas for kids](/duas-azkar/daily-duas-for-kids/) and [Islamic studies online](/online-islamic-studies/) classes build these habits gently.
 
 :::faq
 Q: What is the meaning of dhikr in Islam?

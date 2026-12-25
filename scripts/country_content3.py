@@ -9,7 +9,7 @@ FEES = '<a href="../fees/" class="in-link">fees table for every course</a>'
 WOMEN = '<a href="../online-quran-classes-for-women/" class="in-link">online Quran classes for women</a>'
 FREE2 = '<a href="../free-trial/" class="in-link">2 free classes</a>'
 FAQ = '<a href="../faq/" class="in-link">FAQ and safeguarding page</a>'
-RAM = '<a href="../blogs/ramadan-quran-plan/" class="in-link" data-pub="2027-01-08" data-pub-mode="unwrap">Ramadan Quran plan</a>'
+RAM = '<a href="../blogs/ramadan-quran-plan/" class="in-link" data-pub="2027-01-19" data-pub-mode="unwrap">Ramadan Quran plan</a>'
 
 C = {}
 

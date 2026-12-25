@@ -9,7 +9,7 @@ date: 2026-12-15
 ar: الحفظ
 alt: How to memorize the Quran Hifz plan featured image with an open book motif
 excerpt: The sabaq, sabqi and manzil system, sample timetables for children and adults, techniques that actually work and how to keep what you memorise.
-side: Online Hifz Program=/online-hifz-program/;Juz Amma Memorisation=/juz-amma-memorization-online/;Online Tajweed Classes=/online-tajweed-classes/;Quran Classes for Kids=/online-quran-classes-for-kids/
+side: Online Hifz Program=/online-hifz-program/;Online Tajweed Classes=/online-tajweed-classes/;Quran Classes for Kids=/online-quran-classes-for-kids/
 related: what-is-hifz, short-surahs-for-kids, surah-al-mulk-benefits
 faqtitle: Memorizing the Quran: Questions Answered
 ---
@@ -36,7 +36,7 @@ Memorise for the sake of Allah. The Prophet, peace be upon him, said: "It will b
 
 ### Choose your goal
 
-Not everyone aims for the whole Quran at once. Many start with [Juz Amma memorisation](/juz-amma-memorization-online/), then Surah Al-Mulk, Al-Kahf and other chosen surahs. Read [what Hifz is and the best age to start](/blogs/what-is-hifz/).
+Not everyone aims for the whole Quran at once. Many start with Juz Amma, then Surah Al-Mulk, Al-Kahf and other chosen surahs. Read [what Hifz is and the best age to start](/blogs/what-is-hifz/).
 
 ## The Sabaq, Sabqi and Manzil System
 

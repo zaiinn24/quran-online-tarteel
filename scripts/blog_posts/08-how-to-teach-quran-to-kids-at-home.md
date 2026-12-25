@@ -9,7 +9,7 @@ date: 2026-12-11
 ar: القرآن للأطفال
 alt: How to teach Quran to kids at home featured image with a star motif
 excerpt: A realistic plan for busy parents: when to start, what to teach first, a 20 minute routine and 12 tips that keep children loving the Quran.
-side: Quran Classes for Kids=/online-quran-classes-for-kids/;Noorani Qaida Online=/noorani-qaida-online/;Juz Amma Memorisation=/juz-amma-memorization-online/;40 Hadith for Kids=/40-hadith-for-kids/;Daily Duas for Kids=/duas-azkar/daily-duas-for-kids/
+side: Quran Classes for Kids=/online-quran-classes-for-kids/;Noorani Qaida Online=/noorani-qaida-online/;Daily Duas for Kids=/duas-azkar/daily-duas-for-kids/
 related: arabic-alphabet, short-surahs-for-kids, islamic-stories-for-kids
 faqtitle: Teaching Quran to Kids: Questions Answered
 ---
@@ -56,7 +56,7 @@ Follow the same order used in mosques and Quran schools.
 
 ### Duas and manners alongside
 
-Teach a short dua for each daily routine, such as eating and sleeping, from our [daily duas for kids](/duas-azkar/daily-duas-for-kids/). Simple hadith from our [40 Hadith for kids](/40-hadith-for-kids/) course teach manners from the Sunnah.
+Teach a short dua for each daily routine, such as eating and sleeping, from our [daily duas for kids](/duas-azkar/daily-duas-for-kids/). Simple hadith, taught in our [Islamic studies online](/online-islamic-studies/) classes, teach manners from the Sunnah.
 
 ### Salah at seven
 
@@ -122,7 +122,7 @@ Your child is stuck on the same sounds, you are unsure if their pronunciation is
 
 ### Online or local?
 
-Online one to one classes save travel and let you watch every lesson. Local classes give community. Read [online vs local Quran classes](/blogs/online-vs-local-quran-classes/) to decide, or see our [online Quran classes for kids](/online-quran-classes-for-kids/) and [Juz Amma memorisation](/juz-amma-memorization-online/) classes.
+Online one to one classes save travel and let you watch every lesson. Local classes give community. Read [online vs local Quran classes](/blogs/online-vs-local-quran-classes/) to decide, or see our [online Quran classes for kids](/online-quran-classes-for-kids/) and [Hifz program](/online-hifz-program/).
 
 :::faq
 Q: How can I teach my child Quran at home if I cannot read Arabic?

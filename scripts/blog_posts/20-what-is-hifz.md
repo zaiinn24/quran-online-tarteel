@@ -5,11 +5,11 @@ h1: What Is Hifz? Meaning, the Best Age to Start and the Benefits of Hifz
 desc: What is Hifz? The meaning of Hifz and hafiz, the best age to start Hifz, how long it takes, its benefits from hadith, and how to know if your child is ready.
 kw: what is hifz, hifz meaning, best age for hifz, benefits of hifz, hafiz meaning, hifz quran
 cat: hifz
-date: 2027-01-04
+date: 2027-01-12
 ar: حفظ القرآن
 alt: What is Hifz meaning and best age featured image with an open book motif
 excerpt: What Hifz means, the virtues of the hafiz in authentic hadith, the best age to begin, signs your child is ready and how part-time Hifz works.
-side: Online Hifz Program=/online-hifz-program/;Juz Amma Memorisation=/juz-amma-memorization-online/;Online Tajweed Classes=/online-tajweed-classes/;Quran Classes for Kids=/online-quran-classes-for-kids/
+side: Online Hifz Program=/online-hifz-program/;Online Tajweed Classes=/online-tajweed-classes/;Quran Classes for Kids=/online-quran-classes-for-kids/
 related: how-to-memorize-quran, short-surahs-for-kids, how-long-does-it-take-to-learn-quran
 faqtitle: Hifz: Questions Answered
 ---
@@ -94,7 +94,7 @@ Full-time Hifz students in a madrasa may memorise one to two pages a day and fin
 
 ### Start with Juz Amma
 
-Many families begin with the 30th juz, which is short surahs used in daily salah. Our [Juz Amma memorisation](/juz-amma-memorization-online/) course and the list of [short surahs for kids](/blogs/short-surahs-for-kids/) are a good first step.
+Many families begin with the 30th juz, which is short surahs used in daily salah. Our [Hifz program](/online-hifz-program/) and the list of [short surahs for kids](/blogs/short-surahs-for-kids/) are a good first step.
 
 ## Preparing for a Successful Hifz Journey
 

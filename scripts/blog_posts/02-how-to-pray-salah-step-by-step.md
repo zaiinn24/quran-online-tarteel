@@ -9,7 +9,7 @@ date: 2026-11-27
 ar: الصلاة
 alt: How to pray salah step by step guide featured image with a mosque arch motif
 excerpt: Every position and every word of the prayer in order, with a rakat chart and tips for teaching children and new Muslims.
-side: Online Salah Classes=/online-salah-classes/;Islamic Studies Online=/online-islamic-studies/;Classes for New Muslims=/quran-classes-for-new-muslims/;Juz Amma Memorisation=/juz-amma-memorization-online/;Quran Classes for Kids=/online-quran-classes-for-kids/
+side: Islamic Studies Online=/online-islamic-studies/;Classes for New Muslims=/quran-classes-for-new-muslims/;Quran Classes for Kids=/online-quran-classes-for-kids/
 related: how-to-perform-wudu, sunnah-prayers, short-surahs-for-kids
 faqtitle: How to Pray Salah: Questions Answered
 ---
@@ -82,7 +82,7 @@ For Maghrib, sit for the first tashahhud after two rakats, then stand for the th
 
 ### What to recite in Al-Fatiha
 
-Al-Fatiha is recited in every rakat of every prayer. It must be learned correctly, letter by letter, so take time with it. A teacher can listen to your Fatiha and fix any sounds, which is the first thing we do in our [online salah classes](/online-salah-classes/).
+Al-Fatiha is recited in every rakat of every prayer. It must be learned correctly, letter by letter, so take time with it. A teacher can listen to your Fatiha and fix any sounds, which is the first thing we do when teaching salah in our [Islamic studies online](/online-islamic-studies/) classes.
 
 :::quote
 ayah: 2:238
@@ -114,7 +114,7 @@ The Prophet, peace be upon him, said: "Teach your children to pray when they are
 
 ### Make it visual and shared
 
-Pray next to your child so they copy you. Put a rakat chart on the wall. Let them choose their own prayer mat. Short surahs from [Juz Amma memorisation](/juz-amma-memorization-online/) give them something to recite after Al-Fatiha.
+Pray next to your child so they copy you. Put a rakat chart on the wall. Let them choose their own prayer mat. Short surahs from Juz Amma, which children can memorise in our [Hifz program](/online-hifz-program/), give them something to recite after Al-Fatiha.
 
 ### One prayer at a time
 

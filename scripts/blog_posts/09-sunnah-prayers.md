@@ -9,7 +9,7 @@ date: 2026-12-13
 ar: السنن الرواتب
 alt: Sunnah prayers explained featured image with a mosque arch motif
 excerpt: A clear chart of fard, sunnah and Witr rakats for all five prayers, what sunnah muakkadah means, and voluntary prayers like Duha and Tahajjud.
-side: Online Salah Classes=/online-salah-classes/;How Many Rakats Chart=/resources/how-many-rakats/;Islamic Studies Online=/online-islamic-studies/;Azkar After Namaz=/duas-azkar/azkar-after-namaz/
+side: How Many Rakats Chart=/resources/how-many-rakats/;Islamic Studies Online=/online-islamic-studies/;Azkar After Namaz=/duas-azkar/azkar-after-namaz/
 related: how-to-pray-salah-step-by-step, how-to-perform-wudu, what-is-dhikr
 faqtitle: Sunnah Prayers: Questions Answered
 ---
@@ -117,7 +117,7 @@ These are short and easy to remember. Praise children for praying them, and pray
 
 ### Learn the words with meaning
 
-When children understand what they are saying, prayer stops feeling mechanical. Our [online salah classes](/online-salah-classes/) and [Islamic studies online](/online-islamic-studies/) teach the meaning of each part. After salah, add the [azkar after namaz](/duas-azkar/azkar-after-namaz/).
+When children understand what they are saying, prayer stops feeling mechanical. Our [Islamic studies online](/online-islamic-studies/) classes teach the meaning of each part. After salah, add the [azkar after namaz](/duas-azkar/azkar-after-namaz/).
 
 :::faq
 Q: What are the sunnah prayers in Islam?

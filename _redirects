@@ -8,3 +8,15 @@
 /contact/* /contact-us/:splat 301
 /about /about-us/ 301
 /about/* /about-us/:splat 301
+/juz-amma-memorization-online/ /online-hifz-program/ 301
+/juz-amma-memorization-online /online-hifz-program/ 301
+/juz-amma-memorization-online/* /online-hifz-program/ 301
+/online-salah-classes/ /online-islamic-studies/ 301
+/online-salah-classes /online-islamic-studies/ 301
+/online-salah-classes/* /online-islamic-studies/ 301
+/online-duas-course/ /online-islamic-studies/ 301
+/online-duas-course /online-islamic-studies/ 301
+/online-duas-course/* /online-islamic-studies/ 301
+/40-hadith-for-kids/ /online-islamic-studies/ 301
+/40-hadith-for-kids /online-islamic-studies/ 301
+/40-hadith-for-kids/* /online-islamic-studies/ 301

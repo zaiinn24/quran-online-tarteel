@@ -14,8 +14,8 @@ import re
 
 COURSES = ['online-quran-classes-for-kids', 'online-quran-classes-for-women', 'noorani-qaida-online',
            'learn-quran-online-for-beginners', 'online-tajweed-classes', 'online-hifz-program',
-           'quran-translation-tafseer-classes', 'online-islamic-studies', 'juz-amma-memorization-online',
-           'online-salah-classes', 'online-duas-course', '40-hadith-for-kids', 'quran-classes-for-new-muslims']
+           'quran-translation-tafseer-classes', 'online-islamic-studies',
+           'quran-classes-for-new-muslims']
 PICKS = [
     ('online-quran-classes-for-kids', 'For my child', 'Ages 4 to 17'),
     ('online-quran-classes-for-women', 'For myself', 'Women and teenage girls'),
@@ -51,7 +51,7 @@ def picker(p, courses_href):
     return ('<!--WAYFIND--><section class="find-class" id="find" aria-label="Find your class"><div class="container">'
             '<p class="fc-q">What are you looking for?</p>'
             f'<div class="fc-grid">{cards}</div>'
-            f'<p class="fc-more"><a href="{courses_href}">See all 13 courses</a><a href="{p}fees/">Fees in your currency</a>'
+            f'<p class="fc-more"><a href="{courses_href}">See all 9 courses</a><a href="{p}fees/">Fees in your currency</a>'
             f'<a href="{p}free-trial/" data-book="picker">Book 2 free classes</a></p>'
             '</div></section><!--/WAYFIND-->')
 

@@ -144,62 +144,6 @@
    "hidden": true
   },
   {
-   "id": "juzamma",
-   "name": "Juz Amma Memorisation",
-   "page": "juz-amma-memorization-online",
-   "prices": {
-    "30": [
-     4000,
-     6500,
-     8000
-    ]
-   },
-   "faq_name": "Juz Amma memorization",
-   "hidden": true
-  },
-  {
-   "id": "salah",
-   "name": "Salah (Prayer) Lessons",
-   "page": "online-salah-classes",
-   "prices": {
-    "30": [
-     3500,
-     6000,
-     7500
-    ]
-   },
-   "faq_name": "online salah",
-   "hidden": true
-  },
-  {
-   "id": "duas",
-   "name": "Daily Duas Course",
-   "page": "online-duas-course",
-   "prices": {
-    "30": [
-     3500,
-     6000,
-     7500
-    ]
-   },
-   "faq_name": "online duas",
-   "hidden": true
-  },
-  {
-   "id": "hadith40",
-   "name": "40 Hadith for Kids",
-   "page": "40-hadith-for-kids",
-   "prices": {
-    "30": [
-     3500,
-     6000,
-     7500
-    ]
-   },
-   "faq_name": "40 Hadith",
-   "hidden": true
-  },
-  {
    "id": "newmuslim",
    "name": "Classes for New Muslims",
    "page": "quran-classes-for-new-muslims",

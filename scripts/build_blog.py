@@ -415,8 +415,6 @@ TB_NAMES = {"online-quran-classes-for-kids": "Quran Classes for Kids", "online-q
             "noorani-qaida-online": "Noorani Qaida", "learn-quran-online-for-beginners": "Quran Reading (Nazra)",
             "online-tajweed-classes": "Tajweed Classes", "online-hifz-program": "Hifz Program",
             "quran-translation-tafseer-classes": "Translation and Tafseer", "online-islamic-studies": "Islamic Studies",
-            "juz-amma-memorization-online": "Juz Amma Memorisation", "online-salah-classes": "Salah (Namaz) Classes",
-            "online-duas-course": "Daily Duas Course", "40-hadith-for-kids": "40 Hadith for Kids",
             "quran-classes-for-new-muslims": "Classes for New Muslims"}
 
 

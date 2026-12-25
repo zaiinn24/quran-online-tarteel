@@ -5,11 +5,11 @@ h1: How to Prepare Kids for Ramadan: 15 Practical Ideas for Parents
 desc: How to prepare kids for Ramadan 2027: practice fasting by age, a good deeds chart, Quran goals, duas to learn and simple activities.
 kw: ramadan for kids, prepare kids for ramadan, ramadan activities for kids, kids fasting ramadan, ramadan chart for kids, teaching kids about ramadan
 cat: ramadan
-date: 2027-01-12
+date: 2027-01-26
 ar: رمضان للأطفال
 alt: How to prepare kids for Ramadan featured image with a crescent moon motif
 excerpt: Practice fasts by age, a good deeds chart, child-sized Quran goals, duas to learn and fifteen simple ideas to make Ramadan the best month of the year for kids.
-side: Quran Classes for Kids=/online-quran-classes-for-kids/;Ramadan Duas=/duas-azkar/ramadan-duas/;Juz Amma Memorisation=/juz-amma-memorization-online/;Daily Duas Course=/online-duas-course/
+side: Quran Classes for Kids=/online-quran-classes-for-kids/;Ramadan Duas=/duas-azkar/ramadan-duas/
 related: ramadan-quran-plan, islamic-stories-for-kids, short-surahs-for-kids
 faqtitle: Kids and Ramadan: Questions Answered
 ---
@@ -121,7 +121,7 @@ Make "I am fasting" a family phrase that means "I choose not to argue". Praise c
 
 ### Gratitude and generosity
 
-Talk about children who do not have enough food. Give charity together. Our [online duas course](/online-duas-course/) and [online Quran classes for kids](/online-quran-classes-for-kids/) build these values alongside recitation.
+Talk about children who do not have enough food. Give charity together. Our [Islamic studies online](/online-islamic-studies/) and [online Quran classes for kids](/online-quran-classes-for-kids/) build these values alongside recitation.
 
 :::faq
 Q: At what age should kids start fasting in Ramadan?

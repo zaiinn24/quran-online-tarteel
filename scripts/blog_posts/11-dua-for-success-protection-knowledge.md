@@ -9,7 +9,7 @@ date: 2026-12-17
 ar: دعاء النجاح
 alt: Dua for success, protection and knowledge featured image with raised hands motif
 excerpt: Authentic duas from the Quran and Sunnah for success, protection, beneficial knowledge and ease in hard tasks, each with Arabic, transliteration and meaning.
-side: Daily Duas Course=/online-duas-course/;40 Rabbana Duas=/duas-azkar/rabbana-duas/;Morning and Evening Azkar=/duas-azkar/morning-evening-azkar/;Duas for Anxiety=/duas-azkar/duas-for-anxiety/
+side: 40 Rabbana Duas=/duas-azkar/rabbana-duas/;Morning and Evening Azkar=/duas-azkar/morning-evening-azkar/;Duas for Anxiety=/duas-azkar/duas-for-anxiety/
 related: what-is-dua, what-is-dhikr, how-to-memorize-quran
 faqtitle: Duas for Success and Protection: Questions Answered
 ---
@@ -151,7 +151,7 @@ Teach *Rabbi zidni ilma* before homework and the protection dua before school. S
 
 ### Learn the meaning
 
-When children know what they are asking for, duas become personal. Our [online duas course](/online-duas-course/) and the [40 Rabbana duas](/duas-azkar/rabbana-duas/) collection teach meaning in English and Urdu.
+When children know what they are asking for, duas become personal. Our [Islamic studies online](/online-islamic-studies/) classes and the [40 Rabbana duas](/duas-azkar/rabbana-duas/) collection teach meaning in English and Urdu.
 
 :::faq
 Q: What is the best dua for success?

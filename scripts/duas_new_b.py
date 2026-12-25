@@ -83,7 +83,7 @@ PAGES_B["ilm-aur-imtihan-ki-dua"] = dict(
     ],
     faqs=[("Which dua should I read before an exam?", "Rabbishrahli sadri wa yassirli amri wahlul uqdatan min lisani yafqahu qawli, and Allahumma la sahla illa ma ja'altahu sahla. Add Rabbi zidni ilma while studying."),
           ("Is there a dua for memory?", "Rabbi zidni ilma is the Quranic dua for knowledge. Regular revision, enough sleep and staying away from sins are also counted by scholars as helps for memory."),
-          ("Can young children read these duas?", f"Yes. Rabbi zidni ilma is short enough for a 4 year old. Our teachers include these duas in the {L('online-duas-course/', 'online duas course')} for kids.")],
+          ("Can young children read these duas?", f"Yes. Rabbi zidni ilma is short enough for a 4 year old. Our teachers include these duas in our {L('online-islamic-studies/', 'Islamic studies classes')} for kids.")],
 )
 
 PAGES_B["nazar-ki-dua"] = dict(

@@ -9,7 +9,7 @@ date: 2026-12-06
 ar: الدعاء
 alt: What is dua in Islam featured image with raised hands motif
 excerpt: The meaning of dua, how the Prophet taught us to ask, the best times to make dua and short Quranic duas you can start using today.
-side: Daily Duas Course=/online-duas-course/;Duas and Azkar Library=/duas-azkar/;40 Rabbana Duas=/duas-azkar/rabbana-duas/;Islamic Studies Online=/online-islamic-studies/
+side: Duas and Azkar Library=/duas-azkar/;40 Rabbana Duas=/duas-azkar/rabbana-duas/;Islamic Studies Online=/online-islamic-studies/
 related: dua-for-success-protection-knowledge, what-is-dhikr, laylatul-qadr-last-ten-nights
 faqtitle: Dua in Islam: Questions Answered
 ---
@@ -127,7 +127,7 @@ Teach a dua for each routine: waking, eating, leaving home and sleeping. Our pag
 
 ### Let them ask in their own words
 
-Encourage children to tell Allah about their day and ask for help with a test or a friend. This builds a personal relationship with Allah, not just memorised words. Our [online duas course](/online-duas-course/) and [Islamic studies online](/online-islamic-studies/) classes teach both.
+Encourage children to tell Allah about their day and ask for help with a test or a friend. This builds a personal relationship with Allah, not just memorised words. Our [Islamic studies online](/online-islamic-studies/) classes teach both.
 
 :::faq
 Q: What is the meaning of dua in Islam?
