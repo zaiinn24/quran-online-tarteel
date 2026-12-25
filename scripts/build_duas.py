@@ -114,7 +114,7 @@ def card(i, item):
             f'<div class="dua-foot"><span class="dua-ref"><b>Reference:</b> {ref}</span><button type="button" class="dua-copy" data-copy="dua-{i}">Copy dua</button></div></article>')
 
 
-def head(s, title, desc, url, crumbs, faqs, article=True, date="2026-10-29"):
+def head(s, title, desc, url, crumbs, faqs, article=True, date="2026-10-29", updated=None):
     s = re.sub(r"<title>.*?</title>", f"<title>{H.escape(title)}</title>", s, count=1)
     for a in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
         s = re.sub(r'(<meta ' + re.escape(a) + r' content=")[^"]*(")', lambda m: m.group(1) + H.escape(desc) + m.group(2), s)
@@ -124,7 +124,7 @@ def head(s, title, desc, url, crumbs, faqs, article=True, date="2026-10-29"):
     lds = []
     if article:
         lds.append({"@context": "https://schema.org", "@type": "Article", "headline": re.sub(r"\s*\|.*", "", title), "description": desc, "url": url,
-                    "inLanguage": "en", "datePublished": date, "dateModified": date,
+                    "inLanguage": "en", "datePublished": date, "dateModified": updated or date,
                     "author": {"@type": "Organization", "name": "Quran Online Tarteel", "url": SITE},
                     "publisher": {"@type": "Organization", "name": "Quran Online Tarteel", "url": SITE}, "mainEntityOfPage": url})
     lds.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -154,9 +154,16 @@ def teach_box(slug, prefix):
             f'<a class="tb-btn" href="{prefix}free-trial/" data-book="teach-box">Book 2 free classes</a></aside>')
 
 
+def guide_html(g):
+    """Optional teaching sections under the duas (Dec 2026 expansion). g = [(heading, html), ...]. Pages without it are unchanged."""
+    if not g:
+        return ""
+    return '<div class="dua-guide">' + "".join(f'<section class="dg-sec"><h2>{h}</h2>{b}</section>' for h, b in g) + '</div>'
+
+
 def build_page(slug, P, prefix="../../"):
     url = f"{SITE}duas-azkar/{slug}/"
-    s = head(TPL, P["title"], P["desc"], url, [("Home", SITE), ("Duas & Azkar", SITE + "duas-azkar/"), (re.sub(r"<[^>]+>", "", P["h1"]), url)], P["faqs"], date=P.get("date", "2026-10-29"))
+    s = head(TPL, P["title"], P["desc"], url, [("Home", SITE), ("Duas & Azkar", SITE + "duas-azkar/"), (re.sub(r"<[^>]+>", "", P["h1"]), url)], P["faqs"], date=P.get("date", "2026-10-29"), updated=P.get("updated"))
     hero = (f'<section class="page-hero pattern-dark dua-hero"><div class="container page-hero-grid"><div class="hero-text">'
             f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{prefix}">Home</a><span>/</span><a href="../">Duas &amp; Azkar</a></nav>'
             f'<span class="eyebrow">{P["eyebrow"]}</span><h1>{P["h1"]}</h1><p class="hero-lead">{H.escape(P["desc"])}</p></div>'
@@ -174,6 +181,8 @@ def build_page(slug, P, prefix="../../"):
             f'<ol>{toc}</ol><button type="button" class="dn-all" aria-pressed="false">View all on one page</button></aside>'
             f'<div class="dua-stage">{cards}<div class="dua-pager" hidden><button type="button" class="dp-prev">&larr; Previous</button>'
             f'<span class="dp-pos"></span><button type="button" class="dp-next">Next &rarr;</button></div></div></div>'
+            + guide_html(P.get("guide")) +
+            f''
             f'<div class="dua-learn"><div><h3>Learn these duas with a female teacher</h3><p>Correct Arabic pronunciation, meaning and a daily habit, in live one-to-one lessons for kids and women.</p></div>'
             f'<div class="acts"><a href="{prefix}free-trial/" class="btn btn-gold">Book 2 Free Classes</a></div></div>'
             f'<p class="dua-source">Sources: Arabic of the hadith duas from Hisn al-Muslim and the cited hadith collections (sunnah.com); Quran text from the King Fahd Complex Uthmani script. English and Roman Urdu meanings written by Quran Online Tarteel.</p>'

@@ -247,23 +247,84 @@ PAGES_A["khana-khane-ki-dua"] = dict(
 )
 
 PAGES_A["toilet-ki-dua"] = dict(
-    date=D, cat="daily kids", short="الخَلَاء",
+    date=D, updated="2026-12-25", cat="daily kids", short="الخَلَاء",
     title="Toilet ki Dua: Bathroom Jane aur Nikalne ki Dua with Meaning",
     desc="The dua before entering the toilet (Allahumma inni a'udhu bika minal khubuthi wal khaba'ith) and after leaving it (Ghufranak), with Arabic, transliteration and meaning in English and Roman Urdu.",
     h1='Toilet ki Dua <span class="gold">(Entering and Leaving the Bathroom)</span>', ar_title="غُفْرَانَك",
     eyebrow="Two Short Daily Duas", card="Before entering and after leaving the bathroom.",
-    intro=("The bathroom is the one place where we do not remember Allah aloud, so the Sunnah gives a short dua to say just before entering and another just after leaving. "
-           "The first asks Allah's protection from every evil thing; the second asks His forgiveness. "
-           "Enter with the left foot and leave with the right, and say the dua before you step inside. "
-           "These are among the easiest duas for small children to learn because they use them several times a day."),
+    intro=("Toilet ki dua is two short duas from the Sunnah: one said at the door before going in, asking Allah's protection, and one said after coming out, asking His forgiveness. "
+           "The Prophet, peace be upon him, said both, and both are reported in authentic hadith. "
+           "They take a few seconds, and because we use the bathroom several times a day, they are among the first duas children learn. "
+           "Below are both duas with their Arabic, meaning and exact references, followed by the etiquette that goes with them, simple ways to teach them to children and the mistakes people often make."),
     items=[
-        ("Before entering the toilet", ("H", 10), "(Bismillāh) Allāhumma innī a`ūdhu bika minal-khubuthi wal-khabā'ith.",
-         "(In the name of Allah.) O Allah, I seek Your protection from every evil and from evil beings.", "(Allah ke naam se.) Ae Allah, main har buraai aur bure jinnaat se Teri panah mangta hoon.", "", "Sahih al-Bukhari; Sahih Muslim (Hisn al-Muslim 10)"),
-        ("After leaving the toilet", ("H", 11), "Ghufrānak.", "I ask for Your forgiveness.", "(Ae Allah) main Teri maghfirat mangta hoon.", "", "Abu Dawud; At-Tirmidhi; Ibn Majah (Hisn al-Muslim 11)"),
+        ("Before entering the toilet", "(بِسْمِ اللَّهِ) اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ", "(Bismillāh) Allāhumma innī a`ūdhu bika minal-khubuthi wal-khabā'ith.",
+         "(In the name of Allah.) O Allah, I seek Your protection from every evil and from evil beings.", "(Allah ke naam se.) Ae Allah, main har buraai aur bure jinnaat se Teri panah mangta (ya mangti) hoon.", "",
+         "Sahih al-Bukhari 142; Sahih Muslim 375 (Hisn al-Muslim 10). For the opening Bismillah, see the note below the duas."),
+        ("After leaving the toilet", "غُفْرَانَكَ", "Ghufrānak.", "I ask for Your forgiveness.", "(Ae Allah) main Teri maghfirat mangta (ya mangti) hoon.", "",
+         "Sunan Abi Dawud 30; Jami` at-Tirmidhi 7; Sunan Ibn Majah 300 (Hisn al-Muslim 11). Graded sahih."),
+    ],
+    guide=[
+        ("Where These Duas Come From, and How Strong Each Narration Is",
+         "<h3>The dua before entering</h3>"
+         '<p><span class="dg-tag dg-sun">Authentic hadith</span>Anas ibn Malik reported that when the Prophet, peace be upon him, entered the toilet he would say: '
+         "<em>Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith</em>. It is in both Sahih al-Bukhari (142) and Sahih Muslim (375), so its authenticity is not in question.</p>"
+         "<p>The first of the two key words is read in two ways: <em>al-khubuth</em>, as in al-Bukhari's text, and <em>al-khubth</em>, as in Muslim's. "
+         "Scholars explain the meaning either as protection from the male and female devils among the jinn, or as protection from evil and every evil thing. The translation above covers both.</p>"
+         "<h3>Saying Bismillah first</h3>"
+         '<p><span class="dg-tag dg-dif">Grading differs</span>Ali ibn Abi Talib reported that the Prophet, peace be upon him, said that the screen between the eyes of the jinn and the private parts of people, when one of them enters the toilet, is to say Bismillah '
+         "(At-Tirmidhi 606; Ibn Majah 297). At-Tirmidhi himself said its chain is not very strong, and the Darussalam editions grade both copies weak. "
+         "Al-Albani graded it sahih by its several chains taken together (Sahih al-Jami' 3611). Hisn al-Muslim also notes, citing Ibn Hajar's Fath al-Bari, that Sa'id ibn Mansur reported the Bismillah joined to this dua.</p>"
+         '<div class="dg-note"><p><b>In practice:</b> say Bismillah, then the dua. The main dua is the part from the two Sahih collections. The Bismillah is a widely practised addition whose narration scholars grade differently, which is why it is shown in brackets.</p></div>'
+         "<h3>The dua after leaving</h3>"
+         '<p><span class="dg-tag dg-sun">Authentic hadith</span>Aishah, may Allah be pleased with her, reported that when the Prophet, peace be upon him, came out of the toilet he would say: <em>Ghufranak</em> '
+         "(Abu Dawud 30; At-Tirmidhi 7; Ibn Majah 300). At-Tirmidhi called it <em>hasan gharib</em>: good, but reaching him through only one route. "
+         "Al-Albani graded it sahih, as does the Darussalam edition of At-Tirmidhi.</p>"
+         "<p>A longer dua is also widely shared for leaving the toilet: <em>Alhamdulillahil-ladhi adhhaba 'annil-adha wa 'afani</em> (All praise is for Allah who took the harm away from me and gave me health). "
+         "It is reported in Ibn Majah (301), but its chain is graded weak. Ghufranak is the one to learn and rely on.</p>"),
+        ("Why Do We Say Ghufranak After the Toilet?",
+         "<p>The hadith tells us what the Prophet, peace be upon him, said, but not why. Scholars have offered two explanations. They are their understanding, not words of the Prophet:</p>"
+         "<ul><li><b>For the time Allah was not remembered.</b> We do not make dhikr aloud in the toilet, so on leaving we ask forgiveness for those minutes without His remembrance.</li>"
+         "<li><b>For thanks we can never fully give.</b> Food nourished the body and the waste left it with ease. That is a great blessing, and we admit that we cannot thank Allah for it as He deserves, so we ask His forgiveness for falling short.</li></ul>"
+         "<p>Either way, the lesson for a child is simple: even a small, everyday moment ends by turning back to Allah.</p>"),
+        ("Toilet Etiquette: What Is Sunnah, What Is Recommended and Where Scholars Differ",
+         "<p>Not every point of toilet etiquette has the same strength. Some come straight from authentic hadith, some are recommendations scholars drew from general principles, and on one point the schools of fiqh differ. The labels show which is which.</p>"
+         '<ul><li><span class="dg-tag dg-sun">From hadith</span><b>Say the dua before you go in.</b> The hadith says he said it when he entered (al-Bukhari 142). Scholars understand this as just before going in, because Allah is not mentioned aloud inside.</li>'
+         '<li><span class="dg-tag dg-sun">From hadith</span><b>Do not talk or make dhikr while relieving yourself.</b> A man greeted the Prophet, peace be upon him, with salam while he was urinating, and he did not return the greeting (Muslim 370).</li>'
+         '<li><span class="dg-tag dg-sun">From hadith</span><b>Clean yourself with the left hand, not the right.</b> The Prophet, peace be upon him, forbade cleaning the private parts with the right hand (al-Bukhari 153).</li>'
+         '<li><span class="dg-tag dg-sun">From hadith</span><b>Take care with urine splashes.</b> The Prophet, peace be upon him, passed two graves whose occupants were being punished, and said one of them did not protect himself from his urine (al-Bukhari 216). Wash properly and keep your clothes clean, because a clean body and clean clothes are a condition of salah.</li>'
+         '<li><span class="dg-tag dg-rec">Scholars recommend</span><b>Enter with the left foot and leave with the right.</b> No hadith names the feet for the toilet. Scholars took it from the Prophet\'s habit of starting with the right in good things (al-Bukhari 168, from Aishah) and using the left for the opposite. It is good manners, not an obligation.</li>'
+         '<li><span class="dg-tag dg-rec">Scholars recommend</span><b>Leave anything with Allah\'s name or a Quran verse outside, or keep it covered,</b> such as a pendant with an ayah on it. The report that the Prophet took off his ring before entering is not reliable: Abu Dawud himself called it <em>munkar</em> (Abu Dawud 19). The recommendation rests on the general duty to respect Allah\'s name.</li>'
+         '<li><span class="dg-tag dg-dif">Scholars differ</span><b>Facing the Qibla.</b> Abu Ayyub al-Ansari reported that the Prophet, peace be upon him, said that when you go out to relieve yourself in the open, do not face the Qibla or turn your back to it (al-Bukhari 144). '
+         "Ibn Umar reported seeing the Prophet, peace be upon him, relieving himself on the roof of a house, facing Bayt al-Maqdis (al-Bukhari 145). In Madinah that meant his back was towards the Ka'bah. "
+         "Because of these two hadith, the Shafi'i and Maliki schools allow it inside a building, while the Hanafi school, which most families in Pakistan follow, says to avoid it inside buildings as well.</li></ul>"
+         '<div class="dg-note"><p><b>A practical tip:</b> "face east or west" was said to the people of Madinah, where the Qibla is to the south. Wherever you live, it simply means sitting sideways to the Qibla. If you are building or renovating a bathroom, set the toilet sideways to the Qibla and the question never arises.</p></div>'),
+        ("How to Teach Toilet Duas to Children",
+         "<p>Many children are ready to start between two and four years old, around potty training, because the duas fit a routine they repeat every day. A few things make it easier:</p>"
+         "<ol><li><b>Start with two words.</b> Teach Bismillah at the door and Ghufranak on the way out first. Once those are a habit, add the full dua a few words at a time.</li>"
+         "<li><b>Say it together, out loud, at the door.</b> Children copy what they hear. Stop at the bathroom door, say it together, then go in. The door becomes the reminder.</li>"
+         "<li><b>Put a small card outside the bathroom</b> at your child's eye level, with the Arabic, the transliteration and a simple picture. Outside, not inside, because the dua is said before entering.</li>"
+         "<li><b>Explain it simply.</b> \"We ask Allah to keep us safe from anything bad\" is enough for a small child. There is no need to frighten them with stories about jinn.</li>"
+         "<li><b>Teach the manners with the words:</b> clean with the left hand, wash with water, flush, wash hands, step out with the right foot and say Ghufranak.</li>"
+         "<li><b>Remind gently when they forget, and praise them when they remember.</b> Keep it calm and positive; toilet time should never feel like a test.</li>"
+         "<li><b>Boys and girls:</b> the Arabic is the same for everyone. In the Roman Urdu meaning, boys say \"mangta hoon\" and girls say \"mangti hoon\".</li></ol>"
+         f"<p>For older children, the meaning matters as much as the words. Our {LD('daily-duas-for-kids', 'daily duas for kids')} page has the other short duas of the day, "
+         f"and the {LD('wudu-and-masjid-duas', 'wudu duas')} often come next in a child's routine before salah. "
+         f"If you would like a teacher to go through these with your child, our {L('online-quran-classes-for-kids/', 'Quran classes for kids')} include daily duas with meaning.</p>"),
+        ("Common Mistakes With the Toilet Duas",
+         "<ul><li><b>Saying the dua after stepping inside.</b> Say it before you enter. With a bathroom attached to a bedroom, say it at the bathroom door.</li>"
+         "<li><b>Mispronouncing the words.</b> <em>Khubuth</em> starts with the throat letter kha (خ), not a plain k, and ends with tha (ث) as in \"think\", not s. "
+         f"<em>Khaba'ith</em> has a small stop (hamza) before \"ith\". Our {L('resources/tajweed-rules/', 'tajweed rules guide')} is a good place to start on Arabic pronunciation.</li>"
+         "<li><b>Thinking Ghufranak means \"thank you\".</b> It means \"I ask for Your forgiveness\".</li>"
+         "<li><b>Teaching the weak longer dua as the Sunnah.</b> The narration of <em>Alhamdulillahil-ladhi adhhaba 'annil-adha wa 'afani</em> is weak, so teach Ghufranak as the dua for leaving and do not present the longer one as the Prophet's confirmed words.</li>"
+         "<li><b>Talking on the phone or chatting inside.</b> The Prophet, peace be upon him, did not even return a greeting while relieving himself (Muslim 370).</li>"
+         "<li><b>Turning the left-foot manner into a duty.</b> It is good manners recommended by scholars. A child who forgets has not sinned; just remind them kindly.</li></ul>"),
     ],
     faqs=[("Should the toilet dua be said inside or outside?", "Say it before you enter, outside the door. Leaving the bathroom, say Ghufranak once you are outside."),
-          ("Why do we say Ghufranak after the toilet?", "Scholars explain that we ask forgiveness for the time we could not remember Allah, and in thanks for being relieved of what harms the body."),
-          ("What about a bathroom attached to the bedroom?", "Say the dua just before stepping into the bathroom area, as you would for any toilet.")],
+          ("Why do we say Ghufranak after the toilet?", "Scholars explain that we ask forgiveness for the time we could not remember Allah, and because we can never fully thank Allah for the body being relieved of what harms it. These are scholars' explanations; the hadith itself records the word, not the reason."),
+          ("What about a bathroom attached to the bedroom?", "Say the dua just before stepping into the bathroom area, as you would for any toilet."),
+          ("Is Bismillah part of the toilet dua?", "Many scholars recommend saying Bismillah before it, based on a hadith of Ali in At-Tirmidhi (606) and Ibn Majah (297). Some grade its chain weak, and al-Albani graded it sahih through its combined routes, so it is shown in brackets. The main dua is from Sahih al-Bukhari and Sahih Muslim."),
+          ("What if I forget the dua and I am already inside?", "Many scholars say not to say it aloud once you are inside, but you may say it in your heart. Next time, make a habit of pausing at the door."),
+          ("Can I take my phone with a Quran app into the bathroom?", "Many scholars today allow it, because the Quran in a phone is stored data, not a written mushaf. Keep the app closed and never recite or play the Quran inside.")],
 )
 
 PAGES_A["ghar-mein-dakhil-hone-ki-dua"] = dict(
